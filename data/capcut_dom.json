@@ -1,0 +1,836 @@
+{
+ "url": "https://www.capcut.cn/script-editor/CDC8B6AB-F1JV-XQWS-P9V2-9CUOVV0OK4JA",
+ "title": "我的脚本草稿1012",
+ "bodyText": "14:29:34 已保存到云空间\n我的脚本草稿1012\n导入剪辑\n\t\n大纲\n\t\n分镜描述\n\t\n已拍摄片段\n\t\n台词文案\n\t\n备注\n01\n\t\n概括拍摄内容\n\t\n详细描述分镜\n\t\n添加拍摄片段\n\t\n点击输入台词\n\t\n点击输入内容\n\n\n详细描述分镜\n\t\n添加拍摄片段\n\t\n点击输入内容\n\n\n02\n\t\n概括拍摄内容\n\t\n详细描述分镜\n\t\n添加拍摄片段\n\t\n点击输入台词\n\t\n点击输入内容\n\n\n03\n\t\n概括拍摄内容\n\t\n详细描述分镜\n\t\n添加拍摄片段\n\t\n点击输入台词\n\t\n点击输入内容\n\n\n添加\n行\n大纲\n\n可在此大致概括拍摄内容\n\n1/5\n跳过\n下一步",
+ "counts": {
+  "contenteditable": 14,
+  "tables": 2,
+  "etable": 118,
+  "lv_etable_input": 14,
+  "lv_etable_placeholder": 14,
+  "buttons": 4
+ },
+ "editables": [
+  {
+   "i": 0,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 101,
+    "y": 232,
+    "w": 260,
+    "h": 153
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.paragraph",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0.om2mnt55JcapwtVA2pSg",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 1,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 389,
+    "y": 220,
+    "w": 260,
+    "h": 76
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.fragment_text.after-paragraph",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0.om2mnt55JcapwtVA2pSg",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.fragment_text.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 2,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 839,
+    "y": 220,
+    "w": 268,
+    "h": 177
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.after-paragraph.lv_script-text-line",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0.om2mnt55JcapwtVA2pSg",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.after-paragraph.lv_script-text-line > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 3,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 1131,
+    "y": 220,
+    "w": 248,
+    "h": 76
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.after-paragraph",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0.om2mnt55JcapwtVA2pSg",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 4,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 393,
+    "y": 320,
+    "w": 268,
+    "h": 76
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.fragment_text.after-paragraph",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF.zr0fuie8LQHETQ7ENwXQ.fragment-1.UVkqtIGBXZzLhf2_QnAG",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.fragment_text.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 5,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 1131,
+    "y": 320,
+    "w": 248,
+    "h": 76
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.after-paragraph",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF.zr0fuie8LQHETQ7ENwXQ.fragment-1.UVkqtIGBXZzLhf2_QnAG",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 6,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 101,
+    "y": 457,
+    "w": 252,
+    "h": 52
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.paragraph",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 7,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 389,
+    "y": 445,
+    "w": 260,
+    "h": 76
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.fragment_text.after-paragraph",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.fragment_text.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 8,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 839,
+    "y": 445,
+    "w": 260,
+    "h": 76
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.after-paragraph.lv_script-text-line",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.after-paragraph.lv_script-text-line > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 9,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 1131,
+    "y": 445,
+    "w": 248,
+    "h": 76
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.after-paragraph",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 10,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 101,
+    "y": 582,
+    "w": 252,
+    "h": 52
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.paragraph",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0.coAAMv0TFT5BkpbTrX6S.drbUw06nWn4J76P7_fld",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 11,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 389,
+    "y": 570,
+    "w": 260,
+    "h": 76
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.fragment_text.after-paragraph",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0.coAAMv0TFT5BkpbTrX6S.drbUw06nWn4J76P7_fld",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.fragment_text.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 12,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 839,
+    "y": 570,
+    "w": 260,
+    "h": 76
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.after-paragraph.lv_script-text-line",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0.coAAMv0TFT5BkpbTrX6S.drbUw06nWn4J76P7_fld",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.after-paragraph.lv_script-text-line > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "i": 13,
+   "tag": "div",
+   "cls": "div.lv_etable-input",
+   "ce": "plaintext-only",
+   "text": "",
+   "rect": {
+    "x": 1131,
+    "y": 570,
+    "w": 248,
+    "h": 76
+   },
+   "ancestors": [
+    "div.lv_etable-input-container",
+    "div.lv_etable-cell-container",
+    "span.arco-table-cell-wrap-value",
+    "div.arco-table-cell",
+    "td.arco-table-td.after-paragraph",
+    "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9.fragment-0.coAAMv0TFT5BkpbTrX6S.drbUw06nWn4J76P7_fld",
+    "tbody"
+   ],
+   "path": "td.arco-table-td.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  }
+ ],
+ "buttons": [
+  {
+   "cls": "button.arco-btn.arco-btn-primary.arco-btn-size-default.arco-btn-shape-square",
+   "text": "导入剪辑",
+   "rect": {
+    "x": 1257,
+    "y": 8,
+    "w": 82,
+    "h": 32
+   },
+   "path": "div#root > div.script-editor-container > section.arco-layout.haeNYYAoNlEQGA4EQyPo > header.arco-layout-header.B_w1yhEepo082Vi30wOt > div.kwrUgHvhpxzulTqDcd2K > button.arco-btn.arco-btn-primary.arco-btn-size-default"
+  },
+  {
+   "cls": "button.arco-btn.arco-btn-primary.arco-btn-size-default.arco-btn-shape-square.V1ToA1jAxb8Pm82h4A5o",
+   "text": "添加\n行",
+   "rect": {
+    "x": 652,
+    "y": 695,
+    "w": 136,
+    "h": 40
+   },
+   "path": "section.arco-layout.haeNYYAoNlEQGA4EQyPo > section.arco-layout.AxEbk4ZSPJYutskK7L1r > main.arco-layout-content.Q37ksMBVlX8ApXVjZA2X > div.page-innner-wrap.EtCHQaLbno_NsT_Z478L > div.KB2vEmnWXa3yZnS6ZXwQ > button.arco-btn.arco-btn-primary.arco-btn-size-default"
+  },
+  {
+   "cls": "div.guide-modal-footer-btn-group",
+   "text": "跳过\n下一步",
+   "rect": {
+    "x": 522,
+    "y": 428,
+    "w": 130,
+    "h": 28
+   },
+   "path": "html > body.arco-theme > div.guide-modal.NNiQeRNMVEZ81rS_NGZP > div.guide-modal-footer > div.guide-modal-footer-btn-group"
+  },
+  {
+   "cls": "button.guide-modal-footer-btn.guide-modal-footer-skip-btn",
+   "text": "跳过",
+   "rect": {
+    "x": 522,
+    "y": 428,
+    "w": 52,
+    "h": 28
+   },
+   "path": "html > body.arco-theme > div.guide-modal.NNiQeRNMVEZ81rS_NGZP > div.guide-modal-footer > div.guide-modal-footer-btn-group > button.guide-modal-footer-btn.guide-modal-footer-skip-btn"
+  },
+  {
+   "cls": "button.guide-modal-footer-btn.guide-modal-footer-next-btn",
+   "text": "下一步",
+   "rect": {
+    "x": 586,
+    "y": 428,
+    "w": 66,
+    "h": 28
+   },
+   "path": "html > body.arco-theme > div.guide-modal.NNiQeRNMVEZ81rS_NGZP > div.guide-modal-footer > div.guide-modal-footer-btn-group > button.guide-modal-footer-btn.guide-modal-footer-next-btn"
+  }
+ ],
+ "etableNodes": [
+  {
+   "cls": "div.lv_etable",
+   "text": "\t\n大纲\n\t\n分镜描述\n\t\n已拍摄片段\n\t\n台词文案\n\t\n备注\n01\n\t\n概括拍摄内容\n\t\n详细描述分镜\n\t\n添加拍摄片段\n\t\n点击输入台词\n\t\n点击输入内容\n\n\n详细描述分镜\n\t\n添加拍摄片段\n\t\n点击输入内容\n\n\n02\n\t\n概括拍摄内容",
+   "rect": {
+    "x": 0,
+    "y": 128,
+    "w": 1440,
+    "h": 567
+   },
+   "path": "section.arco-layout.haeNYYAoNlEQGA4EQyPo > section.arco-layout.AxEbk4ZSPJYutskK7L1r > main.arco-layout-content.Q37ksMBVlX8ApXVjZA2X > div.page-innner-wrap.EtCHQaLbno_NsT_Z478L > div > div.lv_etable"
+  },
+  {
+   "cls": "div.lv_etable-selection-header-mask",
+   "text": "",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "path": "div.arco-table-container > div.arco-table-content-scroll > div.arco-table-content-inner > div.arco-table-header > table > div.lv_etable-selection-header-mask"
+  },
+  {
+   "cls": "thead.lv_etable-thead",
+   "text": "\t\n大纲\n\t\n分镜描述\n\t\n已拍摄片段\n\t\n台词文案\n\t\n备注",
+   "rect": {
+    "x": 33,
+    "y": 145,
+    "w": 1374,
+    "h": 41
+   },
+   "path": "div.arco-table-container > div.arco-table-content-scroll > div.arco-table-content-inner > div.arco-table-header > table > thead.lv_etable-thead"
+  },
+  {
+   "cls": "div.lv_etable-col-title",
+   "text": "大纲",
+   "rect": {
+    "x": 97,
+    "y": 154,
+    "w": 260,
+    "h": 22
+   },
+   "path": "thead.lv_etable-thead > tr.arco-table-tr > th.arco-table-th.paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title"
+  },
+  {
+   "cls": "div.lv_etable-add.right",
+   "text": "",
+   "rect": {
+    "x": 373,
+    "y": 145,
+    "w": 0,
+    "h": 0
+   },
+   "path": "tr.arco-table-tr > th.arco-table-th.paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.right"
+  },
+  {
+   "cls": "div.lv_etable-add-handle",
+   "text": "",
+   "rect": {
+    "x": 361,
+    "y": 133,
+    "w": 24,
+    "h": 24
+   },
+   "path": "th.arco-table-th.paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.right > div.lv_etable-add-handle"
+  },
+  {
+   "cls": "div.lv_etable-col-title",
+   "text": "分镜描述",
+   "rect": {
+    "x": 389,
+    "y": 154,
+    "w": 260,
+    "h": 22
+   },
+   "path": "thead.lv_etable-thead > tr.arco-table-tr > th.arco-table-th.fragment_text.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title"
+  },
+  {
+   "cls": "div.lv_etable-add.left",
+   "text": "",
+   "rect": {
+    "x": 373,
+    "y": 145,
+    "w": 0,
+    "h": 0
+   },
+   "path": "tr.arco-table-tr > th.arco-table-th.fragment_text.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.left"
+  },
+  {
+   "cls": "div.lv_etable-add-handle",
+   "text": "",
+   "rect": {
+    "x": 361,
+    "y": 133,
+    "w": 24,
+    "h": 24
+   },
+   "path": "th.arco-table-th.fragment_text.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.left > div.lv_etable-add-handle"
+  },
+  {
+   "cls": "div.lv_etable-add-line",
+   "text": "",
+   "rect": {
+    "x": 361,
+    "y": 133,
+    "w": 24,
+    "h": 0
+   },
+   "path": "div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.left > div.lv_etable-add-handle > div.lv_etable-add-line"
+  },
+  {
+   "cls": "div.lv_etable-col-title",
+   "text": "已拍摄片段",
+   "rect": {
+    "x": 682,
+    "y": 154,
+    "w": 124,
+    "h": 22
+   },
+   "path": "thead.lv_etable-thead > tr.arco-table-tr > th.arco-table-th.fragment_media.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title"
+  },
+  {
+   "cls": "div.lv_etable-add.right",
+   "text": "",
+   "rect": {
+    "x": 822,
+    "y": 145,
+    "w": 0,
+    "h": 0
+   },
+   "path": "tr.arco-table-tr > th.arco-table-th.fragment_media.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.right"
+  },
+  {
+   "cls": "div.lv_etable-add-handle",
+   "text": "",
+   "rect": {
+    "x": 810,
+    "y": 133,
+    "w": 24,
+    "h": 24
+   },
+   "path": "th.arco-table-th.fragment_media.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.right > div.lv_etable-add-handle"
+  },
+  {
+   "cls": "div.lv_etable-col-title",
+   "text": "台词文案",
+   "rect": {
+    "x": 839,
+    "y": 154,
+    "w": 260,
+    "h": 22
+   },
+   "path": "thead.lv_etable-thead > tr.arco-table-tr > th.arco-table-th.after-paragraph.lv_script-text-line > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title"
+  },
+  {
+   "cls": "div.lv_etable-add.left",
+   "text": "",
+   "rect": {
+    "x": 823,
+    "y": 145,
+    "w": 0,
+    "h": 0
+   },
+   "path": "tr.arco-table-tr > th.arco-table-th.after-paragraph.lv_script-text-line > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.left"
+  },
+  {
+   "cls": "div.lv_etable-add-handle",
+   "text": "",
+   "rect": {
+    "x": 811,
+    "y": 133,
+    "w": 24,
+    "h": 24
+   },
+   "path": "th.arco-table-th.after-paragraph.lv_script-text-line > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.left > div.lv_etable-add-handle"
+  },
+  {
+   "cls": "div.lv_etable-add-line",
+   "text": "",
+   "rect": {
+    "x": 811,
+    "y": 133,
+    "w": 24,
+    "h": 0
+   },
+   "path": "div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.left > div.lv_etable-add-handle > div.lv_etable-add-line"
+  },
+  {
+   "cls": "div.lv_etable-handle.col",
+   "text": "",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "path": "tr.arco-table-tr > th.arco-table-th.after-paragraph.lv_script-text-line > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-handle.col"
+  },
+  {
+   "cls": "div.lv_etable-add.right",
+   "text": "",
+   "rect": {
+    "x": 1114,
+    "y": 145,
+    "w": 0,
+    "h": 0
+   },
+   "path": "tr.arco-table-tr > th.arco-table-th.after-paragraph.lv_script-text-line > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.right"
+  },
+  {
+   "cls": "div.lv_etable-add-handle",
+   "text": "",
+   "rect": {
+    "x": 1102,
+    "y": 133,
+    "w": 24,
+    "h": 24
+   },
+   "path": "th.arco-table-th.after-paragraph.lv_script-text-line > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.right > div.lv_etable-add-handle"
+  },
+  {
+   "cls": "div.lv_etable-col-title",
+   "text": "备注",
+   "rect": {
+    "x": 1131,
+    "y": 154,
+    "w": 260,
+    "h": 22
+   },
+   "path": "thead.lv_etable-thead > tr.arco-table-tr > th.arco-table-th.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title"
+  },
+  {
+   "cls": "div.lv_etable-add.left",
+   "text": "",
+   "rect": {
+    "x": 1115,
+    "y": 145,
+    "w": 0,
+    "h": 0
+   },
+   "path": "tr.arco-table-tr > th.arco-table-th.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.left"
+  },
+  {
+   "cls": "div.lv_etable-add-handle",
+   "text": "",
+   "rect": {
+    "x": 1103,
+    "y": 133,
+    "w": 24,
+    "h": 24
+   },
+   "path": "th.arco-table-th.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.left > div.lv_etable-add-handle"
+  },
+  {
+   "cls": "div.lv_etable-add-line",
+   "text": "",
+   "rect": {
+    "x": 1103,
+    "y": 133,
+    "w": 24,
+    "h": 0
+   },
+   "path": "div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.left > div.lv_etable-add-handle > div.lv_etable-add-line"
+  },
+  {
+   "cls": "div.lv_etable-handle.col",
+   "text": "",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "path": "tr.arco-table-tr > th.arco-table-th.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-handle.col"
+  },
+  {
+   "cls": "div.lv_etable-add.right",
+   "text": "",
+   "rect": {
+    "x": 1407,
+    "y": 145,
+    "w": 0,
+    "h": 0
+   },
+   "path": "tr.arco-table-tr > th.arco-table-th.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.right"
+  },
+  {
+   "cls": "div.lv_etable-add-handle",
+   "text": "",
+   "rect": {
+    "x": 1395,
+    "y": 133,
+    "w": 24,
+    "h": 24
+   },
+   "path": "th.arco-table-th.after-paragraph > div.arco-table-th-item > span.arco-table-th-item-title > div.lv_etable-col-title > div.lv_etable-add.right > div.lv_etable-add-handle"
+  },
+  {
+   "cls": "div.lv_etable-sort-line-v",
+   "text": "",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "path": "div.arco-table-container > div.arco-table-content-scroll > div.arco-table-content-inner > div.arco-table-header > table > div.lv_etable-sort-line-v"
+  },
+  {
+   "cls": "div.lv_etable-handle",
+   "text": "",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "path": "td.arco-table-td > div.arco-table-cell > span.arco-table-cell-wrap-value > div > div > div.lv_etable-handle"
+  },
+  {
+   "cls": "div.lv_etable-cell-container",
+   "text": "01",
+   "rect": {
+    "x": 34,
+    "y": 208,
+    "w": 47,
+    "h": 46
+   },
+   "path": "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9 > td.arco-table-td > div.arco-table-cell > span.arco-table-cell-wrap-value > div > div.lv_etable-cell-container"
+  },
+  {
+   "cls": "div.lv_etable-num",
+   "text": "01",
+   "rect": {
+    "x": 50,
+    "y": 220,
+    "w": 31,
+    "h": 22
+   },
+   "path": "td.arco-table-td > div.arco-table-cell > span.arco-table-cell-wrap-value > div > div.lv_etable-cell-container > div.lv_etable-num"
+  },
+  {
+   "cls": "label.arco-checkbox.lv_etable-checkbox",
+   "text": "",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "path": "td.arco-table-td > div.arco-table-cell > span.arco-table-cell-wrap-value > div > div.lv_etable-cell-container > label.arco-checkbox.lv_etable-checkbox"
+  },
+  {
+   "cls": "div.lv_etable-cell-container",
+   "text": "概括拍摄内容",
+   "rect": {
+    "x": 81,
+    "y": 208,
+    "w": 292,
+    "h": 201
+   },
+   "path": "tbody > tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9 > td.arco-table-td.paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container"
+  },
+  {
+   "cls": "div.lv_etable-input-container",
+   "text": "概括拍摄内容",
+   "rect": {
+    "x": 97,
+    "y": 232,
+    "w": 260,
+    "h": 153
+   },
+   "path": "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9 > td.arco-table-td.paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container"
+  },
+  {
+   "cls": "div.lv_etable-input",
+   "text": "",
+   "rect": {
+    "x": 101,
+    "y": 232,
+    "w": 260,
+    "h": 153
+   },
+   "path": "td.arco-table-td.paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  },
+  {
+   "cls": "div.lv_etable-placeholder",
+   "text": "概括拍摄内容",
+   "rect": {
+    "x": 97,
+    "y": 232,
+    "w": 268,
+    "h": 22
+   },
+   "path": "td.arco-table-td.paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-placeholder"
+  },
+  {
+   "cls": "div.lv_etable-handle",
+   "text": "",
+   "rect": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+   },
+   "path": "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9 > td.arco-table-td.fragment_text.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div > div.lv_etable-handle"
+  },
+  {
+   "cls": "div.lv_etable-cell-container",
+   "text": "详细描述分镜",
+   "rect": {
+    "x": 373,
+    "y": 208,
+    "w": 292,
+    "h": 100
+   },
+   "path": "tbody > tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9 > td.arco-table-td.fragment_text.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container"
+  },
+  {
+   "cls": "div.lv_etable-input-container",
+   "text": "详细描述分镜",
+   "rect": {
+    "x": 385,
+    "y": 220,
+    "w": 268,
+    "h": 76
+   },
+   "path": "tr.arco-table-tr.edJrai_UKeeNNqrtYnAF._a47mMe9X1RfYNYT1Lv9 > td.arco-table-td.fragment_text.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container"
+  },
+  {
+   "cls": "div.lv_etable-input",
+   "text": "",
+   "rect": {
+    "x": 389,
+    "y": 220,
+    "w": 260,
+    "h": 76
+   },
+   "path": "td.arco-table-td.fragment_text.after-paragraph > div.arco-table-cell > span.arco-table-cell-wrap-value > div.lv_etable-cell-container > div.lv_etable-input-container > div.lv_etable-input"
+  }
+ ]
+}

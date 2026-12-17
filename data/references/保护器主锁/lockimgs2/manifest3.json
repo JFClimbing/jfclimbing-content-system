@@ -1,0 +1,119 @@
+{
+ "mammut_smart2": {
+  "imgs": [],
+  "links": [],
+  "url": "https://www.mammut.com/us/en/search?q=smart%202.0"
+ },
+ "mammut_smarthms": {
+  "imgs": [],
+  "links": [],
+  "url": "https://www.mammut.com/us/en/search?q=smart%20hms"
+ },
+ "edelrid_belay": {
+  "imgs": [
+   [
+    "https://edelrid.com/000-menu/%C3%BCeber-uns-menu/4330/image-thumb__4330__navigation-level-2-single/ED_menu_umwelt@2x.d66bafb7.avif",
+    250,
+    130
+   ],
+   [
+    "https://edelrid.com/000-menu/%C3%BCeber-uns-menu/4705/image-thumb__4705__navigation-level-2-single/ED_menu-mensch@2x.888dc546.avif",
+    250,
+    130
+   ],
+   [
+    "https://edelrid.com/000-menu/1492/image-thumb__1492__navigation-level-1-mobile/ED_smartphone_navigation-SP~-~media--4f35149e--query@2x.f64d3a18.avif",
+    400,
+    73
+   ],
+   [
+    "https://edelrid.com/000-menu/1491/image-thumb__1491__navigation-level-1-mobile/ED_smartphone_navigation-PR~-~media--4f35149e--query@2x.987d39a5.avif",
+    400,
+    73
+   ],
+   [
+    "https://edelrid.com/000-menu/1497/image-thumb__1497__navigation-level-1-mobile/ED_smartphone_navigation-Wissen~-~media--4f35149e--query@2x.4f8a3509.avif",
+    400,
+    73
+   ],
+   [
+    "https://edelrid.com/000-menu/1496/image-thumb__1496__navigation-level-1-mobile/ED_smartphone_navigation-NA~-~media--4f35149e--query@2x.321049cf.avif",
+    400,
+    73
+   ],
+   [
+    "https://edelrid.com/002-sport/erlebnisansicht/sicherungsgereate/404/image-thumb__404__banner/ED_header-banner_sicherungsgeraete~-~media--08a5fdd3--query@2x.e285107f.avif",
+    2200,
+    1080
+   ],
+   [
+    "https://edelrid.com/002-sport/erlebnisansicht/sicherungsgereate/405/image-thumb__405__image-grid--2/ED_bild-bild-box_sicherungsgeraete~-~media--13d62459--query@2x.3bb1fc3e.avif",
+    311,
+    250
+   ]
+  ],
+  "links": [
+   [
+    "/int-en/sport/belay-devices-shop",
+    "Belay devices"
+   ],
+   [
+    "/int-en/professional/anchor-devices-shop",
+    "Anchor devices"
+   ],
+   [
+    "/int-en/professional/smart-belay-shop",
+    "Smart Belay"
+   ],
+   [
+    "/int-en/sport/belay-devices-shop",
+    "Belay devices"
+   ],
+   [
+    "/int-en/professional/anchor-devices-shop",
+    "Anchor devices"
+   ],
+   [
+    "/int-en/professional/smart-belay-shop",
+    "Smart Belay"
+   ],
+   [
+    "/int-en/sport/belay-devices/ohm",
+    "OHM"
+   ],
+   [
+    "/int-en/sport/belay-devices#manuelle",
+    "Manual Belay Devices"
+   ],
+   [
+    "/int-en/sport/belay-devices#sicherungsgeraete",
+    "Semi-automatic Belay Devices"
+   ],
+   [
+    "/int-en/sport/belay-devices/jul-2",
+    "JUL2"
+   ],
+   [
+    "/int-en/sport/belay-devices/micro-jul",
+    "MICRO JUL"
+   ],
+   [
+    "/int-en/sport/belay-devices/mega-jul",
+    "MEGA JUL"
+   ],
+   [
+    "/int-en/knowledge/knowledge-base/belaying-passive-vs-active-vs-friction",
+    "active and passive belaying, simply check out our "
+   ],
+   [
+    "/int-en/sport/belay-devices-shop",
+    "all belay devices"
+   ],
+   [
+    "/int-en/sport/belay-devices/pinch",
+    "PINCH"
+   ]
+  ],
+  "url": "https://edelrid.com/int-en/sport/belay-devices"
+ }
+}

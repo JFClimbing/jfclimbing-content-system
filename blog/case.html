@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>案例：把攀岩内容做成一套看得懂的视觉系统 · 骄峰</title>
+<style>
+:root{
+  --bg:#0B0D10; --ink:#E8E8E4; --muted:#8C8C94; --line:#26282E;
+  --yellow:#FFC72C; --card:#121418; --card2:#171A1F;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;}
+.wrap{max-width:1080px;margin:0 auto;padding:72px 40px 96px}
+.kicker{font-size:12px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+h1{font-size:64px;line-height:1.12;font-weight:900;margin:18px 0 18px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--yellow)}
+.lead{font-size:19px;line-height:1.75;color:#D6D6D2;max-width:68ch}
+.meta{display:flex;gap:32px;flex-wrap:wrap;margin-top:28px;padding-top:20px;border-top:1px solid var(--line);
+  font-size:13px;color:var(--muted);letter-spacing:.04em}
+.meta b{color:var(--ink);font-weight:500}
+section{margin-top:72px}
+h2{font-size:40px;line-height:1.15;font-weight:900;margin:0 0 8px;display:flex;align-items:baseline;gap:16px}
+h2 span{font-size:14px;color:var(--yellow);letter-spacing:.1em;font-weight:500}
+h3{font-size:24px;font-weight:700;margin:40px 0 10px}
+p{font-size:17px;line-height:1.8;color:#D6D6D2;max-width:70ch;margin:0 0 16px}
+ul{font-size:17px;line-height:1.85;color:#D6D6D2;padding-left:20px;max-width:70ch}
+li{margin-bottom:8px}
+li b{color:var(--yellow);font-weight:700}
+.quote{border-left:3px solid var(--yellow);padding:6px 0 6px 18px;margin:24px 0;color:#CFCFCB;font-size:17px;line-height:1.8}
+figure{margin:26px 0 0;page-break-inside:avoid}
+figure img{display:block;width:100%;border:1px solid var(--line);border-radius:6px;background:#000}
+figcaption{font-size:13px;color:var(--muted);margin-top:10px;letter-spacing:.02em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px 22px 18px}
+.card h4{margin:0 0 8px;font-size:18px;font-weight:700}
+.card p{font-size:15px;margin:0;color:#BDBDB9;line-height:1.7}
+table{width:100%;border-collapse:collapse;margin-top:22px;font-size:15px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.1em;color:var(--muted);font-weight:500;text-transform:uppercase}
+td b{color:var(--yellow)}
+code{background:#171A1F;border:1px solid var(--line);border-radius:4px;padding:2px 6px;font-size:14px;color:#E8E8E4}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:26px 0}
+.step{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 12px}
+.step i{display:block;font-style:normal;font-size:12px;color:var(--yellow);letter-spacing:.08em;margin-bottom:6px}
+.step b{display:block;font-size:15px;font-weight:700;margin-bottom:4px}
+.step span{font-size:13px;color:var(--muted);line-height:1.5}
+.tag{display:inline-block;font-size:12px;letter-spacing:.06em;color:var(--yellow);border:1px solid #3a3410;background:#1b1808;border-radius:999px;padding:4px 10px;margin:0 8px 8px 0}
+footer{margin-top:80px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media print{
+  @page{size:A4;margin:14mm 12mm}
+  body{background:#fff;color:#111}
+  .wrap{padding:0;max-width:none}
+  h1{font-size:34px}h2{font-size:22px}h3{font-size:16px}
+  p,ul{font-size:11.5px;line-height:1.65;color:#222}
+  .lead{font-size:12.5px;color:#333}
+  .card,.step,.tag,.meta{background:#f5f5f2;border-color:#ddd}
+  .card p,.step span,figcaption,.kicker,.meta{color:#555}
+  .meta b{color:#111}
+  .quote{color:#333;border-left-color:#8a6a00}
+  .step b,.card h4{color:#111}
+  .step i{color:#8a6a00}
+  h2 span,td b,li b{color:#8a6a00}
+  figure img{border-color:#ddd}
+  section{margin-top:26px}
+}
+</style>
+<!--seo--><meta name="description" content="一次完整的视觉升级案例：调研、诊断、决策、效果与规范，解释为什么这样排版、这样配色、这样选字体。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="案例：把攀岩内容做成一套看得懂的视觉系统 · 骄峰">
+<meta property="og:description" content="一次完整的视觉升级案例：调研、诊断、决策、效果与规范，解释为什么这样排版、这样配色、这样选字体。">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="案例：把攀岩内容做成一套看得懂的视觉系统 · 骄峰">
+<meta name="twitter:description" content="一次完整的视觉升级案例：调研、诊断、决策、效果与规范，解释为什么这样排版、这样配色、这样选字体。">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"把「野攀从0到结组」做成一套看得懂的视觉系统","author":{"@type":"Person","name":"骄峰"},"inLanguage":"zh-CN","datePublished":"2026-10-26"}</script>
+<!--/seo-->
+</head>
+<body>
+<div class="wrap">
+
+  <div class="kicker">VISUAL SYSTEM CASE · JIAOFENG CLIMBING · 2026-10</div>
+  <h1>把「野攀从0到结组」<br>做成一套<em>看得懂的视觉系统</em></h1>
+  <p class="lead">这不是一次「换张好看的封面」。它解决的是同一个问题：一个刚开始做内容的攀岩者，主页第一眼看过去，凭什么让人相信「这东西值得存下来、值得跟着练」。</p>
+  <div class="meta">
+    <div>项目 · <b>内容账号视觉升级</b></div>
+    <div>范围 · <b>主页 / 11 期封面 / 排版规范</b></div>
+    <div>周期 · <b>2026-10-24 → 10-26</b></div>
+    <div>产出 · <b>可复用模板 + 设计规范</b></div>
+  </div>
+
+  <div class="flow">
+    <div class="step"><i>01</i><b>调研</b><span>对标 3 类账号，拆出 7 个可复用变量</span></div>
+    <div class="step"><i>02</i><b>诊断</b><span>旧封面/旧站点 6 个具体问题</span></div>
+    <div class="step"><i>03</i><b>决策</b><span>字体·字号·颜色·网格·层级，逐条给依据</span></div>
+    <div class="step"><i>04</i><b>效果</b><span>改前 / 改后 对照</span></div>
+    <div class="step"><i>05</i><b>规范</b><span>可直接复用的 tokens 与模板</span></div>
+  </div>
+
+  <section>
+    <h2><span>01</span>背景：为什么是「系统」，不是一张图</h2>
+    <p>账号做的是「野攀从0到结组」系列：顶绳季 11 期、先锋季 8 期、结组季 8 期，一期只讲一个技术点，目标观众是<b style="color:var(--yellow)">第一次上岩壁的人</b>。</p>
+    <p>内容已经成体系了，视觉没有：封面每期一个样，主页看过去像三个不同的人做的；站点是「卡片 + 阴影 + 黄色块」的堆叠，信息层级扁平。结果是——内容能被看完，但<b style="color:var(--yellow)">主页留不住人，也留不住信任</b>。</p>
+    <div class="quote">设计目标只有一句话：让陌生人在 3 秒内看懂「你是谁、讲什么、下一个该看哪期」。</div>
+  </section>
+
+  <section>
+    <h2><span>02</span>调研：向谁学，学什么</h2>
+    <p>看了三类参照（公开主页，仅作方向对标，不复制版式）：</p>
+    <div class="grid2">
+      <div class="card"><h4>① 头部影像博主（千万粉级）</h4><p>纯色/黑底 + 超大标题 + 单个主体占画面一半；白字为主、极少量暖色强调；每张封面都能在缩略图尺寸下读出标题。</p></div>
+      <div class="card"><h4>② 户外/攀冰教学号</h4><p>真实场景为主，标题 2–3 行、句式为「问题 / 后果 / 方法」；左上角固定小标签，形成栏目识别。</p></div>
+      <div class="card"><h4>③ 编辑式排版案例（CDS / 品牌手册类）</h4><p>靠字号、字重、留白建立层级，不靠边框和阴影；一屏只有一个视觉重点，次要信息主动变灰。</p></div>
+      <div class="card"><h4>拆出来的结论</h4><p>「统一感」不来自同一张模板，而来自 <b>7 个共享变量</b>：取景距离、标题字级、强调色位置、角标、底部信息条、调色、留白节奏。</p></div>
+    </div>
+    <figure>
+      <img src="assets/case/cover_system.png" alt="封面系统网格">
+      <figcaption>同一套变量下的 4 期封面：取景可以不同，但字级、角标、黄点位置、底部信息条是固定的。</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2><span>03</span>诊断：旧状态到底差在哪</h2>
+    <p>不是「不好看」，是六个可指出的问题：</p>
+    <ul>
+      <li><b>层级扁平</b>：标题 32px、正文 16px、说明 14px，三档之间差得太小，扫读时没有先后。</li>
+      <li><b>强调色滥用</b>：黄色同时用在按钮、标签、数字、下划线上，等于没有强调。</li>
+      <li><b>卡片堆</b>：每块内容都套圆角卡片 + 阴影 + 边框，视觉噪音盖过内容。</li>
+      <li><b>封面各自为战</b>：有的黄块切字、有的满屏大字、有的字压在杂物上，主页不像一个账号。</li>
+      <li><b>封面缩略图不可读</b>：字太大压满、或太小看不清，主页九宫格里认不出主题。</li>
+      <li><b>比例不对</b>：只做 3:4，投到抖音竖屏时上下留黑，主体被裁。</li>
+    </ul>
+    <figure>
+      <img src="assets/case/cover_before_after.png" alt="封面对照">
+      <figcaption>左：改前（黄块大字，用户第一反应「太丑了」）；右：改后（实拍主体 + 两行字级 + 角标 + 底部信息条）。</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2><span>04</span>决策：每条都写「为什么」</h2>
+
+    <h3>4.1 字体：为什么是思源黑体（Noto Sans SC）</h3>
+    <p>旧版用微软雅黑，问题在<b style="color:var(--yellow)">字重档位少、粗体不够“硬”</b>，大字号时显得糊。换成 Noto Sans SC 的可变字重：</p>
+    <ul>
+      <li>标题用 <b>900</b>——笔画对比强，缩到 200px 宽还能读出字；</li>
+      <li>小标题 <b>700</b>、正文 <b>400</b>，三档拉开，层级靠字重而不是颜色；</li>
+      <li>开源可商用，网页/视频/印刷同一套字形，跨平台一致。</li>
+    </ul>
+    <figure>
+      <img src="assets/case/type_scale.png" alt="字体标尺">
+      <figcaption>字号标尺与字重对应关系：D88 / H2-40 / H3-26 / BODY-17 / META-13。</figcaption>
+    </figure>
+
+    <h3>4.2 字号：为什么是 88 / 64 / 40 / 26 / 17 / 13</h3>
+    <p>相邻两级比例控制在 <b>1.35–1.6 倍</b>：差太小没有层级，差太大像海报。正文 17px 而不是 16px，是因为手机竖屏阅读距离下 17px 更稳；13px 留给元信息，配 0.06em 字距，弱化但可读。</p>
+
+    <h3>4.3 行长与行高：正文 68 字符、行高 1.75</h3>
+    <p>一行超过 80 字符，眼睛回行会丢；1.75 倍行高让中文段落有呼吸，同时不浪费屏幕。长文页面（技术讲解）尤其重要。</p>
+
+    <h3>4.4 颜色：为什么深底 + 一个黄</h3>
+    <figure>
+      <img src="assets/case/palette.png" alt="色彩规范">
+      <figcaption>五色系统：背景近黑、正文微暖白、强调单一黄、次级灰、分隔线。</figcaption>
+    </figure>
+    <ul>
+      <li><b>#0B0D10 背景</b>：接近纯黑但不是纯黑，给照片留一点层次；同时把黄色推到最亮。</li>
+      <li><b>#E8E8E4 正文</b>：不是纯白，长读不刺眼；与背景对比约 15:1，远超 WCAG AA。</li>
+      <li><b>#FFC72C 强调</b>：一屏最多 3 处，只给关键词、数字、结论。<b style="color:var(--yellow)">黄色不是装饰，是注意力预算</b>。</li>
+      <li><b>#8C8C94 次级</b>：说明、时间、来源，主动变灰，让主信息浮起来。</li>
+      <li><b>#26282E 分隔</b>：用 1px 线替代卡片阴影，减少视觉噪音。</li>
+    </ul>
+
+    <h3>4.5 网格与留白：96 / 48 / 24</h3>
+    <p>桌面左右边距 96px、区块间距 48px 起步、移动端 24px；所有间距取 8 的倍数，保证任何页面拼起来节奏一致。</p>
+
+    <h3>4.6 信息层级：先结论，后解释</h3>
+    <p>每一屏的结构固定为：<b>一句结论 → 一张图/一个证据 → 一句补充</b>。按钮一屏只有一个主动作（预约体验课），次要动作用描边按钮，第三层用文字链接。</p>
+
+    <h3>4.7 封面系统：7 个共享变量 + 5 种信息结构</h3>
+    <p>共享变量保证「像一个人做的」；信息结构保证「每期不一样」：</p>
+    <ul>
+      <li><b>大字断言</b>（一期一句话说清）／<b>对比分屏</b>（二选一、对错）／<b>数字清单</b>（3 个坑）／<b>特写圈选</b>（细节隐患）／<b>人物出镜</b>（系列开场、装备分享）</li>
+      <li>所有类型共用：同一个角标位、同一套字级、同一个黄点、同一条底部信息线、同一套调色。</li>
+    </ul>
+
+    <h3>4.8 比例：抖音 9:16 / 小红书 3:4</h3>
+    <p>抖音竖屏按 1080×1920 出图，但把「主题词」放在 <b>y 560–720</b>、底部 240px 留空——因为主页列表会把竖屏裁成 3:4，只有中间这段永远可见。小红书单独出 1080×1440。</p>
+  </section>
+
+  <section>
+    <h2><span>05</span>效果：改前 / 改后</h2>
+    <figure>
+      <img src="assets/case/compare_hero.png" alt="首屏对照">
+      <figcaption>首屏：改前（左）信息挤在左侧、按钮与标签同级；改后（右）标题占主视觉、说明降一级、按钮只有一个主动作。</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/case/compare_plan.png" alt="时间线对照">
+      <figcaption>更新计划：时间线节点统一为「圆点 + 月份 + 标题 + 一句说明」，行距拉开后扫读更快。</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/case/new_hero.png" alt="改后首屏">
+      <figcaption>改后首屏实际渲染（1180×820）。</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2><span>06</span>规范：可以直接抄走的 tokens</h2>
+    <table>
+      <tr><th>项</th><th>值</th><th>用途</th></tr>
+      <tr><td>字体</td><td><b>Noto Sans SC</b> 900/700/400</td><td>标题/小标题/正文</td></tr>
+      <tr><td>字号</td><td>88 / 64 / 40 / 26 / 17 / 13</td><td>display / h1 / h2 / h3 / body / meta</td></tr>
+      <tr><td>行高</td><td>标题 1.15，正文 1.75</td><td>—</td></tr>
+      <tr><td>行长</td><td>≤ 68 字符</td><td>长文页面</td></tr>
+      <tr><td>间距</td><td>8 的倍数；桌面边距 96，移动 24</td><td>栅格</td></tr>
+      <tr><td>颜色</td><td><code>#0B0D10</code> / <code>#E8E8E4</code> / <code>#FFC72C</code> / <code>#8C8C94</code> / <code>#26282E</code></td><td>背景/正文/强调/次级/线</td></tr>
+      <tr><td>强调预算</td><td>一屏 ≤ 3 处黄</td><td>关键词、数字、结论</td></tr>
+      <tr><td>封面</td><td>抖音 1080×1920（安全区 560–720）、小红书 1080×1440</td><td>双比例出图</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span>07</span>局限与下一步</h2>
+    <ul>
+      <li>参照对象是公开主页截图，拆的是「并排效果」，没有拿到原图参数，属于方向对标不属复刻。</li>
+      <li>调色是手工统一（压暗 + 降饱和 + 微青），换素材要微调，不是 LUT。</li>
+      <li>封面点击率仍需真实数据验证：当前账号图文封面点击中位 3.11%，目标是把 60% 的条目拉到 5% 以上。</li>
+      <li>下一步：11 期封面按系统批量出图 → 用两条视频做 A/B → 再把规范落成 CSS 变量与封面模板脚本。</li>
+    </ul>
+  </section>
+
+  <footer>
+    骄峰攀岩 · 视觉系统案例 · 2026-10-26 · 图均为项目实际渲染，非示意图
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+﻿===== https://www.mountain-training.org/qualifications/climbing/rock-climbing-instructor/ =====
+  HREF: /media/vgkh55cg/rock-climbing-instructor-candidate-handbook.pdf   TEXT: Candidate handbook
+  HREF: /media/w5fjkpxt/rock-climbing-instructor-guidance-for-trainers-and-assessors-2026.pdf   TEXT: Trainer and assessor guidance notes
+  HREF: /media/ispdfs2v/rock-climbing-instructor-skills-checklist-may-25.docx   TEXT: Skills checklist
+  -- all hrefs count: 118
+===== https://www.mountain-training.org/qualifications/climbing/climbing-wall-instructor/ =====
+  HREF: /media/aqll3hug/climbing-wall-instructor-candidate-handbook.pdf   TEXT: Candidate handbook
+  HREF: /media/oitlkgco/climbing-wall-instructor-guidance-for-trainers-and-assessors-2026.pdf   TEXT: Trainer and assessor guidance notes
+  HREF: /media/dzgj0tzv/climbing-wall-instructor-skills-checklist-may-25.docx   TEXT: Skills checklist
+  -- all hrefs count: 120

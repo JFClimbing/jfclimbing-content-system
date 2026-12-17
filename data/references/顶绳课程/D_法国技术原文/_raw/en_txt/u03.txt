@@ -1,0 +1,213 @@
+﻿Fall factor and impact force - theory
+Basic Techniques
+Fall factor and impact force are two important concepts in the physics of climbing falls.
+To understand a climbing fall, it is important to recall a basic law of physics: when an object falls, it stores energy.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+Impact force
+During fall arrest, this energy is dissipated by elongation of the rope, displacement of the belayer, the climber's body... Energy is transmitted to the belay chain in the form of force. This is the impact force. For the climber, it's the impact experienced during fall arrest.
+We are often interested in the impact force transmitted to the climber, the belayer, and the redirect point.
+This value relates to all of the important factors in energy absorption: rope elongation, belayer displacement, the climber's body, rope sliding through the device...
+The impact force indicated on a rope corresponds to the maximum force measured on a metal mass (a climber) in the standard test conditions (see Impact force-standards).
+Theoretical fall factor
+The fall factor is often used to quantify the severity of a climbing fall.
+It can have a value between 0 and 2 in climbing.
+F th
+Fall length
+Rope length
+F th =
+theoretical fall factor
+Fall length
+= length of the climber's fall
+Rope length
+= length of rope between belayer and climber
+The fall factor is the ratio of fall length to rope length.
+In climbing the severity of the fall does not depend on the fall length, as the longer the rope, the more energy it can absorb.
+In these two cases, the severity of the fall increases. The free fall length is the same. There is the same amount of energy to absorb, but the system is less dynamic.
+Case 1
+rope length = 10 m, fall length = 4 m so fall factor = 4/10 = 0.4.
+The rope length is significant, so the absorption capacity is significant. The severity is low, so the impact force is low.
+Case 2
+rope length = 2 m, fall length = 4 m so fall factor = 4/2 = 2.
+The rope length is short, so the absorption capacity is low. The severity is significant.
+To learn more
+In theory, the higher the fall factor, the higher the forces generated. The concept of severity as a function of fall factor is useful only with a dynamic rope. The longer the rope, the more energy it can absorb. The fall factor model is rather simplistic, as it does not take into account important factors such as rope drag, type of belay device, belayer displacement... In the following chapters, we will see the impact of some of these factors.
+Actual fall factor
+The theoretical fall factor does not take into account the rope friction against the rock and in quickdraws. This friction prevents the rope from stretching over its entire length. Thus, only a part of the rope (solid line) will absorb the energy of the fall: this is called effective rope length. It is therefore useful to talk about the actual fall factor. It is clear that if a climber does not take the necessary steps to avoid rope drag, the actual fall factor can quickly increase. In this case, the fall will be more severe for the climber.
+F r
+Fall length
+Effective rope length
+F a =
+actual fall factor
+Fall length
+= length of the climber's fall
+Effective rope length
+= actual length of rope in play
+Tech Tips - Multi-Pitch Climbing
+PARTNER CHECK
+PARTNER CHECK
+Climbing with alternate leaders
+Climbing with alternate leaders
+Belay loop and tie-in points: where do I attach my lanyard, my belay device and my rope?
+Belay loop and tie-in points: where do I attach my lanyard, my belay device and my rope?
+Consequences of poor rope drag management in a common fall
+Consequences of poor rope drag management in a common fall
+Pitons
+Pitons
+Video – Hauling a Pack on a Multi-Pitch Route with the PUR LINE
+Video – Hauling a Pack on a Multi-Pitch Route with the PUR LINE
+Hands-free position with GRIGRI, GRIGRI + and NEOX
+Hands-free position with GRIGRI, GRIGRI + and NEOX
+Friction hitches
+Friction hitches
+Change in the length of my rope after use
+Change in the length of my rope after use
+Stuck screwgate carabiner
+Stuck screwgate carabiner
+Currently viewing
+Fall factor and impact force - theory
+Fall factor and impact force - theory
+Universal technique for correct use of a belay device.
+Universal technique for correct use of a belay device.
+Knots
+Knots
+Building a belay anchor and belaying on a bolted multi-pitch route
+Building a belay anchor and belaying on a bolted multi-pitch route
+Belaying with the REVERSO
+Belaying with the REVERSO
+Video - How to manage the rope at the belay?
+Video - How to manage the rope at the belay?
+Video – Stowing a Friction Hitch Cord
+Video – Stowing a Friction Hitch Cord
+Rope too short: warning - danger!
+Rope too short: warning - danger!
+Inspection of anchors on rock, ice or mixed routes.
+Inspection of anchors on rock, ice or mixed routes.
+Belaying the second with a MICRO TRAXION or NANO TRAXION: beware of any fall
+Belaying the second with a MICRO TRAXION or NANO TRAXION: beware of any fall
+Belaying multi-pitch routes on single rope with a GRIGRI.
+Belaying multi-pitch routes on single rope with a GRIGRI.
+How to coil the rope?
+How to coil the rope?
+Video - How to make a Prusik loop for a rappel backup?
+Video - How to make a Prusik loop for a rappel backup?
+Knot for joining rappel ropes
+Knot for joining rappel ropes
+Multi-pitch rappelling with a single rope
+Multi-pitch rappelling with a single rope
+Video – How to Coil a Rope for Carrying on a Backpack
+Video – How to Coil a Rope for Carrying on a Backpack
+Rappelling
+Rappelling
+Primary dangers when using a rope
+Primary dangers when using a rope
+Video - The Worst Belayer in the World
+Video - The Worst Belayer in the World
+Aid climbing progression
+Aid climbing progression
+Previous slide
+Next slide
+Products Mentioned In This Tech Tip
+CONTACT ® 9.8 mm
+CONTACT ® 9.8 mm
+9.8 mm diameter lightweight single rope for gym or rock climbing
+Sport universe
+MAMBO ® 10.1 mm
+MAMBO ® 10.1 mm
+10.1 mm diameter single rope with good grip for gym or rock climbing
+Sport universe
+VOLTA ® GUIDE 9 mm
+VOLTA ® GUIDE 9 mm
+Ultra-lightweight multipurpose 9 mm rope with UIAA Guide Dry treatment, for ultimate climbing and mountaineering performance
+Sport universe
+RUMBA ® 8 mm
+RUMBA ® 8 mm
+8 mm diameter half rope with Duratec Dry treatment for multi-pitch climbing and mountaineering
+Sport universe
+VOLTA ® 9.2 mm
+VOLTA ® 9.2 mm
+Ultra-lightweight, multi-type 9.2 mm rope for performance climbing and mountaineering
+Sport universe
+TANGO ® 8.5 mm
+TANGO ® 8.5 mm
+8.5 mm diameter half rope for multi-pitch and alpine rock routes
+Sport universe
+Previous slide
+Next slide
+Subscribe now for the latest Petzl news,
+delivered right to your inbox!
+Email
+Example: Lover@petzl.com
+Subscribe
+Subscribe
+We test and qualify our products beyond required standards.
+Learn about our industrial excellence
+We’re working to reduce waste and our carbon footprint.
+Learn about our objectives
+We connect with communities around the world.
+Learn about our community engagement
+We build your equipment to last.
+Learn about our commitments
+Help
+FAQ
+Help and Contact
+Terms and Policies
+Spare Parts
+Information
+The Petzl Brand
+Join Us
+Petzl Solutions
+Safety Alerts
+Commitments
+Corporate Social Responsibility
+Petzl Foundation
+Other Petzl Pages
+Professional
+Gym & Park
+Tactical Solutions
+Dealers & Press
+International (English)
+Accessibility
+Privacy and Cookies Policy
+Legal Notice
+Go to our Tiktok page
+Go to our YouTube page
+Go to our Instagram page
+Go to our Linkedin page
+Go to our Facebook page
+The activities depicted are inherently dangerous. All users must be trained and competent in the use of the equipment for these activities.
+©2026 Petzl Distribution - All Rights Reserved.
+Close search
+Search
+When entering at least 3 characters, the content below will be updated with a list of available categories and products related to your search. To navigate to them, use the TAB key. The “Search” button will take you to the details page for your search.
+Popular Searches
+Work at height products
+Sport climbing products
+Rescue techniques
+Mountaineering tips
+Rope access products
+ABSORBICA tech tips
+Kids' harnesses
+Best Sellers
+VERTEX ® VENT
+VERTEX ® VENT
+Comfortable ventilated helmet
+Pro universe
+SWIFT ® RL
+SWIFT ® RL
+Ultra-powerful and rechargeable multi-beam headlamp with an ultra-thin headband and REACTIVE LIGHTING technology. 1200 lumens
+Sport universe
+New
+I’D ® S
+I’D ® S
+Descender with anti-panic function for working on fixed ropes
+Pro universe
+CONNECT ADJUST
+CONNECT ADJUST
+Adjustable single lanyard for climbing and mountaineering
+Sport universe
+Close
+Close

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>中国登山协会关于公布2026年10月培训计划的通知 - 中国登山协会官方网站</title>
+  <meta name="keywords" content="中国登山协会" /> 
+  <meta name="description" content="中国登山协会" /> 
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /> 
+  <meta name="viewport" content="width=device-width,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no" />
+  <link href="https://xhjs.sports.cn/cmasportsnew/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://xhjs.sports.cn/cmasportsnew/css/style.css" rel="stylesheet"/> 
+
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6"><a target="_blank" href="" class="logo"><img src="https://xhimg.sports.cn/Image/allimg/260702/99-260F2093226329.png" alt="中国登山协会"></a></div>
+      <div class="col-lg-6 flex align-center justify-right">
+        <div class="header-right">
+          <div class="search">
+            <input type="text" class='search-input' placeholder="请输入关键词" id="keyword">
+			<input type="button" class='btn-search' id="search">
+          </div>  
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="navbar navbar-expand-lg main-navbar">
+  <div class="container">
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" 
+            data-bs-target="#mainNavOffcanvas" aria-controls="mainNavOffcanvas" 
+            aria-label="切换导航">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mainNavOffcanvas" 
+          aria-labelledby="mainNavOffcanvasLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="mainNavOffcanvasLabel">导航</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" 
+                aria-label="关闭"></button>
+      </div>
+
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" target="_blank" href="/">首页</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" target="_blank" href="/tzgg/">通知公告</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" target="_blank" href="/xwzx/">新闻资讯</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" target="_blank" href="/zgzd">中国之队</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">赛事活动</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" target="_blank" href="#" role="button" 
+              data-bs-toggle="dropdown" aria-expanded="false">
+              行业规范
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" target="_blank" href="/hygf/znzy">指南指引</a></li>
+            <li><a class="dropdown-item" target="_blank" href="/hygf/glbf">管理办法</a></li>
+            <li><a class="dropdown-item" target="_blank" href="/hygf/hybz">行业标准</a></li>
+            <li><a class="dropdown-item" target="_blank" href="/hygf/jsgz">竞赛规则</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" target="_blank" href="#" role="button" 
+              data-bs-toggle="dropdown" aria-expanded="false">
+            信息系统
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" target="_blank" href="https://www.climbingchina.net/">攀岩中国</a></li>
+            <li><a class="dropdown-item" target="_blank" href="http://skimo.chipskill.com/">滑雪登山</a></li>
+            <li><a class="dropdown-item" target="_blank" href="/gyxh/2025/0307/700478.html">中登协户外运动机构服务平台</a></li>
+            <li><a class="dropdown-item" target="_blank" href="/gyxh/2022/0715/700477.html">中登协户外教培平台</a></li>
+            <li><a class="dropdown-item" target="_blank" href="https://www.climbingchina.net/cmay/index.html">青少年攀岩</a></li>
+            <li><a class="dropdown-item" target="_blank" href="/zt/xxpt/index.html">中国登山户外运动事故信息平台</a></li>
+            <li><a class="dropdown-item" target="_blank" href="https://cmatrailreg.cmasports.cn/#/login?role=company">全国山地越野跑赛事监管平台</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" target="_blank" href="#" role="button" 
+              data-bs-toggle="dropdown" aria-expanded="false">
+            关于协会
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" target="_blank" href="/gyxh/2013/0427/700520.html">协会简介</a></li>
+            <li><a class="dropdown-item" target="_blank" href="/gyxh/2013/0427/700521.html">发展历程</a></li>
+            <li><a class="dropdown-item" target="_blank" href="/gyxh/2013/0319/700519.html">章程</a></li>
+            <li><a class="dropdown-item" target="_blank" href="/gyxh/2013/0308/700518.html">领导机构</a></li>
+            <li><a class="dropdown-item" target="_blank" href="/gyxh/2024/0531/700522.html">联系我们</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section class="container"><img src="https://xhjs.sports.cn/cmasportsnew/images/banner.jpg" alt=""></section>
+
+<main class="container">
+  <ul class="breadcrumb mgt30">
+    <span>当前位置：</span>
+    <li><a target="_blank" href="/">首页</a></li>
+    <li><a href="https://www.cmasports.cn/tzgg/ky/">科研培训</a></li>
+  </ul>
+  <div class="article-box">
+    <section class='page-header'>
+      <h2>中国登山协会关于公布2026年10月培训计划的通知</h2>
+      <p>2026-10-12 09:09 中国登山协会</p>
+    </section>
+    <section class='page-main'>
+     <p>
+	各相关单位：</p>
+<p>
+	　　为贯彻落实&ldquo;服务、引导、规范&rdquo;的工作方针，加强登山户外运动各领域专项知识与技能培训工作的普及推广，现将10月份中国登山协会各类别培训计划安排通知如下：</p>
+<p>
+	<strong>　　一、培训对象</strong></p>
+<p>
+	　　登山户外运动相关从业者、爱好者等。</p>
+<p>
+	<strong>　　二、每期培训班培训人数及要求</strong></p>
+<p>
+	　　1.每期培训班需配备1名课程总监，并按照要求及规定比例配备培训教师；</p>
+<p>
+	　　2.高空操作类的课程，培训教师与学员配比不低于1:8,每期学员上限32人；</p>
+<p>
+	　　3.非高空操作类课程，培训教师与学员配比不低于1:12,每期学员上限36人。</p>
+<p>
+	　　4.培训班人数低于16人的，不建议开班。</p>
+<p>
+	<strong>　　三、培训计划</strong></p>
+<p>
+	　　培训计划详见&ldquo;中国登山协会户外教培平台(小程序)&rdquo;。</p>
+<p>
+	<strong>　　四、培训费标准及有关要求</strong></p>
+<p>
+	　　1.培训费用有关标准与公示，详见&ldquo;信用中国&rdquo;。</p>
+<p>
+	　　2.开班前12天取消报名，全额退款；开班前6-11天取消报名，培训费半额退款；开班前5天取消报名，培训费不予退还；取消报名所产生的相应手续费，需自行承担。</p>
+<p>
+	<strong>　　五、培训报名</strong></p>
+<p>
+	　　请扫描登录&ldquo;中国登山协会户外教培平台(小程序)&rdquo;完成报名与缴费，并查看各类别培训课程详情。</p>
+<p style="text-align: center;">
+	<img alt="" src="https://xhimg.sports.cn/Image/allimg/261012/99-26101209135AR.png" /></p>
+<p>
+	<strong>　　六、培训证书</strong></p>
+<p>
+	　　认真参加培训，学习态度端正，经考核通过，将获得由中国登山协会颁发的培训证书，该证书可在&ldquo;中国登山协会户外教培平台-个人中心-我的证书&rdquo;中查询并下载。</p>
+<p style="text-align: right;">
+	　　中国登山协会</p>
+<p style="text-align: right;">
+	　　2026年10月12日</p>
+
+    </section>
+  </div>
+</main>
+
+<script src="https://xhjs.sports.cn/jquery/jquery.ho20250623.min.js"></script>
+<footer>
+  <div class="container">
+    <a target="_blank" href="http://www.sports.cn/about/company.html">关于华奥星空</a> - 
+    <a target="_blank" href="http://www.sports.cn/about/privacy.html">隐私保护</a> - 
+    <a target="_blank" href="http://www.sports.cn/about/ads.html">广告服务</a> - 
+    <a target="_blank" href="https://www.sports.cn/hr/index.html">招聘信息</a> - 
+    <a target="_blank" href="http://www.sports.cn/about/contactus.html">联系我们</a><br>
+      中国登山协会版权所有 本网站由<a target="_blank" href="http://www.sports.cn/">华奥星空</a>科技发展有限公司提供制作及技术支持<br>  
+    <a target="_blank" href="https://beian.miit.gov.cn/#/Integrated/index">ICP经营许可证：京ICP备2023005903号-2</a>  
+    <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010102004199">京公网安备 11010102004199号</a><br>
+      客服及报障电话：010-67158866-800 联系邮箱：<a target="_blank" href="mailto:tizongwork@sports.cn" class="en">tizongwork@sports.cn</a>
+  </div>
+</footer>
+<script>
+	$().ready(function () {
+	    $("#search").click(function () {
+	        var keyword = $("#keyword").val().trim();
+	        window.open("/search/?keyword=" + escape(keyword));
+	        return false;
+	    });
+
+	    $("#keyword").on("keypress", function (event) {
+	        if (event.keyCode == 13) {
+	            var keyword = $("#keyword").val().trim();
+	            window.open("/search/?keyword=" + escape(keyword));
+	        }
+	    });
+
+	});
+</script>
+
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?6b2ccfb375e6ca248b22da901e026115";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+<script src="https://xhjs.sports.cn/cmasportsnew/js/bootstrap.min.js"></script>
+</body>
+</html>

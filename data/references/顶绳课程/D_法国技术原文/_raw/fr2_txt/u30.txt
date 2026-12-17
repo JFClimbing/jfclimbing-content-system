@@ -1,0 +1,113 @@
+﻿Auto-assurage : escalade en solo le long d’une ou deux corde(s) fixe(s)
+Techniques d’experts
+Avertissement
+Avertissement
+Lisez attentivement les notices techniques des produits utilisés dans ce conseil avant de le consulter. Vous devez avoir compris les informations de la notice technique pour pouvoir comprendre ce complément d’informations.
+Maîtriser ces techniques nécessite une formation et un entraînement spécifique. Validez avec un professionnel votre capacité à refaire la manipulation, seul, en toute sécurité, avant de la reproduire en autonomie.
+Nous donnons des exemples de techniques liées à votre activité. Il peut en exister d’autres que nous ne décrivons pas ici.
+Important :
+En escalade, ou alpinisme, la cordée est le premier gage de sécurité.
+Il est recommandé de ne pas évoluer seul : l’escalade en cordée reste la meilleure des solutions, qui permet notamment la vérification mutuelle entre équipiers (partner check).
+Cette page présente des solutions matérielles pour la progression en auto-assurage. De nombreuses autres compétences sont indispensables pour cette activité, par exemple, installation des cordes, auto-secours vers le haut ou vers le bas.
+Cette page traite de l’escalade le long d’une corde fixe d’assurage, sans prise d’appui sur la corde (sauf repos). La remontée sur corde de progression (spéléologie, big wall, secours en crevasse, himalayisme) n’est pas abordée ici.
+En cas d’incident entraînant l’inconscience (par exemple, chute du grimpeur, choc suite à une chute de pierres) le secours sera difficile. Ne grimpez pas en solo sans avoir prévenu un tiers de votre destination et de votre horaire de retour.
+Aucune solution n’est universelle, l’adaptation de nos propositions techniques, aux contraintes de votre terrain, est indispensable.
+La bonne compréhension des solutions proposées dans ce complément d’information impose d’avoir lu, compris et assimilé les notices d’utilisation de tous les appareils concernés.
+En escalade, ou alpinisme, la cordée est le premier gage de sécurité.
+Néanmoins l’escalade en solo sur corde fixe est une option, que de nombreux grimpeurs ont expérimentée avec diverses solutions techniques.
+Petzl n’a pas conçu d’appareil pour cette activité, mais un usage dérivé de certains bloqueurs est possible pour les utilisateurs experts.
+Les performances suivantes sont indispensables pour tout système d’auto-assurage :
+Blocage efficace et instantané dans toutes les situations.
+Coulissement aisé le long de la corde pendant l’ascension.
+Redondance de l’assurage.
+Confort et facilité d’utilisation.
+Assurage permanent lors de l’ascension et de toutes les manipulations.
+Parmi les choix techniques à faire par le grimpeur devant chaque situation, un choix est essentiel : c'est le niveau de redondance qui lui semble approprié. Ce niveau de redondance va impacter la complexité du système d’assurage, mais aussi sa robustesse.
+Introduction au principe de redondance de l’assurage
+Considérant le possible dysfonctionnement d’un système unique d’assurage (par exemple, en cas d’incident, de mauvaise manipulation ou mauvaise installation), Petzl préconise l’utilisation de deux systèmes.
+Le second système est redondant, il est installé à titre de doublure pour garantir la continuité de l’assurage, même en cas de défaillance de l’un ou l’autre des systèmes.
+Pour un maximum d’efficacité, les deux systèmes doivent être complètement indépendants, pour que l’éventuelle cause de défaillance d’un système ne puisse pas affecter l’autre système simultanément. Toute interférence entre les deux systèmes doit être évitée.
+Il est intéressant d’utiliser deux systèmes différents pour limiter le risque de répéter la même erreur deux fois (par exemple, oublier deux fois d’activer la gâchette d’une MICRO TRAXION : mieux vaut utiliser une NANO TRAXION et une MICRO TRAXION que deux MICRO TRAXION).
+Petzl ne recommande pas l’utilisation d’un bloqueur unique pour l’auto-assurage
+L’utilisation d’un bloqueur unique est techniquement envisageable, cependant des accidents ont été décrits malgré l’expertise des pratiquants.
+Les risques sont bien réels sur le terrain, c’est pourquoi Petzl préconise l’emploi d’un système incluant la redondance de l’assurage.
+En effet :
+Vous évoluez seul en hauteur.
+Une mauvaise manipulation est toujours possible.
+Les bloqueurs ne sont pas conçus pour l’escalade auto-assurée.
+Notes :
+Il est important de garder avec soi un descendeur (GRIGRI) et un système de pédale (bloqueur de secours TIBLOC + ANNEAU) qui permettront d’évoluer sur la corde en cas d’échec de l’escalade.
+Les toits et traversées complexifient le système, ils nécessitent de nombreux points de renvoi et une multiplication des précautions. Renouvelez votre analyse des risques devant ces cas particuliers.
+L’installation de la corde est capitale pour la sécurité et le confort du grimpeur. Elle doit être réalisée avec soin, notamment en limitant au maximum les frottements sur le rocher (utilisez des fractionnements ou des déviations), en choisissant des ancrages fiables dans l’axe de la voie, en s’assurant de la bonne longueur de corde, en limitant les zones d’exposition lors de l’accès à l’escalade.
+Installation pour l’auto-assurage sur deux cordes avec deux bloqueurs :
+Chaque bloqueur est installé sur une corde différente.
+Avantages :
+Meilleure protection en cas de risques pour la corde.
+Confortable, permet de ne porter qu’un harnais cuissard sans bretelles.
+Coulissement efficace du système sur les cordes.
+Facilite le passage du mode montée au mode descente, en détendant une des deux cordes pour installer le GRIGRI avant de déconnecter les deux poulies-bloqueurs.
+Inconvénients :
+Double la longueur de corde nécessaire.
+Pas de redondance au niveau du mousqueton : une grande attention doit être portée au moment de son installation, de sa fermeture et de son verrouillage. Le fait de n’avoir qu’un mousqueton, juste sous les yeux, facilite sa surveillance en cours d’ascension. Seul l’ATTACHE BAR est préconisé pour cet usage, car sa barrette limite les risques de mauvaise fermeture et de mauvais verrouillage.
+Solution à ne réaliser qu’avec NANO TRAXION ou MICRO TRAXION, car ces poulies compactes ont des flasques lisses et n’interfèreront pas l’une avec l’autre.
+Notes :
+Dans un souci de redondance, il est possible de connecter chaque poulie-bloqueur sur un mousqueton indépendant (en prenant soin d’installer les bagues à l’opposé l’une de l’autre). Cependant, les mouvements parasites entre les deux appareils peuvent être plus nombreux et la vérification visuelle moins aisée.
+Installation pour l’auto-assurage sur une seule corde portant deux bloqueurs
+La redondance est réalisée uniquement au niveau des bloqueurs, l’installation de la corde doit être parfaite (notamment absence de frottements, qualité des ancrages, non exposition aux chutes de pierres).
+Avantages :
+Permet d’être relativement léger si l’approche est longue (une seule longueur de corde).
+Coulissement du système sur la corde, sans tirage.
+Inconvénients :
+Impose l’utilisation de bretelles de torse pour une traction adéquate du bloqueur supérieur.
+Le principe de redondance n’est pas respecté en ce qui concerne la corde d’assurage. ATTENTION, un frottement répétitif sur le rocher peut rapidement couper votre seule corde (voir vidéo).
+Notes :
+La dégaine évite les chocs entre les appareils, mais ne doit pas nuire au confort : choisissez sa longueur pour que les bretelles ne tirent pas autour du cou lors des repos, ou des chutes.
+Exemple d'usure prématurée d'une corde fixe :
+Exemples d’appareils non autorisés pour l’auto-assurage
+Aucun appareil Petzl n’a été, à ce jour, spécifiquement conçu pour l’escalade auto-assurée. Les appareils ci-dessous sont non autorisés avec l’auto-assurage (liste non exhaustive).
+SHUNT
+Auto-assurage non autorisé.
+Danger élevé dans les dévers ou dalles où l’appui de l’appareil sur le corps peut empêcher le blocage. Absence de blocage si l’utilisateur attrape l’appareil lors de la chute. Risque de retournement entraînant la possibilité de perdre la corde.
+RESCUCENDER
+Auto-assurage non autorisé.
+Danger élevé dans les dévers ou dalles où l’appui de l’appareil sur le corps peut empêcher le blocage. Absence de blocage si l’utilisateur attrape l’appareil lors de la chute.
+GRIGRI
+Auto-assurage non autorisé.
+Pas de coulissement sur la corde sans intervention manuelle de l’utilisateur. L’utilisateur doit garder la main sur la corde en tout temps, il ne peut donc pas grimper.
+NEOX
+Auto-assurage non autorisé.
+L’utilisateur doit garder la main sur la corde en tout temps, il ne peut donc pas grimper.
+Complément : introduction à l'analyse des risques
+Les risques varient suivant les situations, faites votre propre analyse !
+Exemples de risques liés à l’installation :
+L’accès par le haut présente un risque de chute avant l’installation de la corde, soyez vigilant lors de votre approche de l’ancrage.
+Attention aux chutes de pierres lors de l’accès par le haut et lors des mouvements de corde.
+Rupture de l’ancrage ou de la corde : adaptez votre installation au site, choisissez un ancrage solide sur deux points triangulés, sans frottement possible de la corde sur une arête, ou un rocher saillant. Une protection de corde peut s’avérer indispensable.
+Dépassement du relais et chute facteur 2. Restez toujours en aval de votre point d’assurage, prévoyez votre installation pour accès et retour en conséquence.
+Risque de retour au sol : dans les premiers mètres d’escalade, même avec un système bien installé, vous pourrez heurter le sol en cas de chute, en raison de l’élasticité de la corde. L’allongement sous charge d’une corde est d’environ 10 %. Si votre voie fait 50 m, vous risquez un retour au sol, pour un simple repos, dans les cinq premiers mètres d’ascension.
+Exemples de risques liés aux manipulations :
+Défaillance d’un appareil : mauvaise connexion, désactivation de la gâchette ou ouverture d’un flasque en cours d’utilisation (frottements, objets gênants).
+Perte d’un appareil lors du passage du système de montée à celui de descente.
+Perte de la corde : effectuez vos manipulations sans vous dissocier complètement de la corde, si vous la laissez penduler, un léger dévers suffira à la rendre inaccessible.
+Corde détendue : si le lest en bas de corde est insuffisant, le système coulisse moins vite que vous ne grimpez, vous créez des boucles de mou entre vous et l’ancrage. La hauteur de chute devient plus importante.
+Conseils techniques - Escalade en salle et en falaise
+Vidéo - Comment réaliser et utiliser une dégaine à rallonge ?
+Vidéo - Comment réaliser et utiliser une dégaine à rallonge ?
+En cours de consultation
+Auto-assurage : escalade en solo le long d’une ou deux corde(s) fixe(s)
+Auto-assurage : escalade en solo le long d’une ou deux corde(s) fixe(s)
+Test de compatibilité des mousquetons
+Test de compatibilité des mousquetons
+Choix de mousqueton pour connecter un GRIGRI ou NEOX au harnais
+Choix de mousqueton pour connecter un GRIGRI ou NEOX au harnais
+Les différentes formes de mousquetons
+Les différentes formes de mousquetons
+Les systèmes de verrouillage de mousquetons
+Les systèmes de verrouillage de mousquetons
+NEOX, spécialiste de l’assurage en tête
+NEOX, spécialiste de l’assurage en tête
+Remontée sur corde avec GRIGRI, GRIGRI + et NEOX
+Remontée sur corde avec GRIGRI, GRIGRI + et NEOX
+Diapositive précédente
+Diapositive suivante
+<div class="carousel-wrapper" data-ga4-list-id="pdp-products-recos" data-ga4-list-name="

@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="application-name" content="广东体育职业技术学院继续教育学院" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="renderer" content="webkit" />
+    <meta name="format-detection" content="telephone=no, email=no">
+    <meta name="HandheldFriendly" content="true" />
+    <meta name ="SiteName" content = "广东体育职业技术学院继续教育学院" />
+<meta name ="SiteDomain" content = "www.gdtzy.edu.cn" />
+<meta name ="SiteIDCode" content = "001" />
+<meta name ="ColumnName" content = "培训信息" />
+<meta name ="ColumnDescription" content = "培训信息" />
+<meta name ="ColumnKeywords" content = "培训信息" />
+<meta name ="ColumnType" content = "培训信息" />
+<meta name ="ArticleTitle" content = "关于举办2026年第一期攀岩社会体育指导员培训班的通知" />
+<meta name ="PubDate" content = "2026-05-11 16:27" />
+<meta name ="ContentSource" content = "本站发布" />
+<meta name ="Keywords" content = ",关于,举办,第一,攀岩,社会体育指导员" />
+<meta name ="Author" content = "" />
+<meta name ="Description" content = "点击链接下载文件：
+关于举办2026年第一期攀岩社会体育指导员培训班的通知.pdf" />
+<meta name ="Image" content = "http://www.gdtzy.edu.cn/upload/pxb/contentmanage/article/image/2026/05/11/2182563a19bb4787b8e97160d02bc40c.jpg" />
+<meta name ="Url" content = "http://www.gdtzy.edu.cn/pxb/pxxx/content_20943" />
+<meta name ="SiteId" content = "24" />
+
+      
+    <title>关于举办2026年第一期攀岩社会体育指导员培训班的通知_培训信息_广东体育职业技术学院继续教育学院</title>
+    <link href="/content/_common/assets/content/font-awesome.min.css?v=eZrrJcwDc_3uDhsdt61sL2oOBY362qM3lon1gyExkL0" rel="stylesheet" />
+    <link href="/content/_common/base/css/fontpower-webfont.css?v=s9cOw4BG4-2AKiRw7Gd-c4xe3gJ2nW9OfSVGyA6p9v0" rel="stylesheet" />
+    <link href="/content/_common/base/css/power.css?v=WnNqrFjvdHXbbPy4Mh5VMh8Jl0d24BPTJqimKPVdSnE" rel="stylesheet" />
+    
+
+<script src="/content/_common/assets/scripts/jquery.min.js?v=_JqT3SQfawRcv_BIHPThkBvs0OEvtFFmqPF_lYI_Cxo"></script>
+<script src="/content/_common/assets/scripts/jquery-migrate.min.js?v=UnTxHm-zKuDPLfufgEMnKGXDl6fEIjtM-n1Q6lL73ok"></script>
+    <script src="/content/_common/assets/scripts/js.cookie.js?v=fSOF1sQ7YWzpm5g9GTJEMuHwRVYeXuKA1RgI-Y-FJkQ"></script>
+    <script src="/content/_common/base/js/webcommon.js?v=ljW6i7rKHEUp59lc_zfhwnswI9i0_GLgUiLfR8GAMUw"></script>
+    <script src="/content/_common/base/js/layer/layer.js?v=7ulLQZouH0p6VGUW90LUI9QTNlL8MitIZ-oprJ0wBTA"></script>
+    <script src="/content/_common/base/js/jquery.superslide.js?v=-uTqIzBVTtTOpcse3fJI4HgptWeGwENKZhqVGlgg0aI"></script>
+    <script src="/content/_common/assets/scripts/qrcode.min.js?v=VwTSk-oDc8NacK7415pFFRIgTj-o9BNTdIxOht_a-q0"></script>
+    <script src="/content/_common/base/js/power.core.js?v=8B-qaqOa0flfLmS1BMQMRXVWMXaQKGwTRIM9e84XxC8"></script>
+    <script src="/content/_common/base/js/power.security.csrf.js?v=-NeDFzKy4NqA-WcwXnwG7GQS7J55rKlQwwA1P9qfbCQ"></script>
+    <script src="/content/_common/base/js/power.config.js?v=bUYOyoMKqMQFilb_4cUc_a6d5msBcDQDhxSMEXrQQFc"></script>
+    <script src="/content/_common/base/js/power.loadgrayscale.js?v=tSaIbhddqyAHEWXm2Q3XnODfNUXEf599_9HDO-S9CF8"></script>
+    <script src="/content/_common/assets/scripts/js-xss-1.0.14.js?v=gXfKF4SfsQggRzt5--R_1qzX_ALk0NUX4SyKT4W9CVM"></script>
+    <script src="/content/_common/base/js/power.ui.captcha.js?v=qCZV4d3Vfekr7FIZCC3pHlRiYJNURLmoLsjxI_UQ2g4"></script>
+    <script src="/content/_common/base/js/power.ui.js?v=dzxdCRk-tCmkPLzVW16gMY5Go0SsnQaYwZ7SGgTfgEA"></script>
+    
+    <link href="/content/pxb/base/css/module.css?v=M_H84RaGgrl9fcVbd8qn5__X_9-cDCqmLV01jA_X9Ik" rel="stylesheet" type="text/css" />
+    <link href="/content/pxb/base/css/default.css?v=jVo0AhuXbXYoIilbT3J14U8rXRpHa4xE4f53OXEVB0Q" rel="stylesheet" type="text/css" />
+    
+    <link href="/content/_common/assets/content/font-awesome.css?v=gfDhRl3xDUFUNMqWDZqBb_HAUP5g0UakB2oDBBo5DbA" rel="stylesheet" />
+    <link href="/content/_common/base/css/power-comment.css?v=Bd-9dNNh5g5xe4p9NpBja_U8MSRa20sdpT-5IYr2spg" rel="stylesheet" />
+    <link href="/content/pxb/contentmanage/css/page.css?v=HqiLxDPNwd0LPlGh15hFu9kqQnv5HBsFE-SGb4RYyH4" rel="stylesheet" />
+
+
+</head>
+<body>
+    
+<script src="/content/_common/base/js/browserlowversiontips.js?v=yH_JdCZy2ZcBLA1CwDPW_oX4-3B4GKuVF_uzQmusA-Q"></script>
+<script>
+</script>
+    
+
+
+<input type="hidden" id="anonymouslikeandcollect" value="False" />
+<input type="hidden" id="addlikeurl" data-addlikes="/pxb/contentmanage/ajax/ajaxaddanonymouslike" />
+<input type="hidden" id="addfavoriteurl" data-addfavorites="/pxb/contentmanage/ajax/ajaxaddanonymousfavorite" />
+<script>
+    window.onload = function() {
+        // 从隐藏输入框获取登录状态
+        var login = document.getElementById('anonymouslikeandcollect').value === 'True';
+
+        // 获取 likes 和 favorites 数据
+        var likes = JSON.parse(localStorage.getItem('likes') || '[]');
+        var favorites = JSON.parse(localStorage.getItem('favorites') || '[]');
+
+        // 检查 likes 或 favorites 是否有值
+        var hasLikes = likes.length > 0;
+        var hasFavorites = favorites.length > 0;
+
+        // 如果登录且有数据，则发送 AJAX 请求
+        if (login && (hasLikes || hasFavorites)) {
+            // 发送 likes 数据的 AJAX 请求
+            if (hasLikes) {
+                var url = $("#addlikeurl").data().addlikes;
+                var text = JSON.stringify(likes);
+                $.ajax({
+                    url: url,
+                    type: 'POST',
+                    data: { 'likeAndFavoriteViewModel': text },
+                    success: function (data) {
+                        if (data.status == 0) {
+                            
+                        } else if (data.status == 1) {
+                            localStorage.removeItem('likes');
+                        }
+                    },
+                    error: function(xhr, status, error) {
+                        console.error('Error syncing likes:', error);
+                    }
+                });
+            }
+
+            // 发送 favorites 数据的 AJAX 请求
+            if (hasFavorites) {
+                var url = $("#addfavoriteurl").data().addfavorites;
+                var text = JSON.stringify(favorites);
+                $.ajax({
+                    url: url,
+                    type: 'POST',
+                    data: { 'likeAndFavoriteViewModel': text },
+                    success: function (data) {
+                        if (data.status == 0) {
+
+                        } else if (data.status == 1) {
+                            localStorage.removeItem('favorites');
+                        }
+                    },
+                    error: function(xhr, status, error) {
+                        console.error('Error syncing favorites:', error);
+                    }
+                });
+            }
+        }
+    };
+</script>
+    
+<div class="wrap">
+    
+
+
+
+<div class="topBar">
+    <div class="siteWidth clearfix">
+        <span class="links">
+            <dl class="phone">
+                <dt><a href="/ForceUserAgent/ForceUserAgent?useragent=phone">手机版</a></dt>
+                <dd><div data-content="http://www.gdtzy.edu.cn/pxb/pxxx/content_20943" data-powertype="qrcode" data-size="100"></div><i></i></dd>
+            </dl>
+            <s class="split">|</s>
+            
+
+<dl class="site" id="siteLast">
+    <dt>站群导航</dt>
+    <dd>
+            <h3 class="h"><span><a href="http://www.gdtzy.edu.cn" target="_bank">主站</a></span></h3>
+                <h3><span>管理机构</span><i></i></h3>
+                <ul>
+                            <li><a href="http://www.gdtzy.edu.cn/bgs">党政办公室</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/dwbgs">组织宣传统战部</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/jjjcs">纪检室（审计工作部）</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/xsgzc">学生工作部</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/rsc">人力资源部</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/jwc">教务部</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/zwc">总务后勤部</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/cwk">财务科</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/zsjybgs">招生信息网</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/jyxx">就业信息网</a></li>
+                </ul>
+                <h3><span>系部站点</span><i></i></h3>
+                <ul>
+                            <li><a href="http://www.gdtzy.edu.cn/jjty">竞技体育学院</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/tyysx">社会体育学院</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/tyglx">体育管理学院</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/tybjx">体育健康学院</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/mkszyxy">马克思主义学院</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/pxb">继续教育学院</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/jcjxb">基础教学部</a></li>
+                </ul>
+                <h3><span>教辅机构</span><i></i></h3>
+                <ul>
+                            <li><a href="http://www.gdtzy.edu.cn/xlc">训练场馆中心</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/txzx">图书与信息技术服务中心</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/kjzx">科技中心</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/yws">医务所</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/tsg">图书馆</a></li>
+                </ul>
+                <h3><span>其它机构</span><i></i></h3>
+                <ul>
+                            <li><a href="http://www.gdtzy.edu.cn/tw">团委</a></li>
+                </ul>
+                <h3><span>专题专栏</span><i></i></h3>
+                <ul>
+                            <li><a href="http://www.gdtzy.edu.cn/sgyszl">评审专栏</a></li>
+                            <li><a href="http://www.gdtzy.edu.cn/dsxxjy">理论学习</a></li>
+                </ul>
+    </dd>
+</dl>
+            <script>hover($("#siteLast"),"on"); //显示站群导航 </script>
+        </span>
+        欢迎光临 广东体育职业技术学院继续教育学院 !
+    </div>
+</div>
+<!-- header S -->
+<header id="header">
+    <div class="siteWidth">
+        <h1 class="logo" title="广东体育职业技术学院继续教育学院">
+            <a href="http://www.gdtzy.edu.cn/pxb"><img src="/content/pxb/base/img/logo.png" /></a>
+        </h1>
+        
+<link href="/content/_common/search/css/modal.css?v=4GMyKC5VWxoNHQBXL0og_GmY6pcxdSLoGyFQ459Mfa8" rel="stylesheet" />
+<div class="s-form">
+    <div class="input-box">
+        <input type="text" class="from-control" id="inputkeyword" maxlength="50" name="wd" data-url="/pxb/s?ac=w" placeholder="请输入关键词" spellcheck="false">
+        <div class="dropdown-word dropdown-word-subsite">
+            <ul></ul>
+        </div>
+    </div>
+    <div class="btn-box">
+
+        <input type="submit" id="search" class="btn search" data-val-captcha-visible-url="/captcha/IsValCodeVisible" onclick="gSearch();" value="搜 索">
+
+    </div>
+    
+
+
+<div class="s-hot-search" style="float: none;" hidden>
+    <span>热门搜索：</span>
+</div>
+
+<script type="text/javascript">
+    $(function () {
+        $.ajax({
+            type: 'get',
+            url: '/SearchKeyword/AjaxGetHotSearch',
+            data: { 'count': 4 },
+            dataType: 'json',
+            success: function (data) {
+                if (data) {
+                    $(".s-hot-search").show();
+                    var keywords = data.split(',');
+                    var aHtml = "";
+                    for (var i = 0; i < keywords.length; i++) {
+                        var searchUrl = '/pxb/s?sid=0&wd=' + keywords[i];
+                        aHtml += '<a href="javascript:void(0);" data-searchurl="' + searchUrl + '" title="' + keywords[i] + '">' + getKeyword(keywords[i]) + '</a>';
+                        if (i < keywords.length - 1) {
+                            aHtml += " <span> | </span>";
+                        }
+                    }
+
+                    $(".s-hot-search span").after(aHtml);
+                } else {
+                    $(".s-hot-search").hide();
+                }
+            }
+        });
+
+        function getKeyword(keyword) {
+            if (keyword.length > 10) {
+                return keyword.substring(0, 10) + "...";
+            } else {
+                return keyword;
+            }
+        }
+    })
+</script>
+</div>
+
+
+<div id="VolidateCodeDiv" class="modal in" aria-hidden="false" style="display: none;">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close"><span aria-hidden="true">×</span></button>
+                <h4 class="modal-title">搜索过于频繁，请输入验证码</h4>
+            </div>
+            <div class="modal-body">
+                <div class="container-fluid">
+                    <div style="max-height: 600px;">
+                        <input id='js-ticket-search' name='CaptchaTicket' type='hidden' data-val='true' data-val-required='请点击验证!'>
+                        <input id='js-ticketId-search' name='CaptchaTicketId' type='hidden'>
+                        <input id='js-btn-verify-search' type='button' value='点击验证' class='form-control btn btn-gray btn-block'>
+                        <span class='field-validation-valid' hidden data-valmsg-for='Ticket' id='captchaticketvalid-search' data-valmsg-replace='true'></span>
+                        <input data-val="true" data-val-captcha-url="/captcha/validate" id="SearchValidateCode" type="hidden">
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a class="btn btn-sm btn-primary" id="confirmNotApprove" data-ajax="true" data-id="search">确定</a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal-backdrop in"></div>
+<script src="/content/_common/base/js/power.security.csrf.js?v=-NeDFzKy4NqA-WcwXnwG7GQS7J55rKlQwwA1P9qfbCQ"></script>
+<script src="/content/_common/fulltextsearch/js/default-site-search-box.js?v=ACbRoVJ1FKhz3DPPasjDsHsQ1_UuxB_R9plewrmw4O4"></script>
+<script src="/content/_common/fulltextsearch/js/power.fulltextsearch.captchamodal.js?v=xi94hUdgZ170pmxL0k0TGjz9ofVU68k7E9l1p_G4KYc"></script>
+<script src="/content/_common/fulltextsearch/js/power.fulltextsearch.wordselect.js?v=7kwztIYCApMr45et6iWJ_WrdP4LBiURt5p0JCB0P0R8"></script>
+<script>
+    document.getElementById("inputkeyword").onkeydown = function (e) {
+        e = e || window.event;
+        if (e.keyCode == 13) {
+            gSearch();
+        }
+    };
+
+    function checkChinese(obj) {
+        if (obj.length != 0) {
+            if (obj.match(/^[\u4e00-\u9fa5]+$/))
+                return true;
+            else
+                return false;
+        } else {
+            return false;
+        }
+    }
+    function textlength(str) {
+        var len = 0;
+        for (var i = 0; i < str.length; i++) {
+            var c = str.charCodeAt(i);
+            //单字节加1
+            if ((c >= 0x0001 && c <= 0x007e) || (0xff60 <= c && c <= 0xff9f)) {
+                len++;
+            }
+            else {
+                len += 2;
+            }
+        }
+
+        return len;
+    };
+
+    function gSearch() {
+        var normalsearch = $("#normalsearch").val();
+        var searchitemid = $('#searchitemid').val();
+        var keyword = document.getElementById('inputkeyword').value;
+
+        var kword = '';
+        var isSearch = true;
+        // 判断关键词是否含有空格
+        if (keyword.indexOf(" ") > -1) {
+            var arr = keyword.split(' ');
+            var ii = arr.length;
+            while (ii--) {
+                // 判断是中文还是英文
+                if (checkChinese(arr[ii])) {
+                    //判断中文字节是否大于2个字，少于2个字移除。
+                    if (textlength(arr[ii]) < 4) {
+                        arr.splice(ii, 1);
+                    }
+                }
+            }
+
+            kword = arr.join(' ');
+        }
+        else {
+            // 不含有空格就判断是中文还是英文
+                if (keyword.length < 2) {
+                    //判断中文字节是否大于2个字，少于2个字提示。
+                    alert("搜索关键词要大于2个字！");
+                    isSearch = false;
+                } else {
+                    kword = keyword;
+                }
+        }
+
+        //少于2个字不允许搜索。
+        if (!isSearch) {
+            return;
+        }
+
+        keyword = kword;
+
+        if (keyword == '' || keyword == "请输入关键词") {
+            alert("请输入关键词");
+        } else {
+            var params = "";
+            if (normalsearch && normalsearch === 'true') {
+                params += '&st=2' +
+                    '&ns=' +
+                    normalsearch +
+                    '&siid=' +
+                    searchitemid;
+            }
+          validateCode(function () {
+                var captchaTicketId = $("input[name=CaptchaTicketId]").val();
+                var captchaTicket = $("input[name=CaptchaTicket]").val();
+                window.location =
+                    '/pxb/s?sid=24&wd=' +
+                    encodeURIComponent(keyword) +
+                    params +
+                    '&cti=' +
+                    captchaTicketId +
+                    '&ct=' +
+                    captchaTicket;
+            });
+        }
+    }
+</script>
+        <div class="nav">
+            
+<ul id="mainNav" class="mainNav"><li class="li1 first1" id="li-home"><h3 class="h1">
+<a class="a1" href='http://www.gdtzy.edu.cn/pxb'>网站首页</a>
+</h3></li>
+<li class="li1 hasUl1 " id="li-xygk"><h3 class="h1">
+<a class="a1" href="/pxb/xygk" title="&#x5B66;&#x9662;&#x6982;&#x51B5;">学院概况</a>
+</h3> 
+<ul class="ul1">
+<li class="li2 first2 hasUl2 " id="li-jbgk">
+<h3 class="h2">
+<a class="a2" href="/pxb/xygk/jbgk" title="&#x57FA;&#x672C;&#x6982;&#x51B5;">基本概况</a>
+</h3>
+</li>
+<li class="li2 hasUl2 " id="li-ywfw">
+<h3 class="h2">
+<a class="a2" href="/pxb/xygk/ywfw" title="&#x4E1A;&#x52A1;&#x8303;&#x56F4;">业务范围</a>
+</h3>
+</li>
+<li class="li2 hasUl2 " id="li-gzzd">
+<h3 class="h2">
+<a class="a2" href="/pxb/xygk/gzzd" title="&#x89C4;&#x7AE0;&#x5236;&#x5EA6;">规章制度</a>
+</h3>
+</li>
+<li class="li2 hasUl2 " id="li-hzjl">
+<h3 class="h2">
+<a class="a2" href="/pxb/xygk/hzjl" title="&#x5408;&#x4F5C;&#x4EA4;&#x6D41;">合作交流</a>
+</h3>
+</li>
+<li class="li2 last2 hasUl2 " id="li-lxwm">
+<h3 class="h2">
+<a class="a2" href="/pxb/xygk/lxwm" title="&#x8054;&#x7CFB;&#x6211;&#x4EEC;">联系我们</a>
+</h3>
+</li>
+</ul>
+</li>
+<li class="li1 hasUl1 " id="li-djgz"><h3 class="h1">
+<a class="a1" href="/pxb/djgz" title="&#x515A;&#x5EFA;&#x5DE5;&#x4F5C;">党建工作</a>
+</h3> 
+<ul class="ul1">
+<li class="li2 first2 hasUl2 " id="li-dwdt">
+<h3 class="h2">
+<a class="a2" href="/pxb/djgz/dwdt" title="&#x515A;&#x52A1;&#x52A8;&#x6001;">党务动态</a>
+</h3>
+</li>
+<li class="li2 last2 hasUl2 " id="li-ztjy">
+<h3 class="h2">
+<a class="a2" href="/pxb/djgz/ztjy" title="&#x4E13;&#x9898;&#x5B66;&#x4E60;">专题学习</a>
+</h3>
+</li>
+</ul>
+</li>
+<li class="li1 hasUl1 " id="li-jnpj"><h3 class="h1">
+<a class="a1" href="/pxb/jnpj" title="&#x6280;&#x80FD;&#x8BC4;&#x4EF7;">技能评价</a>
+</h3> 
+<ul class="ul1">
+<li class="li2 first2 hasUl2 " id="li-gzzg">
+<h3 class="h2">
+<a class="a2" href="/pxb/jnpj/gzzg" title="&#x56FD;&#x5BB6;&#x804C;&#x4E1A;&#x8D44;&#x683C;&#x9274;&#x5B9A;">国家职业资格鉴定</a>
+</h3>
+</li>
+<li class="li2 hasUl2 " id="li-zzcp">
+<h3 class="h2">
+<a class="a2" href="/pxb/jnpj/zzcp" title="&#x804C;&#x4E1A;&#x80FD;&#x529B;&#x6D4B;&#x8BC4;">职业能力测评</a>
+</h3>
+</li>
+<li class="li2 hasUl2 " id="li-djrd">
+<h3 class="h2">
+<a class="a2" href="/pxb/jnpj/djrd" title="&#x804C;&#x4E1A;&#x6280;&#x80FD;&#x7B49;&#x7EA7;&#x8BA4;&#x5B9A;">职业技能等级认定</a>
+</h3>
+</li>
+<li class="li2 last2 hasUl2 " id="li-tyzyzzcp">
+<h3 class="h2">
+<a class="a2" href="/pxb/jnpj/tyzyzzcp" title="&#x4F53;&#x80B2;&#x804C;&#x4E1A;&#x81EA;&#x4E3B;&#x6D4B;&#x8BC4;">体育职业自主测评</a>
+</h3>
+</li>
+</ul>
+</li>
+<li class="li1 " id="li-jnpx"><h3 class="h1">
+<a class="a1" href="/pxb/jnpx" title="&#x6280;&#x80FD;&#x57F9;&#x8BAD;">技能培训</a>
+</h3> 
+</li>
+<li class="li1 last1 " id="li-xxwz"><h3 class="h1">
+<a class="a1" href="http://www.gdtzy.edu.cn" rel="noopener noreferrer" target="_blank" title="&#x5B66;&#x6821;&#x7F51;&#x7AD9;">学校网站</a>
+</h3> 
+</li>
+</ul>
+<div id='NodeNavCompleteTag' style='display:none'></div>
+    <script type="text/javascript">
+        (function () {
+            var navST;
+            var navST1;
+            var name = 'mainNav';
+            var t = 200;
+            var type = 2;
+            var removeOn = 'False';
+            var effect = 'slideDown';
+            var appendItem = '#';
+            var li = "#" + name + " li";
+            var index = 0;
+
+            // js中控制当前节点样式。
+            var nodePathStr = '[&quot;pxxx&quot;]';
+            var reg = new RegExp('&quot;', "g");
+            nodePathStr = nodePathStr.replace(reg, '"');
+            if (nodePathStr != '' && nodePathStr != '[]') {
+                var nodePathJson = $.parseJSON(nodePathStr);
+                if (nodePathJson != null && nodePathJson.length > 0) {
+                    for (var i = 0; i < nodePathJson.length; i++) {
+                        var item = nodePathJson[i];
+                        if (item != '' && item != '~/' && item != '~' && item != '/') {
+                            $('#' + name + ' li#li-' + item).addClass('on' + (i + 1));
+                            $('#' + name + ' li#li-' + item).addClass('on1');
+                        }
+                    }
+                }
+            }
+
+            if (!$("#" + name + " .li1").hasClass("on1")) {
+                $("#" + name + " .li1").first().addClass("on1");
+            } //默认第一个加.on1类
+            index = $("#" + name + " .li1").index($("#" + name + " .on1"));
+
+            //鼠标离开导航后，回复默认.on1类位置
+            $("#" + name)
+                .hover(
+                    function () {
+                        if (navST1 != null) {
+                            clearTimeout(navST1);
+                        }
+                    },
+                    function () {
+                        navST1 = setTimeout(function () {
+                            $("#" + name + " .li1").removeClass("on1").eq(index).addClass("on1");
+                        },
+                            500);
+                    }
+                );
+
+            if (type == '1') {
+                li = "#" + name + " .li1";
+            }
+            if (appendItem != '#') { //插入内容
+                var appendHtml = $(appendItem).html();
+                $(li).first().append(appendHtml);
+                $(appendItem).remove();
+            }
+
+            if (type == '3') {
+                $("#" + name + " .on1").find("ul").first().show();
+            }
+
+            $(li)
+                .hover(function () {
+                    var curItem = $(this);
+                    var onNum = (curItem.attr("class").split(" "))[0].replace("li", "");
+                    $(li).removeClass("on" + onNum);
+                    curItem.addClass("on" + onNum);
+                    navST = setTimeout(function () { //延时触发
+
+                        if ($("ul:first", curItem).css("display") != "block") {
+                            $(li + " .ul" + onNum).hide();
+                            if (effect == 'fade') {
+                                $("ul:first", curItem).fadeIn(t);
+                            } else {
+                                $("ul:first", curItem).slideDown(t);
+                            }
+                        };
+                        navST = null;
+                    },
+                        t);
+                },
+                    function () {
+                        if (navST != null) {
+                            clearTimeout(navST);
+                        }
+                        if (type == '1' || type == '2') {
+                            if (effect == 'fade') {
+                                $(this).find("ul").first().fadeOut(t);
+                            } else {
+                                $(this).find("ul").first().slideUp(t);
+                            }
+                        }
+                        if (removeOn == 'True') {
+                            $(this).removeClass("on1");
+                        }
+                    },
+                    t); //end hover
+        })()
+    </script>
+
+        </div>
+    </div>
+</header>
+<!-- header E -->
+<div class="pageBanner"></div>    
+
+
+<!-- content S -->
+<div id="content">
+    <div class="siteWidth">
+    <!-- side S -->
+    <aside class="side">
+        
+
+
+    <div id="datalist"></div>
+<input data-ajax="true" data-ajax-areaName="" data-ajax-cacheMinutes="60" data-ajax-method="Post" data-ajax-mode="after" data-ajax-parameter="{&quot;NodeId&quot;:2300008}" data-ajax-partial-view-name="侧栏-热点资讯" data-ajax-update="#datalist" data-ajax-url="/pxb/Ajax/AjaxPartial" data-ui-type="ajaxpartial" type="hidden"></input>
+    </aside>
+    <!-- side E -->
+    <!-- mainContent S -->
+    <div class="mainContent">
+        <div class="mainBox">
+            <div class="mHd">
+                <div class="path">
+<em>您的位置： </em><a href="/pxb/">首页</a>
+&gt;<a href="/pxb/pxxx" title="培训信息">培训信息</a>&gt;<span>详细内容</span></div>
+                <h3><span>培训信息</span></h3>
+            </div>
+
+                <!-- 正文内容 S -->
+                
+
+
+
+
+                <article class="articleCon">
+                    <div class="printArea" data-power-area='content'>
+                        <!-- 标题 -->
+                        <h2 class="title">
+                            关于举办2026年第一期攀岩社会体育指导员培训班的通知
+                            <div class="subheading"></div>
+                        </h2>
+                        <div class="property">
+                            <span>来源： </span> <span>发布时间：2026-05-11 16:27:12</span> <span>浏览次数：<span data-power-hits-action="/pxb/contentmanage/ajax/getandupdate" data-power-hits-count="38" data-power-hits-id="20943" data-power-hits-mold="article" data-power-hits-nodeid="2300008" data-power-hits-open="true"></span> 次</span> <span class="size">【字体：<a href="javascript:;" data-power-command="reducefont">小</a> <a href="javascript:;" data-power-command="enlargefont">大</a>】</span>
+                        
+
+<span class="" id="content_AdminEdit"></span>
+<script>
+    $(function () {
+        if (20943> 0) {
+            var url = 'http://www.gdtzy.edu.cn/pxb/s3gdtzy/contentmanage/article/ajaxcheckcontentedit/20943';
+            var currentPageUrl = window.location.href;
+
+            var params = new URLSearchParams(currentPageUrl);
+            if (params.has('ispreview') && params.get('ispreview') === 'true') {
+                return;
+            }
+            
+            $.get(url, function (data) {
+                if (data.Code == 0 && data.Url != '') {
+                    $("#content_AdminEdit").html("【<a href='" + data.Url + "' target='_blank'>进入后台编辑</a>】")
+                }
+            })
+        }
+    });
+</script>
+</div>
+                        <!-- 正文 -->
+                        <div class="conTxt" data-power-defaultFontSize="14" data-power-defaultLineHeight="2" data-power-imgMaxWidth="800">
+                            <p style="text-align: center"><img class="pdfiswidthequals" data-uitype="pdf" data-powerurl="/upload/pxb/contentmanage/article/pdf/2026/05/11/202605111627371385.pdf" src="/content/_common/base/img/pdfmr.png"></p><p><br></p><p><br></p><p>点击链接下载文件：</p><p style="line-height: 16px"><img class="attachment-icon" style="vertical-align: middle; margin-right: 2px; max-width: 99%" src="/content/_common/assets/ueditor/dialogs/attachment/fileTypeImages/icon_pdf.gif"><a class="attachment-link" style="color: rgba(0, 102, 204, 1); text-decoration: underline; font-size: 16px" href="/upload/pxb/contentmanage/article/file/2026/05/11/关于举办2026年第一期攀岩社会体育指导员培训班的通知.pdf?t=1778488225089" title="关于举办2026年第一期攀岩社会体育指导员培训班的通知.pdf"><span style="font-size: 16px">关于举办2026年第一期攀岩社会体育指导员培训班的通知.pdf</span></a></p>
+                            
+
+
+
+<div class="auditRecordcss">
+            <span>终审：pxb</span>
+</div>
+                        </div>
+                    </div>
+                    
+
+
+                    
+
+                    
+
+
+    <div id="relativeInfo" style="display: none">
+        <div class="hd"><h3>相关内容</h3></div>
+        <div class="bd">
+            <ul class="infoList" id="relatedContent">
+
+            </ul>
+        </div>
+    </div>
+    <script>
+       if ("True" === "True" && 0 < 10) {
+            $.ajax({
+                url:
+                    "/ContentManage/Ajax/GetRelatedContent?contentId=20943&nodeId=2300008&moldType=Article&count=10&titleLength=200&order=",
+                data: { excludeIds: "", size: 0 },
+                success: function (view) {
+                    if (view.html.trim()) {
+                        $('#relatedContent').append(view.html);
+                        $('#relativeInfo').show();
+                    }
+                }
+            });
+        }
+    </script>
+
+                    <div class="userControl">
+                        
+
+<link href="/content/_common/base/css/share.css?v=Fh_g5XQfC2aRwkoWgSdkJcfWUg9TkIsImKq4ykJ81uM" rel="stylesheet" />
+<div class="bdsharebuttonbox">
+    <div class="hd">分享到：</div>
+    <div class="bd" id="shareButtonBox"></div>
+</div>
+<script src="/content/_common/base/js/jquery.share.js?v=0fe1dhe6QIANhoF4lSf7LrZIzjwd0VDLD3KbCi_IcLA"></script>
+<script>
+
+    $('#shareButtonBox').share({
+        sites: ['qzone', 'wechat', 'weibo'],
+        title: $(document.head).find('[name=ArticleTitle]').attr('content') || document.title,
+        source: $(document.head).find('[name=SiteName]').attr('content') || document.title,
+        image: $('[data-power-area="content"]').find("img").prop('src') || $('img:first').prop('src') || '',
+
+        //微信分享新增参数，以下参数修改后请自行调整share.css对应的样式
+        wechatQrcodeDialogId: "share_weixin_qrcode_dialog_qr", //分享到微信的弹窗ID
+        wechatQrcodeSize: 200 // 分享到微信的二维码大小
+    });
+</script>
+
+                        <a href="javascript:;" class="dyBtn" data-power-command="printarea">【打印正文】</a>
+                    </div>
+                    
+
+
+<div class="others" id="prevAndNextContent"></div>
+<input type="hidden" name="isPreview" value="1" />
+
+<script>
+    if ($("input[name='isPreview']").val() == "1") {
+        $.ajax({
+            url:
+                "/pxb/contentmanage/ajax/getprevandnextcontent?nodeId=2300008&contentId=20943&moldType=Article&showPublishTime=true&prevClass=prev&nextClass=next&unit=%e6%9d%a1&priorityOrderByPublishDate=False",
+            success: function (view) {
+                $('#prevAndNextContent').html(view.html);
+            }
+        });
+    }
+</script>
+                </article>
+                <!-- 正文内容 E -->
+                
+
+        </div>
+    </div>
+    <!-- mainContent E -->
+    </div>
+</div>
+<!-- content E -->
+
+
+
+
+
+
+<!-- footer S -->
+<footer id="footer">
+    <div class="siteWidth">
+        
+
+<div class="copyRight"><p>Copyright© 2025 Guangdong Voctional Institute of Sport</p><p>地址：广东省广州市天河区黄村奥体路52号&nbsp; &nbsp;邮编：510663&nbsp; &nbsp;ICP备案号：<a href="javascript:openexternallink('aHR0cHMlM2ElMmYlMmZiZWlhbi5taWl0Lmdvdi5jbiUyZg==')" target="_blank" data-power-externallink="aHR0cHMlM2ElMmYlMmZiZWlhbi5taWl0Lmdvdi5jbiUyZg==">粤ICP备06108288号</a></p></div>
+        
+        <div class="friendlLink">
+        	<h3>友情链接：</h3>
+            <ul>
+            	 
+<li class="first">
+    <a href="https://www.sport.gov.cn/rlzx/" target="_blank" rel="noopener noreferrer">国家体育总局人力资源开发中心</a>
+</li>
+
+<li class="">
+    <a href="https://tyj.gd.gov.cn/" target="_blank" rel="noopener noreferrer">广东省体育局</a>
+</li>
+
+<li class="last">
+    <a href="https://www.sinosportsunion.com/portal/index" target="_blank" rel="noopener noreferrer">体职连线</a>
+</li>
+
+            </ul>
+        </div>
+    </div>
+</footer>
+<!-- footer E -->
+</div>
+
+<link href="/content/_common/base/css/power.previewuserlogin.css?v=yPGEnDz-oefAawnOT8pifnIECZYB-ZmPBpKmd-GoH5Y" rel="stylesheet" />
+<link href="/content/_common/base/css/power.phonemessagevalidate.css?v=SstulwBbbyjkPGUU8BaOgZoWUdNoiKS0cPSbA2xLnOc" rel="stylesheet" />
+<link href="/content/_common/base/css/power.passwordicon.css?v=pAhuyxqH-moueHGK8M7dcnML_YMg7IPFS_3FiLOTAag" rel="stylesheet" />
+
+<div class="userlogin userlogin_userLoginDialog" data-userlogin="userLoginDialog"></div>
+<div class="userlogincomment userlogincomment_userLoginDialog userloginmodal" data-userlogindialog="userLoginDialog">
+    <div class="loginDialog">
+        <div class="user-mainbox">
+            <div class="hd">
+                <span class="closecomment">×</span>
+                <h3>用户登录</h3>
+            </div>
+            <div class="bd login-main clearfix">
+                <form id="validateForm">
+                    <div class="user-panel user-panel-login">
+                        <div class="user-panel-body" id="login-body">
+                                <!-- 密码登录 -->
+                                <div class="passwordlogin">
+                                    <dl class="clearfix name password-field hiddenfield" name="pwd_registered">
+                                        <dd>
+                                            <div class="input-group">
+                                                <span class="input-group-addon">
+                                                    <span class="fa fa-power-name"></span>
+                                                </span>
+                                                <input id="UserName" class="form-control hiddenfield password-field" data-val-required="用户名 字段是必需的。" data-val="true" name="UserName" type="text" value="" placeholder="用户名/手机号码" autocomplete="off">
+                                            </div>
+                                            <span class="field-validation-valid" data-valmsg-for="UserName" data-valmsg-replace="true"></span>
+                                        </dd>
+                                    </dl>
+                                    <dl class="clearfix pwd password-field phonepassword-field idcardpassword-field hiddenfield" name="pwd_registered">
+                                        <dd>
+                                            <div class="input-append input-group"><span class="input-group-addon"><span class="fa fa-power-changePassword"></span></span>
+                                                <input id="Password"  class="form-control hiddenfield password-field phonepassword-field idcardpassword-field" data-displayname="密码" data-toggle="password" data-ui-ime="inactive" data-val="true" data-val-dangerous="true" data-val-length="输入字符请控制在 6-32 个字符之间。" data-val-length-max="32" data-val-length-min="6" data-val-required="密码 字段是必需的。" id="Password" maxlength="32" name="Password" placeholder="密码" type="password" value="" style="display: inline-block;"><span tabindex="100" title="Click here to show/hide password" class="add-on input-group-addon" style="cursor: pointer;">
+                                                    <i class="icon-eye-open glyphicon glyphicon-eye-open"></i></span></div>
+                                            <span class="field-validation-valid" data-valmsg-for="Password" data-valmsg-replace="true"></span>
+                                        </dd>
+                                    </dl>
+                                </div>
+                                <div class="clearfix enabledvalidcode hiddenfield">
+                                    <div class="form-group codeinp" hidden>
+                                        <input id='js-ticket-login' name='CaptchaTicket' type='hidden' />
+                                        <input id='js-ticketId-login' name='CaptchaTicketId' type='hidden'>
+                                        <input id='js-btn-verify-login' type='button' value='点击验证'
+                                           class='btn btn-default'>
+                                        <span class='field-validation-valid' data-valmsg-for='CaptchaTicket'
+                                          id='captchaticketvalid-login' data-valmsg-replace='true'></span>
+                                        <input name="ValidateCode" type="hidden">
+                                    </div>
+                                </div>
+                            <!-- 微信扫码登录 -->
+                           
+                            <!-- 企业微信扫码登录 -->
+
+                            <!-- 钉钉扫码登录 -->
+
+                            <label class="errormessage"></label>
+                            <input type="hidden" name="LoginWayType" value="PasswordLogin" />
+                        </div>
+                        <div class="user-panel-submit" id="login-btn">
+                            <button type="button" class="login loginBtn">登 录</button>
+                        </div>
+                        <div class="login-select" id="login-select">
+                            <ul>
+                                    <li class="password-registered" id="pwd_registered">账号密码登录</li>
+                            </ul>
+                        </div>
+
+                        <div class="loginCookie">
+                            <dl class="clearfix">
+                                <dt class="dt-text">成功登录后，</dt>
+                                <dd>
+                                    <select name="cookie-validity" class="form-control cookie-time">
+                                <option value="N" selected="selected">关闭浏览器前</option>
+                                <option value="D">24小时内</option>
+                                <option value="7D">7天内</option>
+                                <option value="M">一个月内</option>
+                                <option value="Y">始终</option>
+                                    </select>
+                                    <span>保持登录状态</span>
+                                </dd>
+                            </dl>
+
+                        </div>
+                    </div>
+                </form>
+                <div class="login-tip">
+                        <div class="forget-password"><a class="link" href="/pxb/User/forgotpassword">忘记密码？</a></div>
+                        <div class="registerlink">
+                            <h4>还没有账号？</h4>
+                            <a class="link" target="_blank" href="/pxb/User/register">立即注册</a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<input type="hidden" data-logincommentid="logincommentid" value="" />
+<input type="hidden" name="siteUrl" value="http://pxb.gdtzy.edu.cn/pxb" />
+<input id="loginUrl" type="hidden" value="/pxb/User/ajaxlogin" />
+<input type="hidden" id="defaultUserLoginType" value="Password" />
+
+<input id="logincurrentsiteId" type="hidden" value="24" />
+<input id="loginPhoneUrl" type="hidden" value="/pxb/User/ajaxphonelogin" />
+<input type="hidden" data-currentusernameurl="currentusernameurl" value="/pxb/User/ajaxcurrentusername" />
+<input name="userloginurl" type="hidden" data-phonelogin="/pxb/User/phonelogin"
+       data-login="/pxb/User/login" />
+<script src="/content/_common/base/js/fontpower-webfont.js?v=d-zI3km24SPfnOjx6wvPQ9OdVt2_u7O8OvF-lx6qCYY"></script>
+<script src="/content/_common/assets/scripts/bootstrap-show-password.js?v=2I2c8EX-uhXiJ5XicPuVTHvrhCbSRWEpH97oCWQ85Z0"></script>
+
+<script src="/content/_common/base/js/power.login.js?v=9h5DfrIu-DcjjZ8jrBCi_-RkZ583PVy2Glj47Qx2AqA"></script>
+<input type="hidden" id="getUnReadMessageUrl" value="/pxb/User/AjaxHasUnreadMessage" />
+
+<link href="/content/_common/usermanage/css/graph-validate-code-modal.css?v=cK0p4YaDLeS9ZwsORS5i4MD3qczNSm3lrNouI6rgGHw" rel="stylesheet" />
+<div id="ShowGraphValidateCodeModal" class="modal in" aria-hidden="false" style="display: none; z-index: 9999;">
+    <div class="codeinp">  
+                            <input class='form-control' data-val='true' id='js-ticket_mail-vc' name='CaptchaTicket' type='hidden' data-val-captcha='请点击验证!'>
+                            <input id='js-ticketId_mail-vc' name='CaptchaTicketId' type='hidden'>
+                            <input id='js-btn-verify_mail-vc'' type='button' name='js-btn-verify-name' value='点击验证' class='btn btn-default' style='width: 200px;'>
+                            <span class='field-validation-valid' data-valmsg-for='CaptchaTicket' id='captchaticketvalid_mail-vc' data-valmsg-replace='true'></span>
+            </div>
+    <div class="codeinp">  
+                            <input class='form-control' data-val='true' id='js-ticket_phone-vc' name='CaptchaTicket' type='hidden' data-val-captcha='请点击验证!'>
+                            <input id='js-ticketId_phone-vc' name='CaptchaTicketId' type='hidden'>
+                            <input id='js-btn-verify_phone-vc'' type='button' name='js-btn-verify-name' value='点击验证' class='btn btn-default' style='width: 200px;'>
+                            <span class='field-validation-valid' data-valmsg-for='CaptchaTicket' id='captchaticketvalid_phone-vc' data-valmsg-replace='true'></span>
+            </div>
+</div>
+
+<div class="graph-code-modal-backdrop in" style="display: none;"></div>
+
+    <input type="hidden" id="getFrameTargetOrigin" value="http://www.gdtzy.edu.cn" />
+        <input type="hidden" id="currentsiteinfo" data-siteurl="24" data-siteidentifier="pxb" data-domain="pxb" data-enablecatalogdomain="True" data-siteajaxrequestprefix="/pxb/" data-discolorationstylecode="" />
+        <script>
+            window.top.siteId = 24;
+            window.sessionStorage['disallowSavePdf_24'] = true;
+        </script>
+        <script src="/content/_common/base/js/power.js?v=4KwewJi3dU-c0a8yLuEn265irsifeR5QjTfB4r5sUco"></script>
+    <script src="/content/_common/assets/scripts/jweixin.min.js?v=dDYm9BFFSUhk0GMNp3VV9HU3d6tsJTZUov7WHPoPh84"></script>
+    <script src="/content/_common/base/js/power-weixinshare.js?v=X5H2_jE-DjZHVC4tS4FOe_vVTit9zpdkFNxfI5hgxZI"></script>
+    <script src="/content/_common/base/js/jquery.gbk.js?v=l4cODD4_VbZ3qnfhFACwYN6CCkcGAs8rF4H43bEuuWw"></script>
+    <script src="/content/_common/base/js/grayscale.js?v=NhOkL8z9FP_XF2XbMVMheqz3rzAzdbqOQ6Ugn1KFcew"></script>
+    <script src="/content/_common/base/js/power.loadgrayscaleforie.js?v=ut3URo2Ih340lrVjqmSurHhTHQeGu429552kivU7YRA"></script>
+    
+    
+    <script src="/content/_common/assets/scripts/jquery.PrintArea.js?v=qwy14mCQT5G0YGaCpemeJ9wBcWSzdEb6xa0FWZ5PxEg"></script>
+    <script src="/content/_common/assets/ueditor/ueditor.parse.min.js?v=YnODmPc6IJftFt2hSd8zhcAA4DtfR0Fwm1nhfZVpCo8"></script>
+    <script src="/content/_common/base/js/article.js?v=doG3o_J5SAl61LCikCRnMckrVhhSJy0fpRpPPY0ShS8"></script>
+
+    <script src="/content/_common/base/js/power.ui.captcha.js?v=qCZV4d3Vfekr7FIZCC3pHlRiYJNURLmoLsjxI_UQ2g4"></script>
+
+</body>
+</html>

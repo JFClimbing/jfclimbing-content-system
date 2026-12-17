@@ -1,0 +1,428 @@
+SOURCE_URL: https://www.ffme.fr/escalade/formation-escalade/formation-professionnelle/cqp-tee/
+FINAL_URL: https://www.ffme.fr/escalade/formation-escalade/formation-professionnelle/cqp-tee/
+HTTP_STATUS: 200
+FETCHED: 2026-10-14
+=====
+CQP TEE - FFME
+Escalade
+Ski-alpinisme
+Montagne/canyon
+Loisir et stages
+FFME
+Emploi / Formation
+Partenaires
+Médias
+Mes Espaces
+Menu
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation compétitions escalade
+Equipe de France d’escalade
+Roc aventure programme
+Sites naturels
+Sites naturels d’escalade
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+Assistance à Maîtrise d’Ouvrage
+P’tits grimpeurs
+Stages
+Fiches techniques
+Ski-alpinisme
+Montagne / Canyon
+Loisir et stages
+FFME
+Fédération
+Présentation
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Santé
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Contact
+Formation
+Organisation
+Présentation de l’organisme de formation de la FFME
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires emploi
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Partenaires
+Médias
+FFME.SHOP
+Le Centre de Formation par Apprentissage (CFA)
+Présentation
+Se développer
+Compétitions et haut niveau
+Escalade
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Ski-Alpinisme
+Accueil
+Présentation
+Compétition
+Calendrier national
+Résultats
+Coupe de France
+Organiser
+Officiels
+Les équipes jeunes
+Textes et règlements
+Equipe de France
+Stages
+Fiches techniques
+Montagne/Canyon
+Accueil
+Alpinisme
+Equipes nationales
+Expéditions
+Stages
+Fiches techniques
+Canyon
+Pratiquer
+Canyon attitude
+CCI
+Stages
+Sites de pratique
+Fiches techniques et normes
+La Commission nationale canyonisme
+Randonnée montagne
+Raquette à neige
+Ski de randonnée
+FFME
+La fédération
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Fiches médicales
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations / Prestation de service
+FFME.SHOP
+Mes Espaces
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Formation
+Organisation
+Présentation de l’organisme de formation
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Médias
+Presse
+Chiffres clefs
+Photos
+Loisir et stages
+Présentation
+Promouvoir les activités
+Agenda loisir
+Stages montagne et escalade
+CQP TEE
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Se licencier
+FFME.SHOP Pratiquer
+CQP Technicien des équipements escalade
+Présentation
+Le CQP Technicien des Equipements d’Escalade (CQP TEE) est une certification professionnelle délivrée par la branche professionnelle du sport, dont l’organisation de la formation est déléguée à la Fédération française de la montagne et de l’escalade. Ce diplôme est composé de deux options : « Ouverture et maintenance sur structure artificielle d’escalade » et « Equipement et entretien des sites naturels ». Selon la/les option(s) suivie(s), le titulaire du CQP TEE a donc pour objectif d’assurer des prestations d’ouverture d’itinéraires en escalade et/ou de maintenance de premier niveau des SAE.
+Attention, le titulaire du CQP TEE n’a aucune prérogative d’encadrement pédagogique de l’escalade. Il ne peut pas prétendre à l’obtention d’une carte professionnelle d’éducateur sportif.
+Toutefois, la FFME propose désormais des parcours pluriqualifiant intégrant le CQP AESA et le CQP TEE. Les informations ci-dessous concernent donc les formations CQP TEE « sèches » – dans le cadre de parcours pluriqualifiant, les volumes horaires et tarifs peuvent être amenés à évoluer en raison de la mutualisation de certains contenus de formation.
+Bon à savoir : Le candidat doit valider les 4 BC pour être admis et être diplômé. Cependant, le jury final peut vous accorder un, deux ou trois BC : vous serez alors admis partiellement. Vous pourrez repasser les BC manquants l’année suivante .
+Le taux de réussite du diplôme CQP TEE est de 71% (première session-hors abandon).
+L’insertion professionnelle : NC
+Personnes en situation de handicap :
+La formation du CQP TEE est accessible aux personnes en situation de handicap. La formation sera adaptée en accord avec la Branche Sport. Contact /référent FFME : Hélène LEROUGE, mail : h.lerouge@ffme.fr
+Objectifs
+La formation CQP TEE vise à conférer à son titulaire la capacité à :
+Option Ouverture et Maintenance sur SAE
+Option Equipement et Entretien des Sites Naturels
+Travailler en hauteur
+Travailler en hauteur
+Conduire une nacelle
+Equiper des sites naturels
+Assurer le contrôle et la maintenance d’une SAE et gérer un parc de matériel
+Contrôler et assurer le suivi d’un site
+Ouvrir des passages en bloc et en voie
+Les exigences préalables à l'entrée en formation
+Les exigences préalables requises pour accéder à la formation sont:
+Justifier d’une expérience de pratique de l’escalade sur site naturel ;
+Justifier d’un niveau technique de pratique personnelle de l’escalade.
+Expérience de pratique de l’escalade sur site naturel
+Vous devez justifier d’une expérience de pratique de l’escalade sur site naturel. Cette exigence est vérifiée par la production d’une attestation présentant la liste des 20 voies les plus difficiles réalisées en tête :
+– d’un minimum 6c réalisées sur au moins 5 SNE différents, pour l’ option « Ouverture des maintenance sur SAE » ;
+– d’un minimum 6b réalisées sur au moins 5 SNE différents, pour l’ option « Equipement et Entretien des sites naturels » .
+Télécharger le formulaire type d’ attestation de liste de voies .
+Niveau technique de pratique personnelle
+Vous devez justifier d’un niveau technique vérifié par la réalisation d’un test comprenant 3 ou 4 étapes :
+Option Ouverture et Maintenance sur SAE
+Option Equipement et Entretien des Sites Naturels
+S’encorder
+Assurer un autre candidat lors de ses essais dans les voies
+Enchaîner sans point de repos ni chute :
+– deux voies d’un niveau 6b et 6c pour les femmes ; 6c et 7a pour les hommes
+– un bloc de niveau 6a pour les femmes ; 6b pour les hommes
+Enchaîner sans point de repos ni chute :
+– deux voies d’un niveau 6b pour les femmes ; 6c pour les hommes
+Ce test est organisé par le Directeur Technique National de la FFME, qui délivre une attestation de réussite aux candidats ayant validé l’ensemble du test. Le test technique est valable pour une durée de deux ans date à date.
+Peuvent être dispensées du test technique d’entrée les personnes suivantes :
+Option Ouverture et Maintenance sur SAE
+Option Equipement et Entretien des Sites Naturels
+Test technique d’entrée au CQP TEE Option Ouverture et Maintenance sur SAE
+CQP AESA
+Titulaire UC3 et UC4 DEJEPS Escalade
+DEJEPS Escalade en Milieux Naturels
+BEES 1er degré Escalade
+BF Ouvreur N1
+BF Ouvreur N2
+Guide de Haute Montagne
+Sportif de haut niveau ayant été inscrit sur liste ministérielle
+Sportif ayant participé à au moins un championnat de France sénior d’escalade
+Passeport Violet escalade
+Passeport Rouge escalade
+Le dossier d'inscription
+Le candidat souhaitant intégrer une formation CQP TEE doit transmettre un dossier d’inscription comprenant les éléments suivants :
+La copie d’un document d’identité en cours de validité, permettant de vérifier que le candidat est bien âgé de 18 ans révolus au moment de l’entrée en formation ;
+Une photo d’identité ;
+La copie du diplôme de premiers secours PSC1 (ou équivalent : Information sur les équivalences au PSC1 ) – attention, les attestations de formation ne sont pas recevables ;
+Un certificat médical de non contre-indication à la pratique et à l’encadrement de l’escalade, au travail en hauteur et à la conduite de nacelle, datant de moins de trois mois à la date de clôture des inscriptions ;
+L’attestation de liste de voies ( modèle joint ) ;
+Une attestation de réussite au test technique d’entrée en formation CQP TEE de moins de deux ans, ou tout document permettant de prétendre à une dispense ;
+Une lettre de motivation, accompagnée d’une présentation de la (les) structure(s) d’accueil envisagée(s) pour votre formation ;
+La justification du niveau de qualification du tuteur envisagé (niveau 4 et carte professionnelle à jour minimum) ;
+L’attestation de prise en charge financière de la formation.
+La formation
+Satisfaire au processus de sélection de l’organisme de formation
+Cette sélection vise à :
+retenir les candidats pouvant réussir la formation ;
+sélectionner les candidats ayant un projet professionnel cohérent et une connaissance suffisante du milieu de l’escalade ;
+limiter la session à un effectif de candidats raisonnable.
+Le jury se prononcera suite à l’étude du dossier d’inscription du candidat, et tout particulièrement la lettre de motivation accompagnée de la présentation de sa ou ses structures d’accueil potentielles, ainsi que son projet professionnel.
+Participer au positionnement
+Le positionnement est réalisé lors d’un entretien en visioconférence entre le candidat et deux évaluateurs. Il s’agit d’un temps obligatoire visant à :
+Informer les candidats de l’organisation de la formation et répondre à leurs questions : calendrier, lieux de formation, modalités de suivi de l’alternance, épreuves d’évaluation, organisation administrative,
+Se prononcer sur d’éventuels allègements ou renforcements de formation au regard du parcours du candidat et des compétences déjà acquises ;
+Contractualiser un Parcours Individuel de Formation (PIF) qui établira le volume horaire exact à suivre pour chaque candidat.
+Durée de la formation
+La durée de la formation CQP TEE, en parcours complet, s’établit à :
+Volume horaire en centre
+Volume horaire en structure d’alternance
+Total
+CQP TEE deux options
+175 heures
+210 heures
+375 heures
+CQP TEE une option
+120 heures
+140 heures
+260 heures
+Une formation en alternance
+Les compétences abordées en centre de formation sont mises à l’épreuve du terrain et développées dans une structure d’accueil comme un club, un comité, une salle d’escalade…
+Il est donc important de trouver une structure d’accueil qui permette au stagiaire, selon la/les option(s) suivie(s), d’assurer des prestations d’ouverture d’itinéraires, de maintenance de premier niveau, d’équipements et d’entretiens de sites naturels.
+Cette formation en alternance doit par ailleurs être réalisée auprès d’un tuteur volontaire et justifiant d’une expérience de deux ans minimum dans le domaine d’activité concerné. Le tuteur a pour missions d’accueillir et de guider le stagiaire, d’organiser avec lui son activité au sein de la structure, de veiller à ses conditions de travail, d’assurer le lien avec l’organisme de formation et de participer à l’évaluation du stagiaire.
+Certification
+L’acquisition des compétences du CQP TEE est vérifiée au moyen de plusieurs épreuves de certification. A l’issue de la formation, le candidat certifie les compétences acquises pour chaque « bloc de compétences » :
+BC1 : Epreuve pratique comportant 4 ateliers de travail en hauteur à réaliser et d’un QCM
+BC2 CQP TEE SAE : Réalisation d’un parcours en situation de conduite de nacelle
+BC3 CQP TEE SAE : Entretien s’appuyant sur le rapport présentant les opérations de contrôle et maintenance d’une partie de la SAE d’alternance
+BC4 CQP TEE SAE : Epreuve pratique d’ouverture en bloc suivie d’un entretien
+BC2 CQP TEE SNE : Entretien en situation de travail portant sur les travaux d’équipement et d’entretien réalisés lors de la formation en structure
+BC3 CQP TEE SNE Entretien portant sur la réalisation ou la mise à jour du registre de suivi d’un SNE
+Bon à savoir : Le candidat doit valider tous les BC pour être admis et être diplômé. Cependant, le jury final peut vous accorder un, deux ou trois BC : vous serez alors admis partiellement. Vous pourrez repasser les BC manquantes lors d’une prochaine session de formation.
+Le financement
+Coût de la formation
+Le coût pédagogique de la formation est de 3 850 € pour un parcours complet avec les deux options (soit 22€/heure). Pour une formation avec une seule option, le coût pédagogique s’élève donc à 2 690€. Le montant est réévalué après le positionnement pour être ajusté au nombre réel des heures de formation à effectuer.
+Des frais de dossier d’un montant de 50 € sont également demandés. Ces frais de dossier sont dûs dès lors que vous avez déposé un dossier d’inscription complet et que le Service Formation de la FFME vous a adressé une convocation pour le positionnement.Ils vous seront facturés même si vous ne poursuivez pas votre formation à l’issue du positionnement (peu importe la cause de l’arrêt de la formation).
+Financement de la formation
+Le CQP TEE n’est pas une formation enregistrée au Répertoire National des Certifications Professionnelles. Les financements possibles sont donc les suivants :
+Pour les personnes salariées, la formation est éligible aux dispositifs de financement de la formation professionnelle de l’OPCO de la branche du sport (AFDAS) : plan de développement des compétences, actions individuelles, pro-A ;
+Pour les demandeurs d’emploi, des aides individuelles peuvent être mobilisables auprès de Pôle Emploi ;
+D’autres aides peuvent être attribuées par certains Conseils Régionaux , ou services déconcentrés de l’Etat (dispositifs SESAME).
+Attention, la formation CQP TEE n’est pas éligible à un financement par contrat d’alternance (contrat de professionnalisation ou contrat d’apprentissage), ni à un financement CPF.
+Equivalences
+Le candidat déjà titulaire de certains diplômes, avant son entrée en formation CQP TEE, peut obtenir des allègements et/ou des dispenses sur certains blocs de compétences constitutifs du CQP TEE.
+Sur présentation des diplômes permettant ces équivalences lors du positionnement, le candidat pourra alors être allégé des heures de formation et/ou dispensé des épreuves d’évaluation correspondant aux unités de compétences concernées par l’équivalence.
+Télécharger le tableau des équivalences admises entre le CQP TEE et les autres diplômes.
+Validation des Acquis de l'Expérience (VAE)
+Le principe de la VAE
+La Validation des Acquis de l’Expérience (VAE) est un dispositif de reconnaissance des compétences acquises au fur et à mesure de l’expérience d’une personne, qu’il s’agisse d’une expérience professionnelle ou bénévole.
+Au même titre que la formation, la VAE est une des voies d‘accès au CQP TEE. Cela signifie qu’un candidat, répondant aux exigences préalables, peut solliciter l’obtention du CQP TEE par la voie de la VAE, sans avoir à suivre la formation correspondante.
+Attention, à ce jour, seule l’option « Ouverture et Maintenance sur SAE » est ouverte à la voie de la VAE.
+L’obtention du CQP TEE option « Ouverture et Maintenance sur SAE » par la voie de la VAE
+Les personnes qui peuvent justifier d’au moins 1607 heures d’expériences professionnelles et/ou bénévole en lien avec les activités du CQP TEE option « Ouverture et Maintenance sur SAE », sans limitation de durée, et justifiant des autres prérequis, peuvent déposer une demande d’obtention de cette option du CQP TEE par la voie de la validation des acquis de l’expérience auprès de la FFME.
+Dossier à renvoyer au service formation de la FFME :
+Télécharger le dossier
+Télécharger la notice explicative
+Télécharger l’attestation d’expérience
+Télécharger le cerfa sur le site officiel : https://www.service-public.fr/particuliers/vosdroits/R10282
+Télécharger la notice du CERFA
+tests techniques
+Les prochains tests techniques pour le CQP TEE
+Pas de test technique prévu à ce jour.
+Consulter l’encart relatif aux équivalences pour vérifier les dispenses possibles du test technique.
+Le test technique est valable sur toutes les formations CQP TEE pour une durée de deux ans.
+Les sessions de formation 2024-2025
+Retrouvez ci-dessous les sessions de formation à venir sur le territoire.
+Cette liste est mise à jour régulièrement dès que de nouvelles offres sont disponibles !
+Pas de sessions de formation prévues à ce jour
+Et aussi …
+Passeport
+Brevets fédéraux
+Formation professionnelle
+CQP AESA
+DEJEPS
+Les autre formations profesionnelles
+VAE
+Fiches
+Page
+sécurité
+Fiches
+techniques
+Fiches
+santé
+Actus
+13/10/2026
+Commissions disciplinaires
+Une journée d’échanges autour des enjeux disciplinaires et déontologiques à la FFME.
+08/10/2026
+Bourse SNE
+Bourse SNE 2026 – Candidature jusqu’au 10 novembre 2026
+08/10/2026
+Prévention contre les violences
+La FFME se mobilise pour la prévention et la lutte contre les violences
+08/10/2026
+Accompagnement Dirigeantes FFME & le Club des 300
+05/10/2026
+Coupe d'Europe de vitesse jeunes et sénior
+Festival français à Leipzig ce week-end !
+Voir + d'actus
+Grande voix
+Réseaux sociaux
+Vidéos
+Voir + de vidéos
+www.ffme.fr est un site de la fédération française de la montagne et de l'escalade
+© 2019 - FFME 2019 - reproduction interdite - Mentions légales - Crédits - Politique de confidentialité - Nous contacter

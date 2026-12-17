@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kN 换算器 · 攀岩受力教学工具</title>
+<style>
+  :root{
+    --ink:#1c1c1e; --ink2:#4a4a4f; --ink3:#8a8a90; --line:#dfe0e2;
+    --bg:#f4f4f2; --card:#ffffff; --accent:#1f5f8b; --accent2:#0f3d5c;
+    --warn:#a86400; --ok:#2c6e49; --chip:#eef1f4;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:"Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;}
+  .wrap{max-width:1080px;margin:0 auto;padding:26px 22px 60px}
+  header{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:20px}
+  header h1{margin:0;font-size:26px;letter-spacing:.5px}
+  header .sub{margin-top:6px;color:var(--ink2);font-size:13px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 16px}
+  .tab{border:1px solid var(--line);background:var(--card);border-radius:999px;
+    padding:8px 16px;font-size:14px;cursor:pointer;color:var(--ink2)}
+  .tab:hover{border-color:var(--accent)}
+  .tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .panel{display:none}
+  .panel.on{display:block}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px}
+  .card h2{margin:0 0 4px;font-size:17px}
+  .card .hint{color:var(--ink3);font-size:12.5px;margin:0 0 16px}
+  .conv{display:grid;grid-template-columns:1.05fr 1fr;gap:18px}
+  @media(max-width:820px){.conv{grid-template-columns:1fr}}
+  .field label{display:block;font-size:12.5px;color:var(--ink3);margin-bottom:6px}
+  .inputrow{display:flex;gap:8px;align-items:center}
+  input[type=number], select{font:inherit;font-size:20px;padding:10px 12px;border:1px solid var(--line);
+    border-radius:8px;background:#fff;color:var(--ink);width:100%}
+  select{font-size:15px;padding:9px 10px;width:auto}
+  .big{font-size:40px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+  .unit{font-size:15px;color:var(--ink2);margin-left:6px;font-weight:400}
+  .results{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+  .res{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fcfcfb}
+  .res .k{font-size:12px;color:var(--ink3)}
+  .res .v{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:2px}
+  .res .v small{font-size:12px;color:var(--ink3);font-weight:400;margin-left:4px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .chip{border:1px solid var(--line);background:var(--chip);border-radius:999px;padding:6px 12px;
+    font-size:12.5px;cursor:pointer;color:var(--ink2)}
+  .chip:hover{border-color:var(--accent);color:var(--accent)}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;color:var(--ink3);font-weight:600;text-transform:none;letter-spacing:.3px}
+  td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  .note{font-size:12.5px;color:var(--ink2);background:#fbfaf6;border-left:3px solid var(--warn);
+    padding:10px 14px;border-radius:0 8px 8px 0;margin-top:14px;line-height:1.6}
+  .note b{color:var(--warn)}
+  .bar{height:8px;background:#e9ebee;border-radius:999px;overflow:hidden;margin-top:4px}
+  .bar > i{display:block;height:100%;background:var(--accent);border-radius:999px}
+  .anglebox{display:grid;grid-template-columns:380px 1fr;gap:26px;align-items:center}
+  @media(max-width:820px){.anglebox{grid-template-columns:1fr}}
+  #loadKn{display:block;margin-top:2px;font-size:12.5px;color:var(--ink3);white-space:nowrap}
+  svg{display:block;max-width:100%;height:auto}
+  input[type=range]{width:100%;accent-color:var(--accent)}
+  .kv{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:7px 0;border-bottom:1px dashed var(--line)}
+  .kv:last-child{border-bottom:none}
+  .kv b{font-variant-numeric:tabular-nums}
+  .btn{font:inherit;border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:8px;
+    padding:8px 16px;font-size:13px;cursor:pointer}
+  .btn.ghost{background:#fff;color:var(--ink)}
+  .btn:active{transform:translateY(1px)}
+  footer{margin-top:26px;color:var(--ink3);font-size:12px;line-height:1.7}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:820px){.two{grid-template-columns:1fr}}
+  .bigline{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .tag{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--ink3)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>kN 换算器</h1>
+    <div class="sub">攀岩受力讲解用 · kN ⇄ 公斤力 ⇄ 磅力 ⇄ 牛顿 ｜ 两点受力（夹角）｜ 装备强度速查</div>
+  </header>
+
+  <div class="tabs">
+    <div class="tab on" data-p="p1">① 单位换算</div>
+    <div class="tab" data-p="p2">② 两点受力（夹角）</div>
+    <div class="tab" data-p="p3">③ 装备强度速查</div>
+    <div class="tab" data-p="p4">④ 讲解要点</div>
+  </div>
+
+  <!-- ① 单位换算 -->
+  <section class="panel on" id="p1">
+    <div class="card">
+      <h2>输入任意一个值，其余自动换算</h2>
+      <p class="hint">1 kN = 1000 N = 101.97 kgf = 224.81 lbf ｜ 1 kgf = 9.80665 N ｜ 1 lbf = 4.44822 N</p>
+      <div class="conv">
+        <div>
+          <div class="field">
+            <label>数值</label>
+            <div class="inputrow">
+              <input type="number" id="amount" value="6" step="0.1" min="0">
+              <select id="unit">
+                <option value="kN" selected>kN</option>
+                <option value="kgf">kgf（公斤力）</option>
+                <option value="lbf">lbf（磅力）</option>
+                <option value="N">N（牛顿）</option>
+                <option value="tf">tf（吨力）</option>
+                <option value="kg">kg（质量，按 g=9.80665）</option>
+              </select>
+            </div>
+          </div>
+          <div class="chips" id="presets"></div>
+          <div class="note" id="sense"></div>
+        </div>
+        <div>
+          <div class="field"><label>主结果</label>
+            <div class="bigline">
+              <span class="big" id="mainVal">6.00</span><span class="unit" id="mainUnit">kN</span>
+              <span class="tag" id="mainAlt"></span>
+            </div>
+          </div>
+          <div class="results" id="results"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>生活里怎么讲（对照）</h2>
+      <p class="hint">把「千牛」翻成观众听得懂的东西：一个成年人的体重、一袋水泥、一辆小汽车的一角。</p>
+      <table id="lifeTable"></table>
+    </div>
+  </section>
+
+  <!-- ② 两点受力 -->
+  <section class="panel" id="p2">
+    <div class="card">
+      <h2>两个点分担同一个载荷：夹角越大，每个点受力越大</h2>
+      <p class="hint">两支点等长、载荷居中（静力近似）：每个点受力 T = F ÷ (2 × cos(θ/2))。θ 是两条腿之间的夹角。</p>
+      <div class="anglebox">
+        <div>
+          <svg viewBox="0 0 360 300" id="angleSvg" aria-label="两点夹角示意"></svg>
+        </div>
+        <div>
+          <div class="field"><label>总载荷（挂在中间）</label>
+            <div class="inputrow">
+              <input type="number" id="load" value="80" step="1" min="0">
+              <select id="loadUnit">
+                <option value="kg" selected>kg（静重）</option>
+                <option value="kN">kN</option>
+              </select>
+            </div>
+            <span class="unit" id="loadKn"></span>
+          </div>
+          <div style="margin:18px 0 6px" class="kv">
+            <span>两点夹角 θ</span><b><span id="angleVal">90</span>°</b>
+          </div>
+          <input type="range" id="angle" min="10" max="170" step="1" value="90">
+          <div class="chips">
+            <span class="chip" data-a="60">60°</span>
+            <span class="chip" data-a="90">90°（上限）</span>
+            <span class="chip" data-a="120">120°</span>
+            <span class="chip" data-a="150">150°（危险）</span>
+          </div>
+          <div class="results" style="margin-top:16px">
+            <div class="res"><div class="k">每个点受力</div><div class="v" id="tension">0.57<span style="font-size:13px"> kN</span></div></div>
+            <div class="res"><div class="k">相对单腿载荷的倍数</div><div class="v" id="mult">0.71×</div></div>
+            <div class="res"><div class="k">每个约等于</div><div class="v" id="tensionKg">57.9<span style="font-size:13px"> kgf</span></div></div>
+            <div class="res"><div class="k">两腿合计</div><div class="v" id="sum">1.41×</div></div>
+          </div>
+          <div class="note" id="angleNote"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ 装备速查 -->
+  <section class="panel" id="p3">
+    <div class="card">
+      <h2>常见强度量级（用于讲解，不当认证依据）</h2>
+      <p class="hint">数字取自常见规格与品牌技术资料；具体型号以说明书/铭牌为准。</p>
+      <table id="gearTable"></table>
+      <div class="note">
+        <b>讲解时最容易被问的三件事：</b><br>
+        ① 主锁标 27 kN，为什么开门只剩 7 kN？——官方写「开门只剩主轴约 30%」。<br>
+        ② 三个点各 6 kN，为什么不是 18 kN？——力不是简单相加，载荷分配取决于几何（AAC 原话：3 × 6 kN ≠ 18 kN）。<br>
+        ③ 顶绳锚点到底受多大力？——量级约 3.5 kN（Black Diamond 实测口径），不是「几吨」。
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ 讲解要点 -->
+  <section class="panel" id="p4">
+    <div class="card">
+      <h2>把数字讲成人话（口播可用）</h2>
+      <div class="two">
+        <div>
+          <table id="talkTable"></table>
+        </div>
+        <div>
+          <div class="note" style="margin-top:0">
+            <b>换算口诀（好记）</b><br>
+            1 kN ≈ 100 公斤（静重）<br>
+            10 kN ≈ 1 吨<br>
+            1 个人的体重 ≈ 0.7 kN（70 kg）<br>
+            <br>
+            <b>别犯的错</b><br>
+            · 把 kN 说成 kg（差 10 倍以上）<br>
+            · 把「闭合主轴强度」当成「任何方向都这么强」<br>
+            · 把装备标称值当成「现场受力」<br>
+            · 忽略开门/三向受力，直接引用最大数字
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    教学辅助工具 · 静力近似计算 · 不构成安全认证或操作依据。攀岩有风险，请在教练指导下练习。<br>
+    快捷键：1/2/3/4 切换页签 ｜ 单位换算页输入后按 Enter 无跳转
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var G = 9.80665, LBF = 4.4482216152605;
+
+  // ---------- 工具 ----------
+  function fmt(x, d){
+    if (!isFinite(x)) return "—";
+    if (Math.abs(x) >= 1000) return x.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    if (Math.abs(x) >= 100) return x.toFixed(1);
+    if (Math.abs(x) >= 10) return x.toFixed(2);
+    return x.toFixed(d === undefined ? 2 : d);
+  }
+  function toKN(v, u){
+    switch(u){
+      case "kN": return v;
+      case "kgf": return v * G / 1000;
+      case "lbf": return v * LBF / 1000;
+      case "N": return v / 1000;
+      case "tf": return v * G;           // 1 tf = 9.80665 kN
+      case "kg": return v * G / 1000;    // 质量 kg → 重力 kN
+      default: return v;
+    }
+  }
+
+  // ---------- 页签 ----------
+  var tabs = document.querySelectorAll(".tab");
+  tabs.forEach(function(t){
+    t.addEventListener("click", function(){
+      tabs.forEach(function(x){ x.classList.remove("on"); });
+      document.querySelectorAll(".panel").forEach(function(p){ p.classList.remove("on"); });
+      t.classList.add("on");
+      document.getElementById(t.dataset.p).classList.add("on");
+    });
+  });
+  document.addEventListener("keydown", function(e){
+    if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+    var k = e.key;
+    if (k >= "1" && k <= "4") tabs[parseInt(k,10)-1].click();
+  });
+
+  // ---------- ① 换算 ----------
+  var amount = document.getElementById("amount"),
+      unit   = document.getElementById("unit"),
+      mainVal= document.getElementById("mainVal"),
+      mainUnit=document.getElementById("mainUnit"),
+      mainAlt= document.getElementById("mainAlt"),
+      results= document.getElementById("results"),
+      sense  = document.getElementById("sense");
+
+  var presets = [1, 3.5, 6, 8, 10, 12, 22, 27];
+  document.getElementById("presets").innerHTML = presets.map(function(p){
+    return '<span class="chip" data-v="'+p+'">'+p+' kN</span>';
+  }).join("");
+
+  function render(){
+    var v = parseFloat(amount.value);
+    if (isNaN(v) || v < 0) v = 0;
+    var kn = toKN(v, unit.value);
+    var kgf = kn * 1000 / G, lbf = kn * 1000 / LBF, N = kn * 1000, tf = kn / G, kg = kn * 1000 / G;
+
+    mainVal.textContent = fmt(v);
+    mainUnit.textContent = {kN:"kN",kgf:"kgf",lbf:"lbf",N:"N",tf:"tf",kg:"kg"}[unit.value];
+    mainAlt.textContent = "= " + fmt(kn) + " kN";
+
+    var rows = [
+      ["kN", fmt(kn, 3) + " kN"],
+      ["kgf（公斤力）", fmt(kgf) + " kgf"],
+      ["lbf（磅力）", fmt(lbf) + " lbf"],
+      ["N（牛顿）", fmt(N) + " N"],
+      ["tf（吨力）", (kn/G).toFixed(3) + " tf"],
+      ["≈ 静重质量", fmt(kg) + " kg"]
+    ];
+    results.innerHTML = rows.map(function(r){
+      return '<div class="res"><div class="k">'+r[0]+'</div><div class="v">'+r[1]+'</div></div>';
+    }).join("");
+
+    // 讲人话
+    var persons = kg / 70;
+    var text;
+    if (kn < 0.2) text = "比一桶水的重量还小。";
+    else if (kn < 1) text = "约 " + persons.toFixed(2) + " 个成年人（70kg）的体重。";
+    else if (kn < 3) text = "约 " + persons.toFixed(1) + " 个成年人的体重。";
+    else if (kn < 8) text = "约 " + persons.toFixed(1) + " 个成年人的体重——已经是一副保护站要扛的量级。";
+    else if (kn < 15) text = "约 " + persons.toFixed(0) + " 个成年人；单绳冲坠冲击力就在这个量级（UIAA 上限 12 kN 左右）。";
+    else text = "约 " + persons.toFixed(0) + " 个成年人：器材标称强度的量级，不是现场受力。";
+    sense.innerHTML = "<b>换算成什么概念：</b>" + text;
+  }
+  amount.addEventListener("input", render);
+  unit.addEventListener("change", render);
+  document.getElementById("presets").addEventListener("click", function(e){
+    var c = e.target.closest(".chip"); if (!c) return;
+    unit.value = "kN"; amount.value = c.dataset.v; render();
+  });
+
+  // 生活对照
+  var life = [
+    ["一桶 18.9L 桶装水", 18.9, "kg"],
+    ["一个成年人（70kg）", 70, "kg"],
+    ["一袋水泥（50kg）", 50, "kg"],
+    ["登山包 + 全套装备（15kg）", 15, "kg"],
+    ["两个人 + 装备（约150kg）", 150, "kg"],
+    ["一辆小汽车的一角（约300kg）", 300, "kg"]
+  ];
+  document.getElementById("lifeTable").innerHTML =
+    "<thead><tr><th>生活里的东西</th><th>质量</th><th>等于多少 kN</th><th>口播可以怎么说</th></tr></thead><tbody>"
+    + life.map(function(r){
+      var kn = r[1] * G / 1000;
+      var say = "≈ " + fmt(kn) + " kN";
+      return "<tr><td>"+r[0]+"</td><td class='num'>"+r[1]+" kg</td><td class='num'>"+fmt(kn,3)+" kN</td><td>"+say+"</td></tr>";
+    }).join("") + "</tbody>";
+
+  // ---------- ② 夹角 ----------
+  var angle = document.getElementById("angle"),
+      angleVal = document.getElementById("angleVal"),
+      load = document.getElementById("load"),
+      loadUnit = document.getElementById("loadUnit"),
+      loadKnEl = document.getElementById("loadKn"),
+      tension = document.getElementById("tension"),
+      mult = document.getElementById("mult"),
+      tensionKg = document.getElementById("tensionKg"),
+      sumEl = document.getElementById("sum"),
+      angleNote = document.getElementById("angleNote"),
+      svg = document.getElementById("angleSvg");
+
+  function drawAngle(theta){
+    // 顶部一根横梁（两个挂点 A/B），两条腿汇到中间 C，载荷 F 挂在 C 下
+    var cx = 180, cy = 118, legLen = 118;
+    var half = theta * Math.PI / 180 / 2;
+    var ax = cx - legLen * Math.sin(half), bx = cx + legLen * Math.sin(half);
+    var ay = cy - legLen * Math.cos(half);
+    var by = ay;
+    var hy = cy + 58;
+    var arcR = 34;
+    var ax1 = cx - arcR * Math.sin(half), ay1 = cy - arcR * Math.cos(half);
+    var bx1 = cx + arcR * Math.sin(half), by1 = ay1;
+    var amx = (ax + cx) / 2, amy = (ay + cy) / 2;
+    var bmx = (bx + cx) / 2, bmy = (by + cy) / 2;
+    svg.innerHTML =
+      '<rect x="30" y="20" width="300" height="14" rx="4" fill="#e6e8eb"/>' +
+      '<circle cx="'+ax+'" cy="'+ay+'" r="7" fill="#1f5f8b"/>' +
+      '<circle cx="'+bx+'" cy="'+by+'" r="7" fill="#1f5f8b"/>' +
+      '<line x1="'+ax+'" y1="'+(ay+7)+'" x2="'+cx+'" y2="'+cy+'" stroke="#1c1c1e" stroke-width="3.5" stroke-linecap="round"/>' +
+      '<line x1="'+bx+'" y1="'+(by+7)+'" x2="'+cx+'" y2="'+cy+'" stroke="#1c1c1e" stroke-width="3.5" stroke-linecap="round"/>' +
+      '<line x1="'+cx+'" y1="'+cy+'" x2="'+cx+'" y2="'+(hy-16)+'" stroke="#a86400" stroke-width="3.5" stroke-dasharray="6 5"/>' +
+      '<circle cx="'+cx+'" cy="'+cy+'" r="6" fill="#3a3a3e"/>' +
+      '<path d="M '+ax1+' '+ay1+' A '+arcR+' '+arcR+' 0 0 1 '+bx1+' '+by1+'" fill="none" stroke="#8a8a90" stroke-width="1.6"/>' +
+      '<rect x="'+(cx-21)+'" y="'+(hy-16)+'" width="42" height="30" rx="5" fill="#a86400"/>' +
+      '<text x="'+(cx+40)+'" y="'+(cy+40)+'" font-size="14" fill="#4a4a4f">θ = '+theta+'°</text>' +
+      '<text x="'+cx+'" y="'+(hy+38)+'" font-size="12.5" fill="#8a8a90" text-anchor="middle">载荷 F</text>' +
+      '<text x="'+ax+'" y="'+(ay-14)+'" font-size="12.5" fill="#4a4a4f" text-anchor="middle">点 A</text>' +
+      '<text x="'+bx+'" y="'+(by-14)+'" font-size="12.5" fill="#4a4a4f" text-anchor="middle">点 B</text>' +
+      '<text x="'+(amx-17)+'" y="'+(amy+2)+'" font-size="12.5" fill="#8a8a90" text-anchor="middle">T₁</text>' +
+      '<text x="'+(bmx+17)+'" y="'+(bmy+2)+'" font-size="12.5" fill="#8a8a90" text-anchor="middle">T₂</text>';
+  }
+
+  function renderAngle(){
+    var th = parseFloat(angle.value);
+    var F = parseFloat(load.value);
+    if (isNaN(F) || F < 0) F = 0;
+    var Fkn = loadUnit.value === "kg" ? F * G / 1000 : F;
+    loadKnEl.textContent = "= " + fmt(Fkn, 3) + " kN";
+    var half = th * Math.PI / 180 / 2;
+    var T = half < Math.PI/2 ? Fkn / (2 * Math.cos(half)) : Fkn; // θ<180
+    var m = Fkn > 0 ? T / Fkn : 0;
+    angleVal.textContent = th;
+    tension.innerHTML = fmt(T, 3) + '<span style="font-size:13px"> kN</span>';
+    mult.textContent = m.toFixed(2) + "×";
+    tensionKg.innerHTML = fmt(T * 1000 / G) + '<span style="font-size:13px"> kgf</span>';
+    sumEl.textContent = (2 * m).toFixed(2) + "×";
+    drawAngle(th);
+    if (th <= 60) angleNote.innerHTML = "<b>60° 以内：</b>每个点只比一半多一点，很省。BMC 教材给的口径就是「60° 或更小」。";
+    else if (th <= 90) angleNote.innerHTML = "<b>90° 以内：</b>Petzl 说 90° 是「好记好认的上限」；超过它，两个点各自受力开始明显变大。";
+    else if (th <= 120) angleNote.innerHTML = "<b>超过 90°：</b>每个点受力已经超过总载荷的 70%，接近 120° 时每个点就等于全部载荷。";
+    else angleNote.innerHTML = "<b>超过 120°：</b>每个点受力都大于总载荷——这就是「夹角不能大」的真正原因，不是经验，是几何。";
+  }
+  angle.addEventListener("input", renderAngle);
+  load.addEventListener("input", renderAngle);
+  loadUnit.addEventListener("change", renderAngle);
+  document.querySelectorAll("#p2 .chip").forEach(function(c){
+    c.addEventListener("click", function(){ angle.value = c.dataset.a; renderAngle(); });
+  });
+
+  // ---------- ③ 装备 ----------
+  var gear = [
+    ["主锁（闭合主轴）", 22, 27, "EN 12275；常见 22–27 kN，Am'D 这类梨形锁 27 kN"],
+    ["主锁（开门）", 6, 8, "Petzl：开门只剩主轴约 30%（Am'D 7 kN）"],
+    ["主锁（横向）", 6, 9, "锁被横着扯时最弱，别让主锁三向受力"],
+    ["快挂扁带（EN 566）", 22, 24, "常见 22 kN 起"],
+    ["成型扁带（EN 565）", 22, 24, "根据宽度不同，标称 ≥22 kN"],
+    ["动力绳（冲击力上限）", 8, 12, "UIAA：单绳 ≤12 kN，半绳 ≤8 kN（冲击力越小越好）"],
+    ["辅绳 6mm（EN 564）", 7, 10, "用于建站/备份，注意半径小、打结强度损失"],
+    ["保护站锚点受力（顶绳）", 3.5, 3.5, "Black Diamond 实测口径：正常顶绳保护约 3.5 kN 量级"]
+  ];
+  document.getElementById("gearTable").innerHTML =
+    "<thead><tr><th>项目</th><th>常见值（kN）</th><th>说明</th></tr></thead><tbody>"
+    + gear.map(function(g){
+      var val = g[1] === g[2] ? fmt(g[1]) + " kN" : fmt(g[1]) + "–" + fmt(g[2]) + " kN";
+      return "<tr><td>"+g[0]+"</td><td class='num'>"+val+"</td><td>"+g[3]+"</td></tr>";
+    }).join("") + "</tbody>";
+
+  // ---------- ④ 口播 ----------
+  var talk = [
+    ["装备标 27 kN 是什么概念", "≈ 2.7 吨的静拉力；但门一开就只剩 7 kN（≈700 公斤）。"],
+    ["一个人挂在绳上", "70 kg ≈ 0.69 kN。别把「一个人」说成 1 kN 以上。"],
+    ["顶绳锚点受力", "约 3.5 kN 量级 ≈ 350 公斤——不是几吨。"],
+    ["冲坠冲击力", "单绳 8–12 kN；所以装备标称强度要远高于这个数。"],
+    ["两个点夹角 90°", "每个点受力 = 总载荷 × 0.71。"],
+    ["两个点夹角 120°", "每个点受力 = 总载荷 × 1.0——等于把全部载荷压到一个点上。"],
+    ["三个点各 6 kN", "不等于 18 kN；力不按数量相加（AAC 原话 3×6≠18）。"]
+  ];
+  document.getElementById("talkTable").innerHTML =
+    "<thead><tr><th>观众会问</th><th>一句话回答</th></tr></thead><tbody>"
+    + talk.map(function(r){ return "<tr><td>"+r[0]+"</td><td>"+r[1]+"</td></tr>"; }).join("") + "</tbody>";
+
+  render();
+  renderAngle();
+})();
+</script>
+</body>
+</html>

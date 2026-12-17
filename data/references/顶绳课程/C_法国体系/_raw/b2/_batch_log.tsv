@@ -1,0 +1,22 @@
+https://www.ffcam.fr/escalade_ffcam.html	HTTP 200	8259	C:\Users\JF\Desktop\运营\jfclimbing-content-system\data\references\顶绳课程\C_法国体系\_raw\b2\ffcam_escalade.txt
+https://www.ffcam.fr/formation.html	HTTP 404 Not Found	0	FAIL
+https://www.ffcam.fr/formations.html	HTTP 200	6477	C:\Users\JF\Desktop\运营\jfclimbing-content-system\data\references\顶绳课程\C_法国体系\_raw\b2\ffcam_formations.txt
+https://www.ffcam.fr/stages.html	HTTP 404 Not Found	0	FAIL
+https://www.ffcam.fr/nos-formations.html	HTTP 404 Not Found	0	FAIL
+https://www.ffcam.fr/se-former.html	HTTP 404 Not Found	0	FAIL
+https://www.ffcam.fr/	HTTP 200	12952	C:\Users\JF\Desktop\运营\jfclimbing-content-system\data\references\顶绳课程\C_法国体系\_raw\b2\ffcam_home.txt
+https://www.ffcam.fr/technique.html	HTTP 404 Not Found	0	FAIL
+https://www.ffcam.fr/escalade-sur-glace-sous-rubrique.html	HTTP 200	9083	C:\Users\JF\Desktop\运营\jfclimbing-content-system\data\references\顶绳课程\C_法国体系\_raw\b2\ffcam_escalade_glace.txt
+https://www.ucpa.com/activites/escalade	HTTP 404 Not Found	0	FAIL
+https://www.ucpa.com/	HTTP 200	27976	C:\Users\JF\Desktop\运营\jfclimbing-content-system\data\references\顶绳课程\C_法国体系\_raw\b2\ucpa_home.txt
+https://www.ensa-chamonix.com/	FAIL URLError: <urlopen error [Errno 11001] getaddrinfo failed>	0	FAIL
+https://www.ensa-chamonix.com/formations/	FAIL URLError: <urlopen error [Errno 11001] getaddrinfo failed>	0	FAIL
+https://www.ensa-chamonix.com/alpinisme/	FAIL URLError: <urlopen error [Errno 11001] getaddrinfo failed>	0	FAIL
+https://www.ensa-chamonix.com/escalade/	FAIL URLError: <urlopen error [Errno 11001] getaddrinfo failed>	0	FAIL
+https://www.ffme.fr/escalade/fiches-escalade/	HTTP 200	13305	C:\Users\JF\Desktop\运营\jfclimbing-content-system\data\references\顶绳课程\C_法国体系\_raw\b2\ffme_fiches_escalade2.txt
+https://www.ffme.fr/ffme/fiches-techniques/	HTTP 200	4179	C:\Users\JF\Desktop\运营\jfclimbing-content-system\data\references\顶绳课程\C_法国体系\_raw\b2\ffme_fiches_techniques.txt
+https://www.ffme.fr/ffme/securite/	HTTP 200	8646	C:\Users\JF\Desktop\运营\jfclimbing-content-system\data\references\顶绳课程\C_法国体系\_raw\b2\ffme_securite.txt
+https://www.ffme.fr/ffme/securite/tableau-comparatif-des-systemes-dassurage-en-escalade/	HTTP 200	6127	C:\Users\JF\Desktop\运营\jfclimbing-content-system\data\references\顶绳课程\C_法国体系\_raw\b2\ffme_tableau_assurage.txt
+https://www.ffme.fr/vigilance-securite-escalade/	HTTP 200	7975	C:\Users\JF\Desktop\运营\jfclimbing-content-system\data\references\顶绳课程\C_法国体系\_raw\b2\ffme_vigilance_secu.txt
+https://www.ffme.fr/securite-escalade/	HTTP 404 Not Found	0	FAIL
+https://www.ffme.fr/escalade/formation-escalade/faq-formation-escalade/	HTTP 200	24128	C:\Users\JF\Desktop\运营\jfclimbing-content-system\data\references\顶绳课程\C_法国体系\_raw\b2\ffme_faq_form.txt

@@ -1,0 +1,24 @@
+﻿===== https://www.pcia.us/student-manuals =====
+  HTTP: 200  LEN: 293222
+  HREF: /programs   TEXT: Programs
+  HREF: /programs   TEXT: Programs
+  HREF: /programs   TEXT: Programs
+  HREF: https://apps.ideal-logic.com/files/ver20250826075036/public/60977ec5b5ea3321_3D9L-YFFKH/orig/PCIA_SPCI_Manual_v3.pdf   TEXT: Click Here
+  HREF: https://apps.ideal-logic.com/files/ver20181023124752/public/8fe3fcb2a7872ded_3D9L-YFFKH/orig/PCIA_CWI_Student_manual__1_.pdf   TEXT: Click Here
+  HREF: /s/SCI-Course-Updated_June-2025.docx   TEXT: Click Here
+  -- hrefs: 34
+===== https://www.pcia.us/programs =====
+  HTTP: 200  LEN: 157560
+  HREF: /programs   TEXT: Programs
+  HREF: /programs   TEXT: Programs
+  HREF: /programs   TEXT: Programs
+  HREF: /s/SPI_Description-2025.pdf   TEXT: Click Here
+  HREF: /s/SCI-Course-Updated_June-2025.docx   TEXT: Click Here
+  -- hrefs: 33
+===== https://www.pcia.us/climbing-resources =====
+  HTTP: 200  LEN: 137507
+  HREF: /programs   TEXT: Programs
+  HREF: /programs   TEXT: Programs
+  HREF: /programs   TEXT: Programs
+  HREF: /student-manuals   TEXT: Click Here
+  -- hrefs: 33

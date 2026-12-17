@@ -1,0 +1,211 @@
+﻿Rappelling
+Basic Techniques
+Rope techniques for a rappel descent require vigilance and organization. All maneuvers at the anchor must be done while directly connected to the anchor.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+1. Installing the rope at the anchor
+Note:
+Tying a knot at the end of the rope is a necessary precaution in a variety of situations (long rappel, poor visibility, fatigue).
+2. Installing a friction hitch
+A friction hitch holds the user if they need to go hands free during the rappel (e.g. rockfall, knots in rope).
+To make it easier to install the descender, install the friction first and pull rope through to create slack.
+Attach the friction hitch to the belay loop of the harness with a girth hitch to keep from dropping it.
+3. Installing the descender
+Attach the fixed arm of the DUAL CONNECT ADJUST to the descender.
+Install the strands of rope in the descender and remember to lock the carabiner.
+Take up slack between the descender and the anchor, and between the descender and the friction hitch.
+Remove the adjustable arm from the anchor, and you’re ready to rappel.
+Tip: While descending, the adjustable arm of your lanyard is not used. Clip it to the retrieval strand to serve as a reference once you arrive at the next anchor.
+4. Reaching the next anchor
+To more easily reach the anchor, set the adjustable arm of your lanyard to its maximum length.
+Once you have clipped the anchor and are on your feet, adjust the length of your lanyard.
+5. Setting up for the next rappel
+Remove the rope from the descender and friction hitch.
+Attach the two ropes to the anchor so you don’t lose them and to back up the second climber’s descent.
+Remove the knots at the ends of the rope if necessary.
+Take the rope end that you’re going to pull and pass it through the rappel ring.
+6. Recovering the rope
+Once the second climber is directly connected to the anchor, pull the rope.
+To move from one rappel to the next, (with two rope ends of the same diameter), pass the rope through the rappel ring as it is being pulled from the previous rappel: the second pulls the appropriate rope end, while the leader ensures that it runs smoothly through the ring.
+Once the knot reaches the anchor, the lead climber may begin installing their friction hitch and descender.
+Verify that there are stopper knots at the end of each rope.
+Once both rope strands have been recovered, the leader is ready to descend.
+Variation depending on the descent techniques used
+The most common case is rappelling on two identical rope strands, as described above (for example, two half ropes used for climbing).
+But there are many other possible rappelling scenarios that require specific precautions.
+- Rappelling on two ropes of different diameter or different types of rope (for example, a dynamic rope and a RAD LINE cord)
+The difference in friction and elasticity between these two ropes can cause the joining knots to shift at the rappel ring. Warning: be aware if the rappel ring is big enough to allow the knots to pass through.
+- Rappelling on a single strand (for example, if you belayed your climber with a GRIGRI or if your tag line is particularly thin and slippery)
+Reference the Tech Tip: Multi-Pitch Rappelling with a Single Rope.
+Tech Tips - Multi-Pitch Climbing
+Hands-free position with GRIGRI, GRIGRI + and NEOX
+Hands-free position with GRIGRI, GRIGRI + and NEOX
+Building a belay anchor and belaying on a bolted multi-pitch route
+Building a belay anchor and belaying on a bolted multi-pitch route
+Video - The Worst Belayer in the World
+Video - The Worst Belayer in the World
+Consequences of poor rope drag management in a common fall
+Consequences of poor rope drag management in a common fall
+Belaying the second with a MICRO TRAXION or NANO TRAXION: beware of any fall
+Belaying the second with a MICRO TRAXION or NANO TRAXION: beware of any fall
+Video – How to Coil a Rope for Carrying on a Backpack
+Video – How to Coil a Rope for Carrying on a Backpack
+Video - How to manage the rope at the belay?
+Video - How to manage the rope at the belay?
+Primary dangers when using a rope
+Primary dangers when using a rope
+Belaying multi-pitch routes on single rope with a GRIGRI.
+Belaying multi-pitch routes on single rope with a GRIGRI.
+Multi-pitch rappelling with a single rope
+Multi-pitch rappelling with a single rope
+Climbing with alternate leaders
+Climbing with alternate leaders
+Friction hitches
+Friction hitches
+Fall factor and impact force - theory
+Fall factor and impact force - theory
+Change in the length of my rope after use
+Change in the length of my rope after use
+Rope too short: warning - danger!
+Rope too short: warning - danger!
+How to coil the rope?
+How to coil the rope?
+Universal technique for correct use of a belay device.
+Universal technique for correct use of a belay device.
+Video - How to make a Prusik loop for a rappel backup?
+Video - How to make a Prusik loop for a rappel backup?
+Video – Stowing a Friction Hitch Cord
+Video – Stowing a Friction Hitch Cord
+Inspection of anchors on rock, ice or mixed routes.
+Inspection of anchors on rock, ice or mixed routes.
+Video – Hauling a Pack on a Multi-Pitch Route with the PUR LINE
+Video – Hauling a Pack on a Multi-Pitch Route with the PUR LINE
+Pitons
+Pitons
+Knot for joining rappel ropes
+Knot for joining rappel ropes
+PARTNER CHECK
+PARTNER CHECK
+Knots
+Knots
+Stuck screwgate carabiner
+Stuck screwgate carabiner
+Belay loop and tie-in points: where do I attach my lanyard, my belay device and my rope?
+Belay loop and tie-in points: where do I attach my lanyard, my belay device and my rope?
+Aid climbing progression
+Aid climbing progression
+Currently viewing
+Rappelling
+Rappelling
+Belaying with the REVERSO
+Belaying with the REVERSO
+Previous slide
+Next slide
+Products Mentioned In This Tech Tip
+DUAL CONNECT ADJUST
+DUAL CONNECT ADJUST
+Adjustable double lanyard for multi-pitch climbing
+Sport universe
+REVERSO ®
+REVERSO ®
+Versatile, lightweight belay/rappel device, for use with one or two rope strands and ability to belay a second climber from the anchor
+Sport universe
+TANGO ® 8.5 mm
+TANGO ® 8.5 mm
+8.5 mm diameter half rope for multi-pitch and alpine rock routes
+Sport universe
+PASO ® GUIDE 7.7 mm
+PASO ® GUIDE 7.7 mm
+7.7 mm diameter half rope with UIAA Guide Dry treatment for technical mountaineering and ice climbing
+Sport universe
+RUMBA ® 8 mm
+RUMBA ® 8 mm
+8 mm diameter half rope with Duratec Dry treatment for multi-pitch climbing and mountaineering
+Sport universe
+VOLTA ® GUIDE 9 mm
+VOLTA ® GUIDE 9 mm
+Ultra-lightweight multipurpose 9 mm rope with UIAA Guide Dry treatment, for ultimate climbing and mountaineering performance
+Sport universe
+VOLTA ® 9.2 mm
+VOLTA ® 9.2 mm
+Ultra-lightweight, multi-type 9.2 mm rope for performance climbing and mountaineering
+Sport universe
+Previous slide
+Next slide
+Subscribe now for the latest Petzl news,
+delivered right to your inbox!
+Email
+Example: Lover@petzl.com
+Subscribe
+Subscribe
+We test and qualify our products beyond required standards.
+Learn about our industrial excellence
+We’re working to reduce waste and our carbon footprint.
+Learn about our objectives
+We connect with communities around the world.
+Learn about our community engagement
+We build your equipment to last.
+Learn about our commitments
+Help
+FAQ
+Help and Contact
+Terms and Policies
+Spare Parts
+Information
+The Petzl Brand
+Join Us
+Petzl Solutions
+Safety Alerts
+Commitments
+Corporate Social Responsibility
+Petzl Foundation
+Other Petzl Pages
+Professional
+Gym & Park
+Tactical Solutions
+Dealers & Press
+International (English)
+Accessibility
+Privacy and Cookies Policy
+Legal Notice
+Go to our Tiktok page
+Go to our YouTube page
+Go to our Instagram page
+Go to our Linkedin page
+Go to our Facebook page
+The activities depicted are inherently dangerous. All users must be trained and competent in the use of the equipment for these activities.
+©2026 Petzl Distribution - All Rights Reserved.
+Close search
+Search
+When entering at least 3 characters, the content below will be updated with a list of available categories and products related to your search. To navigate to them, use the TAB key. The “Search” button will take you to the details page for your search.
+Popular Searches
+Work at height products
+Sport climbing products
+Rescue techniques
+Mountaineering tips
+Rope access products
+ABSORBICA tech tips
+Kids' harnesses
+Best Sellers
+VERTEX ® VENT
+VERTEX ® VENT
+Comfortable ventilated helmet
+Pro universe
+SWIFT ® RL
+SWIFT ® RL
+Ultra-powerful and rechargeable multi-beam headlamp with an ultra-thin headband and REACTIVE LIGHTING technology. 1200 lumens
+Sport universe
+New
+I’D ® S
+I’D ® S
+Descender with anti-panic function for working on fixed ropes
+Pro universe
+CONNECT ADJUST
+CONNECT ADJUST
+Adjustable single lanyard for climbing and mountaineering
+Sport universe
+Close
+Close

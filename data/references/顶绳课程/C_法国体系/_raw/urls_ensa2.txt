@@ -1,0 +1,10 @@
+https://www.ensm.sports.gouv.fr/prerogatives-dexercice-du-guide-de-haute-montagne-ensa/	ensa_prerogatives_ghm
+https://www.ensm.sports.gouv.fr/cursus-de-la-formation-de-guide-de-haute-montagne-ensa/	ensa_cursus_ghm
+https://www.ensm.sports.gouv.fr/formation-de-guide-haute-montagne/	ensa_formation_ghm
+https://www.ensm.sports.gouv.fr/formation-daccompagnateur-en-moyenne-montagne-cnsnmm/	ensa_formation_amm
+https://www.ensm.sports.gouv.fr/uf1-accompagnateur-moyenne-montagne-cnsnmm/	ensa_amm_uf1
+https://www.ensm.sports.gouv.fr/uf2-accompagnateur-moyenne-montagne-cnsnmm/	ensa_amm_uf2
+https://www.ensm.sports.gouv.fr/uf3-accompagnateur-moyenne-montagne-cnsnmm/	ensa_amm_uf3
+https://www.ensm.sports.gouv.fr/uf4-accompagnateur-moyenne-montagne-cnsnmm/	ensa_amm_uf4
+https://www.ensm.sports.gouv.fr/uf5-accompagnateur-moyenne-montagne-cnsnmm/	ensa_amm_uf5
+https://www.ensm.sports.gouv.fr/les-formations-de-lensa/	ensa_les_formations

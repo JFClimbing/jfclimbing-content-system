@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>轨道空间站 · 3D 环绕地球</title>
+<style>
+  html,body{margin:0;height:100%;background:#03050a;overflow:hidden;font-family:"Noto Sans SC",system-ui,sans-serif}
+  canvas{display:block;cursor:grab}
+  canvas.drag{cursor:grabbing}
+  .hud{position:fixed;inset:0;pointer-events:none;color:#dfe9f4;text-shadow:0 1px 3px rgba(0,0,0,.85),0 0 18px rgba(0,0,0,.55)}
+  .fig{position:absolute;left:34px;top:30px;font-size:15px;letter-spacing:.24em;color:#8ea3ba}
+  .ttl{position:absolute;right:34px;top:28px;text-align:right}
+  .ttl b{display:block;font-size:26px;font-weight:700;letter-spacing:.04em}
+  .ttl span{font-size:13px;color:#93a6bb}
+  .tele{position:absolute;right:34px;bottom:28px;text-align:right;font-family:ui-monospace,monospace;font-size:13px;line-height:1.85;color:#c7d6e6}
+  .tele b{color:#f0d67a}
+  .hint{position:absolute;left:34px;bottom:30px;font-size:13px;color:#7d92a8;line-height:1.9}
+  .hint em{color:#cfe0f0;font-style:normal}
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+<div class="hud">
+  <div class="fig">FIG 02 · ORBIT</div>
+  <div class="ttl"><b>轨道空间站</b><span>低轨 408 km · 绕地一周 92.9 分钟</span></div>
+  <div class="hint">拖动 <em>旋转视角</em> · 滚轮 <em>缩放</em> · 松手自动环绕</div>
+  <div class="tele">
+    v <b>7.66</b> km/s<br>
+    h <b>408</b> km<br>
+    i <b>51.6</b>°
+  </div>
+</div>
+<script>
+// ===================== 基础数学 =====================
+const W = () => cv.width, H = () => cv.height;
+const cv = document.getElementById('cv');
+const g = cv.getContext('2d');
+function resize(){ cv.width = innerWidth; cv.height = innerHeight; }
+addEventListener('resize', resize); resize();
+
+const sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]];
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]];
+const mul=(a,s)=>[a[0]*s,a[1]*s,a[2]*s];
+const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const len=a=>Math.hypot(a[0],a[1],a[2]);
+const nrm=a=>{const l=len(a)||1;return mul(a,1/l)};
+
+// ===================== 场景参数 =====================
+const R_EARTH = 420;        // 地球半径（单位任意）
+const ORBIT_R = 470;         // 轨道半径（离地 50，为画面做的压缩）
+const SUN = nrm([0.66, 0.70, 0.28]);   // 太阳方向（世界）
+
+// 相机状态（可拖动）
+let az = 1.02, el = 0.52, dist = 175;
+let autoAz = 0, dragging = false, lastX = 0, lastY = 0, idle = 0;
+
+// ===================== 站体几何（局部坐标） =====================
+const C = {
+  truss:[112,126,142], trussDark:[66,76,88],
+  module:[134,148,164], moduleDark:[92,104,118],
+  gold:[201,162,60], wing:[30,54,92], wingEdge:[208,170,68],
+  radiator:[96,108,122], dish:[126,140,156], arm:[104,118,134],
+};
+const POLY = [];
+function poly(p,c){ POLY.push({p,c}); }
+function box(cx,cy,cz,sx,sy,sz,c){
+  const x0=cx-sx/2,x1=cx+sx/2,y0=cy-sy/2,y1=cy+sy/2,z0=cz-sz/2,z1=cz+sz/2;
+  poly([[x1,y0,z0],[x1,y1,z0],[x1,y1,z1],[x1,y0,z1]],c);
+  poly([[x0,y1,z0],[x0,y0,z0],[x0,y0,z1],[x0,y1,z1]],c);
+  poly([[x0,y1,z0],[x1,y1,z0],[x1,y1,z1],[x0,y1,z1]],c);
+  poly([[x1,y0,z0],[x0,y0,z0],[x0,y0,z1],[x1,y0,z1]],c);
+  poly([[x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]],c);
+  poly([[x1,y0,z0],[x0,y0,z0],[x0,y1,z0],[x1,y1,z0]],c);
+}
+function cyl(cx,cy,cz,axis,L,r,seg,c){
+  const h=L/2;
+  const ring=t=>Array.from({length:seg},(_,i)=>{
+    const a=i/seg*Math.PI*2, co=Math.cos(a)*r, si=Math.sin(a)*r;
+    if(axis===0)return [cx+t,cy+co,cz+si];
+    if(axis===1)return [cx+co,cy+t,cz+si];
+    return [cx+co,cy+si,cz+t];
+  });
+  const A=ring(-h),B=ring(h);
+  for(let i=0;i<seg;i++){const j=(i+1)%seg; poly([A[i],A[j],B[j],B[i]],c);}
+  poly(B,c); poly(A.slice().reverse(),c);
+}
+function sph(cx,cy,cz,r,lat,lon,c){
+  const pt=(i,j)=>{const th=i/lat*Math.PI, ph=j/lon*Math.PI*2;
+    return [cx+r*Math.sin(th)*Math.cos(ph), cy+r*Math.sin(th)*Math.sin(ph), cz+r*Math.cos(th)];};
+  for(let i=0;i<lat;i++)for(let j=0;j<lon;j++) poly([pt(i,j),pt(i+1,j),pt(i+1,j+1),pt(i,j+1)],c);
+}
+
+// —— 桁架
+box(0,0,0, 42,3.0,3.0, C.trussDark);
+for(let x=-19;x<=19;x+=4){ box(x+2,0,1.55, 4.4,0.45,0.45, C.truss); box(x+2,0,-1.55, 4.4,0.45,0.45, C.truss); }
+[-21,21].forEach(x=>box(x,0,0, 1.6,4.0,4.0, C.gold));
+
+// —— 加压舱
+cyl(0,-15,0, 1, 13, 3.5, 18, C.module);
+cyl(0, 15,0, 1, 12, 3.3, 18, C.module);
+sph(0,0,0, 4.3, 9, 14, C.moduleDark);
+cyl(7.5,0,0, 0, 11, 3.0, 16, C.module);
+cyl(13.6,0,0, 0, 2.6, 2.2, 12, C.moduleDark);
+
+// —— 四片太阳翼（水平展开，能看到完整板面）
+[-1,1].forEach(sx=>[-1,1].forEach(sy=>{
+  const x0=sx*20, yc=sy*22.5;
+  cyl(x0, sy*11, 0, 1, 22, 1.4, 8, C.truss);
+  box(x0, yc, 0, 11, 30, 1.1, C.wing);
+  box(x0-5.3, yc, 0, 0.3, 30, 1.4, C.wingEdge);
+  box(x0+5.3, yc, 0, 0.3, 30, 1.4, C.wingEdge);
+  box(x0, yc-14.85, 0, 11, 0.3, 1.4, C.wingEdge);
+  box(x0, yc+14.85, 0, 11, 0.3, 1.4, C.wingEdge);
+  for(let t=-12;t<=12;t+=6) box(x0, yc+t, 0.35, 10.4, 0.2, 1.2, [24,42,72]);
+  for(let t=-3.5;t<=3.5;t+=3.5) box(x0+t, yc, 0.35, 0.2, 29.4, 1.2, [24,42,72]);
+}));
+
+// —— 散热板
+[-1,1].forEach(s=>{
+  box(s*9, 0, -7.2, 5.2, 9, 0.6, C.radiator);
+  box(s*9, -4.2, -4.8, 1.0, 0.5, 4.8, C.trussDark);
+  box(s*9,  4.2, -4.8, 1.0, 0.5, 4.8, C.trussDark);
+});
+
+// —— 机械臂
+const ARM=[[2,0,4.4],[-3.2,-5,9.2],[-9.4,-3.2,5.2]];
+function segTube(p,q,r,c){
+  const d=sub(q,p), L=len(d), n=Math.max(3,Math.round(L/1.1));
+  for(let i=0;i<=n;i++){const t=i/n; sph(p[0]+d[0]*t,p[1]+d[1]*t,p[2]+d[2]*t,r,4,6,c);}
+}
+segTube(ARM[0],ARM[1],0.8,C.arm); segTube(ARM[1],ARM[2],0.7,C.arm);
+sph(...ARM[0],1.6,C.moduleDark); sph(...ARM[1],1.4,C.gold); sph(...ARM[2],1.1,C.moduleDark);
+box(ARM[2][0]-0.3,ARM[2][1],ARM[2][2]-1.5, 1.2,1.2,2.3, C.gold);
+
+// —— 天线
+cyl(0,15,5.4, 2, 4.2, 0.5, 6, C.truss);
+[4,3,2,1].forEach(i=>sph(0,15,4.4+i*0.55, i*0.92, 3, 10, i>2?C.dish:[150,164,180]));
+sph(0,15,10.2,0.6,4,8,C.gold);
+
+// —— 舱外小件
+[[-9,2.4,3.2],[-9,-2.4,3.2],[3.5,3,3.6],[9.5,2.6,3.2]].forEach(p=>box(p[0],p[1],p[2],2,1.6,1.3,C.moduleDark));
+
+// ===================== 星空 =====================
+const STARS = (()=>{
+  let s=99173; const rnd=()=>((s=(s*1103515245+12345)&0x7fffffff)/0x7fffffff);
+  return Array.from({length:520},()=>({x:rnd(),y:rnd(),r:0.35+rnd()*1.15,a:0.08+rnd()*0.55,p:rnd()*6.283}));
+})();
+
+// ===================== 相机 / 投影 =====================
+function viewBasis(target, camPos){
+  const f = nrm(sub(target, camPos));      // forward
+  const upW = [0,0,1];
+  let r = cross(f, upW);
+  if(len(r) < 1e-4) r = cross(f, [0,1,0]);
+  r = nrm(r);
+  const u = cross(r, f);
+  return {f, r, u};
+}
+
+function frame(t, cine){
+  // 轨道：站沿倾斜圆轨道绕地球
+  const th = t * Math.PI * 2;
+  const inc = 0.42;
+  const base = [Math.cos(th), Math.sin(th), 0];
+  const pos = [ORBIT_R*base[0], ORBIT_R*base[1]*Math.cos(inc), ORBIT_R*base[1]*Math.sin(inc)];
+  // 局部坐标基：x 沿轨道切向，z 指天（径向），y 补齐
+  const tang = nrm([-Math.sin(th), Math.cos(th)*Math.cos(inc), Math.cos(th)*Math.sin(inc)]);
+  const nad = nrm(pos);                     // 径向向外
+  const side = nrm(cross(nad, tang));
+  const upv = nrm(cross(tang, side));
+  // 站自身慢转（姿态），并让桁架大致沿切向
+  const spin = cine ? 0.6*Math.sin(t*Math.PI*2) : 0;
+  const ca=Math.cos(spin), sa=Math.sin(spin);
+  const ex = add(mul(tang,ca), mul(side,sa));
+  const ey = add(mul(side,ca), mul(tang,-sa));
+  const ez = upv;
+
+  const toWorld = p => add(pos, add(add(mul(ex,p[0]), mul(ey,p[1])), mul(ez,p[2])));
+
+  // 相机：绕站体的球坐标
+  // 相机在“当地轨道系”里绕站：ex 沿切向、ey 侧向、ez 天顶
+  const a = az + (cine ? t*Math.PI*2*0.55 : 0);
+  const e = el + (cine ? Math.sin(t*Math.PI*2)*0.1 : 0);
+  const d = dist;
+  const dir = nrm(add(mul(ex, Math.cos(a)), mul(ey, Math.sin(a))));
+  const camDir = nrm(add(mul(dir, Math.cos(e)), mul(ez, Math.sin(e))));
+  let camPos = add(pos, mul(camDir, d));
+  // 防止相机掉进地球：把相机推到大球外面
+  {
+    const rr = Math.hypot(camPos[0],camPos[1],camPos[2]);
+    const minR = R_EARTH + 30;
+    if(rr < minR) camPos = mul(nrm(camPos), minR);
+  }
+  return {pos, toWorld, camPos, ex, ey, ez, th};
+}
+
+function render(t, cine=false){
+  const w=W(), h=H();
+  const F = frame(t, cine);
+  const {camPos, toWorld} = F;
+  const {f:fw, r:rt, u:up} = viewBasis(F.pos, camPos);
+  const fov = 1.28 * Math.min(w, h);   // 焦距像素
+  const proj = p=>{
+    const v = sub(p, camPos);
+    const z = dot(v, fw);              // 前方为正
+    if(z <= 2) return null;
+    const x = dot(v, rt), y = dot(v, up);
+    return [w/2 + x*fov/z, h/2 - y*fov/z, z];
+  };
+
+  // ---- 背景
+  g.fillStyle = '#03050a'; g.fillRect(0,0,w,h);
+  const bgGlow = g.createRadialGradient(w*0.16,h*0.08,20, w*0.16,h*0.08, w*0.95);
+  bgGlow.addColorStop(0,'rgba(30,44,64,0.55)');
+  bgGlow.addColorStop(0.45,'rgba(10,16,26,0.35)');
+  bgGlow.addColorStop(1,'rgba(3,5,10,0)');
+  g.fillStyle = bgGlow; g.fillRect(0,0,w,h);
+
+  // ---- 星星（屏幕空间，随相机轻微视差）
+  const px = Math.cos(az)*0.5, py = Math.sin(az)*0.35;
+  STARS.forEach(s=>{
+    const tw = 0.72 + 0.28*Math.sin(t*6.283*2 + s.p);
+    g.globalAlpha = s.a * tw;
+    g.fillStyle = '#dceaf8';
+    g.beginPath(); g.arc(((s.x + px*0.04 + 1)%1)*w, ((s.y + py*0.04 + 1)%1)*h, s.r, 0, 6.283); g.fill();
+  });
+  g.globalAlpha = 1;
+
+  // ---- 地球（标准球投影：屏幕半径 = fov*R / sqrt(d²-R²)）
+  {
+    const dC = Math.hypot(camPos[0], camPos[1], camPos[2]);
+    const ec = proj([0,0,0]);
+    const denom = Math.sqrt(Math.max(1, dC*dC - R_EARTH*R_EARTH));
+    const Rs = fov * R_EARTH / denom;
+    if(ec && Rs > 4){
+      const sunP = proj(mul(SUN, R_EARTH));
+      let lx = 0.4, ly = -0.45;
+      if(sunP){
+        const dx=(sunP[0]-ec[0])/Math.max(1,Rs), dy=(sunP[1]-ec[1])/Math.max(1,Rs);
+        const m=Math.hypot(dx,dy)||1; lx=dx/m; ly=dy/m;
+      }
+      // 大气外辉
+      const atmo = g.createRadialGradient(ec[0],ec[1],Rs*0.97, ec[0],ec[1],Rs*1.09);
+      atmo.addColorStop(0,'rgba(126,206,236,0.30)');
+      atmo.addColorStop(0.45,'rgba(86,166,206,0.13)');
+      atmo.addColorStop(1,'rgba(86,166,206,0)');
+      g.fillStyle=atmo; g.beginPath(); g.arc(ec[0],ec[1],Rs*1.09,0,6.283); g.fill();
+
+      // 球面着色
+      const grd = g.createRadialGradient(ec[0]+lx*Rs*0.62, ec[1]+ly*Rs*0.62, Rs*0.04, ec[0], ec[1], Rs);
+      grd.addColorStop(0.00,'#63a9c6');
+      grd.addColorStop(0.26,'#3a7a9b');
+      grd.addColorStop(0.55,'#1e4c68');
+      grd.addColorStop(0.80,'#0d2436');
+      grd.addColorStop(1.00,'#06111c');
+      g.fillStyle=grd; g.beginPath(); g.arc(ec[0],ec[1],Rs,0,6.283); g.fill();
+
+      // 云/陆地纹理
+      g.save(); g.beginPath(); g.arc(ec[0],ec[1],Rs,0,6.283); g.clip();
+      for(let i=0;i<9;i++){
+        g.globalAlpha = 0.05 + (i%3)*0.012;
+        g.fillStyle = i%2 ? '#e2f2fb' : '#8fc9d8';
+        g.beginPath();
+        g.ellipse(ec[0]-Rs*0.30 + i*Rs*0.18, ec[1]-Rs*0.46 + i*Rs*0.14, Rs*0.34, Rs*0.055, -0.36+i*0.05, 0, 6.283);
+        g.fill();
+      }
+      g.globalAlpha=1; g.restore();
+
+      // 晨昏线（加暗）
+      const term = g.createLinearGradient(ec[0]-lx*Rs, ec[1]-ly*Rs, ec[0]+lx*Rs, ec[1]+ly*Rs);
+      term.addColorStop(0,'rgba(2,6,12,0.72)');
+      term.addColorStop(0.45,'rgba(2,6,12,0.10)');
+      term.addColorStop(1,'rgba(2,6,12,0)');
+      g.fillStyle=term; g.beginPath(); g.arc(ec[0],ec[1],Rs,0,6.283); g.fill();
+
+      g.strokeStyle='rgba(160,224,244,0.34)'; g.lineWidth=1.6;
+      g.beginPath(); g.arc(ec[0],ec[1],Rs,0,6.283); g.stroke();
+    }
+  }
+
+  // ---- 大气层边缘辉光（沿可见弧线）
+  {
+    const dC = Math.hypot(camPos[0], camPos[1], camPos[2]);
+    const ec = proj([0,0,0]);
+    const Rs = fov * R_EARTH / Math.sqrt(Math.max(1, dC*dC - R_EARTH*R_EARTH));
+    if(ec && Rs > 60){
+      const rim = g.createRadialGradient(ec[0], ec[1], Rs*0.985, ec[0], ec[1], Rs*1.045);
+      rim.addColorStop(0,'rgba(150,222,246,0.55)');
+      rim.addColorStop(0.35,'rgba(96,180,222,0.30)');
+      rim.addColorStop(1,'rgba(70,150,200,0)');
+      g.fillStyle = rim;
+      g.beginPath(); g.arc(ec[0], ec[1], Rs*1.05, 0, 6.283); g.fill();
+
+      // 朝阳一侧的暖边（晨昏线）
+      const sunP = proj(mul(SUN, R_EARTH));
+      if(sunP){
+        const ang = Math.atan2(sunP[1]-ec[1], sunP[0]-ec[0]);
+        const warm = g.createLinearGradient(
+          ec[0]+Math.cos(ang-0.9)*Rs, ec[1]+Math.sin(ang-0.9)*Rs,
+          ec[0]+Math.cos(ang+0.9)*Rs, ec[1]+Math.sin(ang+0.9)*Rs);
+        warm.addColorStop(0,'rgba(255,168,96,0)');
+        warm.addColorStop(0.5,'rgba(255,186,120,0.30)');
+        warm.addColorStop(1,'rgba(255,168,96,0)');
+        g.fillStyle = warm;
+        g.beginPath(); g.arc(ec[0], ec[1], Rs*1.02, 0, 6.283); g.fill();
+      }
+    }
+  }
+
+  // ---- 夜面城市灯
+  {
+    const dC = Math.hypot(camPos[0], camPos[1], camPos[2]);
+    const ec = proj([0,0,0]);
+    const Rs = fov * R_EARTH / Math.sqrt(Math.max(1, dC*dC - R_EARTH*R_EARTH));
+    if(ec && Rs > 40){
+      let seed = 7741;
+      const rnd = ()=>((seed=(seed*1103515245+12345)&0x7fffffff)/0x7fffffff);
+      g.save();
+      g.beginPath(); g.arc(ec[0],ec[1],Rs,0,6.283); g.clip();
+      for(let i=0;i<170;i++){
+        const a=rnd()*6.283, rr=Math.sqrt(rnd())*Rs*0.96;
+        const x=ec[0]+Math.cos(a)*rr, y=ec[1]+Math.sin(a)*rr;
+        // 只在背光侧画（与 lx/ly 相反方向）
+        const sunSide = Math.cos(a)*-Math.cos(az) + Math.sin(a)*-Math.sin(az);
+        if(sunSide > -0.15) continue;
+        g.globalAlpha = 0.16 + rnd()*0.5;
+        g.fillStyle = '#ffd79a';
+        g.beginPath(); g.arc(x, y, 0.7 + rnd()*1.5, 0, 6.283); g.fill();
+      }
+      g.globalAlpha = 1; g.restore();
+    }
+  }
+
+  // ---- 太阳眩光（画面左上角外）
+  {
+    const sp = proj(mul(SUN, 9000));
+    if(sp){
+      const gl = g.createRadialGradient(sp[0], sp[1], 2, sp[0], sp[1], 520);
+      gl.addColorStop(0,'rgba(255,248,232,0.95)');
+      gl.addColorStop(0.06,'rgba(255,236,196,0.55)');
+      gl.addColorStop(0.28,'rgba(255,214,150,0.12)');
+      gl.addColorStop(1,'rgba(255,200,130,0)');
+      g.fillStyle = gl;
+      g.fillRect(0,0,w,h);
+      // 横向光晕条
+      const st = g.createLinearGradient(0, sp[1], w, sp[1]);
+      st.addColorStop(0,'rgba(255,226,180,0)');
+      st.addColorStop(Math.max(0,Math.min(1,sp[0]/w)),'rgba(255,236,205,0.22)');
+      st.addColorStop(1,'rgba(255,226,180,0)');
+      g.fillStyle = st; g.fillRect(0, sp[1]-3, w, 6);
+    }
+  }
+
+  // ---- 轨道线（虚线，站点前后各一段）
+  g.lineWidth = 1.2;
+  for(let i=0;i<240;i++){
+    const t0=i/240, t1=(i+1)/240;
+    const A = orbPoint(t0), B = orbPoint(t1);
+    const a2=proj(A), b2=proj(B);
+    if(!a2||!b2) continue;
+    const d = Math.abs(((t0 - t + 1.5) % 1) - 0.5);   // 距离当前站点（0..0.5）
+    g.strokeStyle = `rgba(150,200,230,${0.28*Math.max(0,1-d*3.2)})`;
+    g.beginPath(); g.moveTo(a2[0],a2[1]); g.lineTo(b2[0],b2[1]); g.stroke();
+  }
+  function orbPoint(tt){
+    const a2 = tt*Math.PI*2, inc=0.42;
+    return [ORBIT_R*Math.cos(a2), ORBIT_R*Math.sin(a2)*Math.cos(inc), ORBIT_R*Math.sin(a2)*Math.sin(inc)];
+  }
+
+  // ---- 站体
+  const faces = [];
+  for(const p of POLY){
+    const wp = p.p.map(toWorld);
+    const s = wp.map(proj);
+    if(s.some(v=>!v)) continue;
+    const cen = mul(add(add(wp[0],wp[1]),add(wp[2],wp[3])), 0.25);
+    const n = nrm(cross(sub(wp[1],wp[0]), sub(wp[2],wp[0])));
+    const toCam = nrm(sub(camPos, cen));
+    if(dot(n, toCam) <= 0.02) continue;              // 背面剔除
+    const dz = (s[0][2]+s[1][2]+s[2][2]+s[3][2])/4;
+    faces.push({s, c:p.c, n, dz, cen});
+  }
+  faces.sort((a,b)=>b.dz-a.dz);
+  for(const fc of faces){
+    const lam = Math.max(0, dot(fc.n, SUN));
+    // 朝向地球的反照（地照）
+    const bounce = Math.max(0, dot(fc.n, nrm(sub([0,0,0], fc.cen))))*0.16;
+    const k = 0.20 + 0.92*lam + bounce;
+    const r = Math.min(255, fc.c[0]*k)|0, gg = Math.min(255, fc.c[1]*k)|0, b = Math.min(255, fc.c[2]*k)|0;
+    g.beginPath();
+    g.moveTo(fc.s[0][0], fc.s[0][1]);
+    for(let i=1;i<4;i++) g.lineTo(fc.s[i][0], fc.s[i][1]);
+    g.closePath();
+    g.fillStyle = `rgb(${r},${gg},${b})`;
+    g.fill();
+    if(lam > 0.55){                                    // 高光边
+      g.strokeStyle = `rgba(220,236,250,${(lam-0.55)*0.5})`;
+      g.lineWidth = 0.9; g.stroke();
+    }
+  }
+}
+
+// ===================== 交互 =====================
+cv.addEventListener('pointerdown', e=>{ dragging=true; idle=0; lastX=e.clientX; lastY=e.clientY; cv.classList.add('drag'); });
+addEventListener('pointerup', ()=>{ dragging=false; cv.classList.remove('drag'); });
+addEventListener('pointermove', e=>{
+  if(!dragging) return;
+  const dx=e.clientX-lastX, dy=e.clientY-lastY;
+  lastX=e.clientX; lastY=e.clientY;
+  az -= dx*0.006;
+  el = Math.max(0.05, Math.min(0.95, el + dy*0.005));
+  idle = 0;
+});
+cv.addEventListener('wheel', e=>{
+  e.preventDefault();
+  dist = Math.max(80, Math.min(900, dist * (1 + Math.sign(e.deltaY)*0.08)));
+  idle = 0;
+}, {passive:false});
+
+// 复位
+function reset(){ az=1.02; el=0.52; dist=175; }
+cv.addEventListener('dblclick', reset);
+addEventListener('keydown', e=>{ if(e.key==='r'||e.key==='R') reset(); });
+cv.addEventListener('contextmenu', e=>{ e.preventDefault(); reset(); });
+
+// 触摸
+let pinch = 0;
+cv.addEventListener('touchmove', e=>{
+  if(e.touches.length===2){
+    const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX, e.touches[0].clientY-e.touches[1].clientY);
+    if(pinch) dist = Math.max(80, Math.min(900, dist * pinch/d));
+    pinch = d; e.preventDefault();
+  }
+},{passive:false});
+cv.addEventListener('touchend', ()=>pinch=0);
+
+// ===================== 循环 =====================
+const params = new URLSearchParams(location.search);
+const STATIC = params.has('static');
+let tStart = performance.now();
+function tick(now){
+  if(STATIC) return;
+  const t = ((now - tStart)/1000 % 24) / 24;     // 24 秒绕一圈
+  if(!dragging){ idle += 0.016; if(idle > 1.2) az += 0.0016; }   // 松手自动环绕
+  render(t, false);
+  requestAnimationFrame(tick);
+}
+
+window.setFrame = (t)=>{ render(t, true); };     // 给逐帧导出用（电影机位）
+window.__ready = true;
+render(0, false);
+if(!STATIC) requestAnimationFrame(tick);
+</script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+SOURCE_URL: https://www.ffme.fr/escalade/formation-escalade/vae/
+FINAL_URL: https://www.ffme.fr/escalade/formation-escalade/vae/
+HTTP_STATUS: 200
+FETCHED: 2026-10-14
+=====
+VAE - FFME
+Escalade
+Ski-alpinisme
+Montagne/canyon
+Loisir et stages
+FFME
+Emploi / Formation
+Partenaires
+Médias
+Mes Espaces
+Menu
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation compétitions escalade
+Equipe de France d’escalade
+Roc aventure programme
+Sites naturels
+Sites naturels d’escalade
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+Assistance à Maîtrise d’Ouvrage
+P’tits grimpeurs
+Stages
+Fiches techniques
+Ski-alpinisme
+Montagne / Canyon
+Loisir et stages
+FFME
+Fédération
+Présentation
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Santé
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Contact
+Formation
+Organisation
+Présentation de l’organisme de formation de la FFME
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires emploi
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Partenaires
+Médias
+FFME.SHOP
+Le Centre de Formation par Apprentissage (CFA)
+Présentation
+Se développer
+Compétitions et haut niveau
+Escalade
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Ski-Alpinisme
+Accueil
+Présentation
+Compétition
+Calendrier national
+Résultats
+Coupe de France
+Organiser
+Officiels
+Les équipes jeunes
+Textes et règlements
+Equipe de France
+Stages
+Fiches techniques
+Montagne/Canyon
+Accueil
+Alpinisme
+Equipes nationales
+Expéditions
+Stages
+Fiches techniques
+Canyon
+Pratiquer
+Canyon attitude
+CCI
+Stages
+Sites de pratique
+Fiches techniques et normes
+La Commission nationale canyonisme
+Randonnée montagne
+Raquette à neige
+Ski de randonnée
+FFME
+La fédération
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Fiches médicales
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations / Prestation de service
+FFME.SHOP
+Mes Espaces
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Formation
+Organisation
+Présentation de l’organisme de formation
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Médias
+Presse
+Chiffres clefs
+Photos
+Loisir et stages
+Présentation
+Promouvoir les activités
+Agenda loisir
+Stages montagne et escalade
+VAE
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Se licencier
+FFME.SHOP Pratiquer
+Validation des acquis de l'expérience
+Les principes de la VAE
+La Validation des Acquis de l’Expérience (VAE) est un dispositif de reconnaissance des compétences qui sont acquises au fur et à mesure que l’expérience augmente. C’est une des voies d‘accès aux diplômes professionnels et brevets fédéraux (voir la page VAE Fédérale). Ainsi, un candidat sollicitant l’obtention d’un diplôme par la voie de la VAE n’est pas obligé de suivre une formation pour ce faire.
+Sont prises en compte les activités en rapport direct avec le diplôme visé, que ces activités, qui peuvent être de nature différente, aient été exercées de façon continue ou non. La durée minimale d’activité requise pour qu’une candidature soit recevable dépend du diplôme visé. L’expérience peut avoir été acquise dans l’exercice d’activités professionnelles, d’activités sportives de haut niveau, de bénévolat, de volontariat, de mandat syndical ou d’élu local, dans le cadre de périodes de formation ou de mise en situation tutorée en milieu professionnel.
+L’organisme de formation de la FFME est certifié Qualiopi pour les actions de formation, les actions de formation en apprentissage et l’accompagnement VAE. Vous pouvez télécharger ici le certificat .
+Une procédure en deux étapes
+Etape 1 : Recevabilité du dossier
+Le candidat souhaitant obtenir un diplôme par la voie de la VAE dépose un dossier dit de recevabilité, permettant à l’organisme de formation de vérifier que le candidat répond bien à l’ensemble des prérequis administratifs et d’expérience nécessaires au dépôt d’une demande.
+A noter que, conformément à l’article R335-7 du Code de l’éducation, un candidat ne peut déposer qu’un seul dossier de recevabilité pendant la même année civile et pour le même diplôme. Pour des diplômes différents, il ne peut déposer plus de trois dossiers de recevabilité au cours de la même année civile.
+Dès lors que le candidat dépose un dossier de recevabilité complet, l’organisme de formation atteste la recevabilité de sa demande et l’invite à passer l’étape 2 de la procédure.
+Etape 2 : Analyse de l’expérience
+Dans la deuxième partie du dossier, le candidat décrit plus précisément ses expériences, afin de démontrer en quoi celles-ci lui ont permis d’acquérir les compétences attendues du diplôme visé.
+Ce dossier d’analyse de l’expérience peut être complété par d’autres productions écrites et/ou par un entretien oral, selon le diplôme visé.
+La procédure de VAE peut déboucher sur l’attribution de la totalité du diplôme, ou sur une validation partielle, c’est à dire d’une partie seulement du diplôme. Le candidat est alors invité, pour obtenir la totalité de son diplôme, à s’inscrire sur un parcours de formation complémentaire.
+Diplômes concernés
+L’article L211-2 du code du sport précise que, pour l’exercice d’une activité bénévole, les diplômes fédéraux peuvent être obtenus par la VAE.
+Certains brevets FFME dont le règlement du brevet autorise la VAE fédérale (voir la page VAE Fédérale) ;
+Les diplômes d’Etat : pour ces derniers, les demandes sont à réaliser auprès des services déconcentrés de l’Etat (DRAJES : plus d’informations pour l’accès au diplômes d’état via la VAE) ;
+Les diplômes de la branche professionnelle du sport : CQP AESA (voir ci-dessous)
+VAE Diplômes fédéraux
+Les conditions d’accès à la VAE fédérale
+Etre licencié à la FFME
+Remplir les conditions d’accès précisées au règlement du brevet fédéral sollicité (suivant le cas, Passeports FFME correspondant, PSC1 ou équivalent …)
+Cumuler un volume suffisant d’expérience attestée dans une structure affiliée à la FFME et en étant licencié FFME
+Justifie d’avoir les compétences équivalentes à celles qui sont obtenues à l’issue de la formation correspondante
+La procédure
+Téléchargez le dossier de candidature VAE Fédérale
+Télécharger la notice VAE
+Il est composé de 2 parties :
+La première partie doit permettre de mesurer le volume et l’étendue de l’expérience fédérale du licencié et de vérifier les pièces justificatives.
+La deuxième partie décrit l’expérience du candidat et présente les compétences acquises au cours de ces expériences.
+La Ligue donne obligatoirement son avis sur chaque demande. Elle peut conseiller un candidat sur le choix du diplôme sollicité ou la rédaction du dossier mais c’est le candidat qui remplit son dossier et en reste le seul responsable.
+Le candidat dépose sa demande auprès du département formation, accompagnée des frais de traitement.
+L’examen de la recevabilité de la demande est assuré par le service formation : vérification des durées (calcul du volume nécessaire, étendue de l’expérience, justificatifs).
+La fédération accuse réception du dossier sous 15 jours (hors période estivale).
+Si nécessaire, des informations ou pièces complémentaires peuvent être demandées.
+Le jury évalue ensuite si les compétences nécessaires à l’obtention du brevet fédéral sont bien confirmées par l’expérience du candidat et décide de l’attribution totale ou partielle du diplôme. Un entretien peut être demandé par la Direction Technique Nationale pour vérifier vos connaissances et expériences.
+La fédération notifie la décision dans un délai de 2 mois. En cas de validation partielle, elle précisera la nature des connaissances et aptitudes devant faire l’objet d’une validation complémentaire.
+Le jury VAE fédérale
+L’évaluation des compétences est effectuée par la Direction Technique Nationale.
+Le jury se prononce au vu du dossier constitué par le candidat après avis de la ligue ou d’une épreuve d’évaluation à l’initiative du jury.
+Le brevet
+Le jury propose l’attribution du brevet fédéral aux candidats dont les compétences sont conformes à celles de fin de formation. Le département formation délivre le même brevet que celui obtenu à la fin de la formation fédérale.
+Le dossier de candidature
+Il est constitué des pièces suivantes :
+Un formulaire de demande qui présente :
+la motivation du candidat, le brevet fédéral demandé, l’historique de la licence ffme, éventuellement les formations suivies et les diplômes obtenues…
+la description de l’expérience fédérale ayant permis d’acquérir les compétences décrites au règlement du brevet fédéral
+une analyse personnelle sur son niveau de compétence
+Les attestions ou justificatifs de ces expériences signés de l’employeur, du président de club ffme (ou de CT pour l’équipement), …
+Un règlement de 60 € par virement pour le traitement du dossier et l’attribution du diplôme
+Textes de référence
+Code du sport (article L211-2)
+Loi n° 2002-73 du 17 janvier 2002 (dite loi de modernisation sociale)
+Article 133 – Instruction JS 02-183 du 6 novembre 2002 (validation des acquis de l’expérience)
+VAE Diplômes professionnels
+DEJEPS
+Se rendre sur le site du Ministère des sports
+CQP AESA
+Code RNCP40397 – Enregistrement jusqu’au 28/03/2028, délivré par l’Organisme Certificateur de la branche du sport
+En 2025, le taux de réussite au diplôme du CQP AESA est de 100% pour les personnes ayant finalisé une demande d’obtention du CQP AESA par la voie de la VAE. Cette même année, le taux d’interruption en cours de parcours est de 56%.
+En 2024, le taux d’insertion professionnelle dans le métier six mois après l’obtention du diplôme est de 78%.
+En 2023, le taux d’insertion professionnelle dans le métier deux ans après l’obtention du diplôme est de 86%.
+Depuis le 01/01/2026, toutes les demandes d’obtention du CQP AESA par la voie de la VAE se font via la plateforme France VAE . Consultez la page du CQP AESA sur la plateforme pour :
+Connaître les modalités de dépôt de votre demande
+Solliciter, si vous le souhaitez, un accompagnement à la démarche VAE via le choix d’un architecte accompagnateur de parcours. La FFME propose un accompagnement pour le dépôt des demandes d’obtention du CQP AESA par la voie de la VAE (voir ci-dessous) ; vous pouvez donc choisir la FFME au moment de rechercher un AAP .
+Renseigner et transmettre votre dossier « Partie 1 » de recevabilité en ligne
+Renseigner et transmettre votre dossier « Partie 2 » d’analyse de l’expérience
+Connaître les dates de passage en commissions d’évaluation et en jury plénier
+Consulter l’avancement de votre parcours
+Obtenir vos résultats
+Tarif de la VAE :
+Le montant des frais associés au traitement d’une demande d’obtention du CQP AESA par la voie de la VAE (sans accompagnement) est de 500€.
+A cela peuvent s’ajouter des frais pédagogiques déterminés par l’architecte accompagnateur de parcours que vous pourrez choisir de solliciter via la plateforme.
+L’accompagnement VAE
+Un accompagnement à l’obtention du CQP AESA par la voie de la VAE peut être sollicité par le candidat auprès de la FFME, dès la constitution du dossier de demande de recevabilité.
+L’accompagnement consiste à :
+– l’aide à la complétude du dossier de recevabilité sur la plateforme France VAE ;
+– le suivi d’un module de formation à distance permettant de donner au candidat une information complète sur le CQP AESA, les outils méthodologiques nécessaires à la rédaction du dossier de validation et tous les éléments utiles à la réussite de son projet de VAE ;
+– un accompagnement individuel et personnalisé réalisé par l’architecte accompagnateur de parcours, sur la base de l’étude de l’analyse d’expérience relatée par le candidat.
+Durée totale approximative de l’accompagnement : 14 heures (à distance)
+Deux sessions d’accompagnement VAE CQP sont proposées chaque année :
+Session 1 : Inscription sur France VAE entre le 5 et le 31 octobre 2026
+Session 2 : Inscription sur France VAE entre le 1er mars et le 2 avril 2027
+Tarif de l’accompagnement VAE : 800€ (comprenant les frais administratifs). Ces frais sont entièrement finançables par le Compte Personnel de Formation : vous pouvez faire une demande de financement en vous connectant à www.moncompteformation.gouv.fr
+Téléchargez ici le programme complet de l’accompagnement VAE CQP AESA .
+Personnes en situation de handicap :
+La formation du CQP AESA est accessible aux personnes en situation de handicap. La formation sera adaptée en accord avec la Branche Sport.
+Consultez la fiche spécifique pour l’accueil des PSH .
+Contact /référent FFME : Solène Lamballe, mail : s.lamballe @ffme.fr
+Et aussi …
+CQP AESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+Fiches
+Page
+sécurité
+Fiches
+techniques
+Fiches
+santé
+Actus
+08/10/2026
+Bourse SNE
+Bourse SNE 2026 – Candidature jusqu’au 10 novembre 2026
+05/10/2026
+Coupe d'Europe de vitesse jeunes et sénior
+Festival français à Leipzig ce week-end !
+02/10/2026
+Actualités
+Retour vidéo sur le premier rassemblement des équipeurs Occitans
+02/10/2026
+Coupe d'Europe vitesse
+Place à la coupe d’Europe de vitesse à Leipzig
+02/10/2026
+Actualités
+Séminaire des officiels à Valence
+Voir + d'actus
+Grande voix
+Réseaux sociaux
+Vidéos
+Voir + de vidéos
+www.ffme.fr est un site de la fédération française de la montagne et de l'escalade
+© 2019 - FFME 2019 - reproduction interdite - Mentions légales - Crédits - Politique de confidentialité - Nous contacter

@@ -1,0 +1,9 @@
+https://www.ffcam.fr/se-former-en-escalade.html	ffcam_se_former_escalade
+https://www.ffcam.fr/escalade-definition.html	ffcam_escalade_definition
+https://www.ffcam.fr/formation-des-pratiquants.html	ffcam_formation_pratiquants
+https://www.ffcam.fr/formation-des-initiateurs.html	ffcam_formation_initiateurs
+https://www.ffcam.fr/formation-des-instructeurs.html	ffcam_formation_instructeurs
+https://www.ffcam.fr/les-ecoles-d-escalade.html	ffcam_ecoles_escalade
+https://www.ffcam.fr/sport-escalade.html	ffcam_sport_escalade
+https://www.ffcam.fr/brevet-avenir-montagne.html	ffcam_brevet_avenir_montagne
+https://www.ffcam.fr/les-brevets-federaux.html	ffcam_brevets

@@ -1,0 +1,153 @@
+﻿Les systèmes de verrouillage de mousquetons
+Choix matériel
+La variété des systèmes répond aux différents besoins pour chaque utilisation, pour un ajustement précis du compromis entre ergonomie et sûreté.
+SCREW-LOCK (SL)
+Système manuel classique, polyvalent et passe-partout
+Ergonomie
+Avantages
+Verrouillage manuel de la bague, uniquement lorsque l'utilisateur le veut.
+Possibilité de manipulation à une main.
+Inconvénients
+Temps du geste de verrouillage de la bague.
+Sûreté
+Avantages
+Fiabilité dans les environnements sales ou difficiles.
+Témoin visuel rouge, en cas de déverrouillage, pour faciliter la surveillance.
+L'utilisateur manipule activement la bague pour la fermeture, il est alerté directement en cas de mauvais verrouillage.
+Inconvénients
+Possibilité de déverrouillage de la bague par vibrations en cours d'utilisation.
+Possibilité de déverrouillage de la bague par frottements.
+Risque d'oubli de verrouiller la bague.
+TWIST-LOCK (RL)
+Système à verrouillage automatique et ouverture double action
+Ergonomie
+Avantages
+Rapidité et facilité d'ouverture.
+Verrouillage automatique rapide.
+Inconvénients
+Déverrouillage de la bague à effectuer à chaque ouverture.
+Besoin des deux mains pour insérer un appareil dans le mousqueton.
+Sûreté
+Avantages
+Verrouillage automatique rapide.
+Inconvénients
+Possibilité de mauvais verrouillage au moment de la fermeture du mousqueton (par exemple une sangle coincée entre le bec et le doigt). L'utilisateur doit vérifier que son mousqueton est bien fermé et verrouillé, même s'il utilise un système à verrouillage automatique.
+Sensibilité aux frottements par la corde ou l'équipement, possibilité de déverrouillage accidentel de la bague et ouverture du doigt dans le même mouvement.
+WIRE-LOCK (WL)
+Système à verrouillage automatique et ouverture double action
+Système dédié spécifiquement au bout de longe
+Ergonomie
+Avantages
+Rapidité et facilité d'ouverture presque aussi simple qu'un mousqueton simple.
+Verrouillage automatique rapide, système adapté à des connexions et déconnexions très fréquentes.
+Sûreté
+Avantages
+Verrouillage automatique rapide.
+Inconvénients
+Système de verrouillage à peine plus fiable qu'un mousqueton simple.
+Grande sensibilité aux appuis extérieurs, déverrouillage de la bague et ouverture du doigt dans le même mouvement.
+TRIACT-LOCK (TL)
+Système à verrouillage automatique et ouverture triple action
+Ergonomie
+Avantages
+Verrouillage automatique rapide.
+Inconvénients
+Déverrouillage de la bague à effectuer à chaque ouverture.
+Manipulation de la bague délicate, demande de l'habitude.
+Besoin des deux mains pour insérer un appareil dans le mousqueton.
+Sûreté
+Avantages
+Sûreté du verrouillage triple action (hors frottements et appuis).
+Verrouillage automatique rapide.
+Inconvénients
+Possibilité de mauvais verrouillage au moment de la fermeture du mousqueton (par exemple une sangle coincée entre le bec et le doigt). L'utilisateur doit vérifier que son mousqueton est bien fermé et verrouillé, même s'il utilise un système à verrouillage automatique.
+Sensibilité à la boue ou autres objets étrangers pouvant contrarier le verrouillage automatique.
+BALL-LOCK (BL)
+Système à verrouillage automatique et ouverture triple action
+Ergonomie
+Avantages
+Verrouillage automatique rapide.
+Témoin visuel du verrouillage.
+Inconvénients
+Déverrouillage de la bague à effectuer à chaque ouverture.
+Manipulation de la bague délicate, en particulier avec des gants, demande de l'habitude. Système moins ambidextre que les autres.
+Besoin des deux mains pour insérer un appareil dans le mousqueton.
+Sûreté
+Avantages
+Sûreté du verrouillage triple action (hors frottements et appuis).
+Verrouillage automatique rapide.
+Inconvénients
+Possibilité de mauvais verrouillage au moment de la fermeture du mousqueton (par exemple une sangle coincée entre le bec et le doigt). L'utilisateur doit vérifier que son mousqueton est bien fermé et verrouillé, même s'il utilise un système à verrouillage automatique.
+PIN-LOCK (PL)
+Système à verrouillage automatique et ouverture triple action avec outil
+Ergonomie
+Avantages
+Montage pour une longue durée sans manipulation.
+Permet de limiter les mauvaises manipulations en cours d'utilisation.
+Permet d'empêcher l'utilisateur de se déconnecter en cours d'utilisation.
+Inconvénients
+Démontage compliqué sur le terrain, par exemple en cas d'urgence.
+Sûreté
+Avantages
+Grande sûreté du verrouillage triple action, avec outil nécessaire pour la première action.
+Inconvénients
+Possibilité de mauvais verrouillage au moment de la fermeture du mousqueton (par exemple une sangle coincée entre le bec et le doigt). L'utilisateur doit vérifier que son mousqueton est bien fermé et verrouillé, même s'il utilise un système à verrouillage automatique.
+Système EASHOOK / MGO
+Système à verrouillage automatique et ouverture double action
+Ergonomie
+Avantages
+Rapidité et facilité d'ouverture.
+Verrouillage automatique rapide.
+Bonne séparation des deux actions nécessaires à l'ouverture du doigt.
+Inconvénients
+Compatibilité limitée avec les ancrages et équipements.
+Impossibilité de retourner le mousqueton dans l'équipement.
+Sûreté
+Avantages
+Bonne séparation des deux actions nécessaires à l'ouverture du doigt.
+Mousqueton directionnel qui favorise le positionnement dans le meilleur axe de travail.
+Verrouillage automatique rapide.
+Inconvénients
+Possibilité de déverrouillage et ouverture du doigt lors de certains appuis sur la structure ou l'équipement.
+La grande taille peut augmenter les risques de mise en porte-à-faux en fonction des supports.
+Connecteurs semi-permanents (RING OPEN, maillons rapides...)
+Système à fermeture manuelle devant être verrouillé à l'aide d'un outil
+Ergonomie
+Avantages
+Montage pour une longue durée sans manipulation.
+Permet de limiter les mauvaises manipulations en cours d'utilisation.
+Permet d'empêcher l'utilisateur de se déconnecter en cours d'utilisation.
+Inconvénients
+Démontage compliqué sur le terrain, par exemple en cas d'urgence.
+Besoin d'un outil pour montage et démontage.
+Sûreté
+Avantages
+Grande sûreté du verrouillage si le serrage initial est bien fait.
+Inconvénients
+Le verrouillage initial doit être réalisé correctement et bien vérifié avant la mise en service.
+La grande taille peut augmenter les risques de mise en porte-à-faux en fonction des supports.
+Conseils techniques - Escalade en salle et en falaise
+En cours de consultation
+Les systèmes de verrouillage de mousquetons
+Les systèmes de verrouillage de mousquetons
+Connexion d’une corde au harnais
+Connexion d’une corde au harnais
+Choix de mousqueton pour bout de longe d’escalade ou de via ferrata
+Choix de mousqueton pour bout de longe d’escalade ou de via ferrata
+L’essentiel à propos des mousquetons
+L’essentiel à propos des mousquetons
+Exemples de sollicitations dangereuses des mousquetons.
+Exemples de sollicitations dangereuses des mousquetons.
+Choix de mousquetons pour connecter VERSO, REVERSO au harnais
+Choix de mousquetons pour connecter VERSO, REVERSO au harnais
+Choix de mousqueton pour connecter un GRIGRI ou NEOX au harnais
+Choix de mousqueton pour connecter un GRIGRI ou NEOX au harnais
+Les différentes formes de mousquetons
+Les différentes formes de mousquetons
+Test de compatibilité des mousquetons
+Test de compatibilité des mousquetons
+Choix de mousquetons pour connexion de corde à l’ancrage
+Choix de mousquetons pour connexion de corde à l’ancrage
+Diapositive précédente
+Diapositive suivante
+<div class="carousel-wrapper" data-ga4-list-id="pdp-products-recos" data-ga4-list-name="

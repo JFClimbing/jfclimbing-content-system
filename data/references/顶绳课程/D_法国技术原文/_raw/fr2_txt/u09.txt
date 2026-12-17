@@ -1,0 +1,174 @@
+﻿Nœud de jonction pour brins de corde de rappel
+Les Basiques
+Différents nœuds sont actuellement utilisés pour la jonction de deux brins de rappel. Nombreuses discussions ont lieu sur ce sujet et pour certains, il est difficile de faire un choix. Nous vous donnons ici quelques éléments de réponse en vous présentant les avantages et limites de trois principaux nœuds utilisés (nœud simple, huit et simple avec nœud d’arrêt).
+Avertissement
+Avertissement
+Lisez attentivement les notices techniques des produits utilisés dans ce conseil avant de le consulter. Vous devez avoir compris les informations de la notice technique pour pouvoir comprendre ce complément d’informations.
+Maîtriser ces techniques nécessite une formation et un entraînement spécifique. Validez avec un professionnel votre capacité à refaire la manipulation, seul, en toute sécurité, avant de la reproduire en autonomie.
+Nous donnons des exemples de techniques liées à votre activité. Il peut en exister d’autres que nous ne décrivons pas ici.
+Pour chacun des nœuds, nous vous donnons les résultats d’une série de tests réalisés sur chacun d’eux.
+Les tests ont été réalisés sur deux brins de corde PASO GUIDE 7.7 mm neufs.
+Une traction lente de 150 mm/min est réalisée sur le nœud de jonction. 5 essais ont été réalisés pour chacune des configurations. 30 cm de brin libre est laissé derrière chacun des nœuds.
+Nœud simple bien réalisé mais peu serré :
+Premier retournement entre 2,5 et 4 kN.
+13 retournements en moyenne.
+Brin libre restant à la fin du test : 0 cm.
+Libération à environ 10 kN.
+Nœud simple bien réalisé et bien serré :
+Premier retournement entre 4 et 7 kN.
+14 retournements en moyenne.
+Brin libre restant à la fin du test : 0 cm.
+Libération à environ 11 kN.
+Avantages :
+- Facile à réaliser.
+- Assez facile à défaire.
+- Risque de coincement limité au rappel de la corde.
+Limites :
+- Ne fonctionne pas avec des cordes de diamètre différent. Pour des cordes de diamètre différent, début de retournement à 3 kN environ pour un nœud bien serré (PURE LINE et VOLTA GUIDE).
+Nœud en 8 bien réalisé mais peu serré :
+Premier retournement entre 0,6 et 1,2 kN.
+4 retournements en moyenne.
+Brin libre restant à la fin du test : entre 5 et 10 cm.
+Rupture à environ 17 kN.
+Nœud en 8 bien réalisé et bien serré :
+Premier retournement entre 3 et 5 kN.
+3 retournements en moyenne.
+Brin libre restant à la fin du test : entre 15 et 20 cm.
+Rupture à environ 17 kN.
+Avantage :
+- Assez facile à réaliser.
+Limites :
+- Risque de retournement à de très faibles valeurs lorsqu’il n’est pas serré. Le retournement va "consommer" le brin libre et le nœud pourrait se défaire.
+- Ne fonctionne pas pour les brins de diamètre différent (Début de retournement à 1,5 kN PURELINE / VOLTA GUIDE).
+Nœuds simples bien réalisés mais peu serrés :
+Pas de retournement du nœud d'arrêt.
+Brin libre restant à la fin du test : 30 cm.
+Rupture à environ 15 kN.
+Nœuds simples bien réalisés et bien serrés :
+Pas de retournement du nœud d'arrêt.
+Brin libre restant à la fin du test : 30 cm.
+Rupture à environ 15 kN.
+Avantages :
+- Fonctionne avec des brins de corde de diamètre différent.
+- Pas de retournement possible du nœud.
+Limite :
+- Risque un peu plus important de coincement au rappel de la corde.
+Enfin, il est essentiel de rappeler, quel que soit le nœud choisi, celui-ci doit être parfaitement serré en laissant toujours à minima 30 cm de brin libre. Une simple traction sur les deux brins ensemble de chaque côté du nœud ne suffit pas. Les 4 brins doivent être serrés successivement.
+Conseils techniques - Escalade en grande voie
+Anneau d’assurage et points d’encordement : où placer ma longe, mon appareil d’assurage et ma corde ?
+Anneau d’assurage et points d’encordement : où placer ma longe, mon appareil d’assurage et ma corde ?
+Conséquences d'une mauvaise gestion du tirage sur une chute
+Conséquences d'une mauvaise gestion du tirage sur une chute
+Vérification des ancrages sur rocher, glace ou mixte.
+Vérification des ancrages sur rocher, glace ou mixte.
+Évolution de la longueur de ma corde après usage
+Évolution de la longueur de ma corde après usage
+Force de choc et facteur de chute - théorie
+Force de choc et facteur de chute - théorie
+Principaux dangers lors de l'utilisation d'une corde
+Principaux dangers lors de l'utilisation d'une corde
+Descendre en grande voie sur corde à simple
+Descendre en grande voie sur corde à simple
+Gestuelle universelle pour bien utiliser un appareil d'assurage
+Gestuelle universelle pour bien utiliser un appareil d'assurage
+Corde trop courte : attention danger !
+Corde trop courte : attention danger !
+Construction du relais et assurage en grande voie équipée
+Construction du relais et assurage en grande voie équipée
+Assurage du second avec MICRO TRAXION ou NANO TRAXION, attention à toute chute
+Assurage du second avec MICRO TRAXION ou NANO TRAXION, attention à toute chute
+Vidéo - Comment faire un anneau de Prusik pour le rappel ?
+Vidéo - Comment faire un anneau de Prusik pour le rappel ?
+Pitons
+Pitons
+Grimper en réversible
+Grimper en réversible
+PARTNER CHECK
+PARTNER CHECK
+Mousqueton à vis bloqué verrouillé
+Mousqueton à vis bloqué verrouillé
+Vidéo - Le plus mauvais assureur du monde
+Vidéo - Le plus mauvais assureur du monde
+Nœuds autobloquants
+Nœuds autobloquants
+Nœuds
+Nœuds
+Vidéo - Comment gérer sa corde au relais ?
+Vidéo - Comment gérer sa corde au relais ?
+Vidéo - Rangement d'un nœud autobloquant
+Vidéo - Rangement d'un nœud autobloquant
+Vidéo - Comment plier sa corde pour la mettre sur un sac à dos
+Vidéo - Comment plier sa corde pour la mettre sur un sac à dos
+Comment plier sa corde ?
+Comment plier sa corde ?
+Position mains libres avec GRIGRI, GRIGRI + et NEOX
+Position mains libres avec GRIGRI, GRIGRI + et NEOX
+Vidéo - Assurer avec le REVERSO
+Vidéo - Assurer avec le REVERSO
+Progression en escalade artificielle
+Progression en escalade artificielle
+Vidéo - Hissage de sac en grande voie avec PUR LINE
+Vidéo - Hissage de sac en grande voie avec PUR LINE
+Assurer en grande voie sur corde à simple avec un GRIGRI
+Assurer en grande voie sur corde à simple avec un GRIGRI
+Descendre en rappel
+Descendre en rappel
+En cours de consultation
+Nœud de jonction pour brins de corde de rappel
+Nœud de jonction pour brins de corde de rappel
+Diapositive précédente
+Diapositive suivante
+Abonne-toi à notre newsletter
+et découvre les dernières actus de la communauté !
+Email
+Exemple: Ilovepetzl@petzl.com
+S'inscrire
+S'inscrire
+Nous testons nos produits au-delà des standards.
+Choisir l'excellence industrielle
+Nous œuvrons pour réduire notre intensité carbone.
+En savoir plus sur nos actions
+Nous partageons avec nos communautés à travers le monde.
+Découvrir nos communautés
+Nous fabriquons votre équipement pour qu'il dure longtemps.
+Connaître nos engagements
+Aide
+FAQ
+Aide et contact
+Informations légales
+Pièces détachées
+Informations
+La marque Petzl
+Rejoignez-nous
+Petzl Solutions
+Alertes sécurité
+Nos engagements
+Entreprise responsable
+La Fondation Petzl
+Autres pages Petzl
+Professionnel
+Opérateurs
+Intervention
+Revendeurs et Presse
+FRANCE (Français)
+Accessibilité : partiellement conforme
+Politique de confidentialité et de cookies
+Mentions légales
+Accédez à notre page TikTok
+Accédez à notre page YouTube
+Accédez à notre page Instagram
+Accédez à notre page LinkedIn
+Accédez à notre page Facebook
+Les activités impliquant l'utilisation de ces produits sont par nature dangereuses. Vous devez être compétents et formés spécifiquement à l'utilisation des produits.
+©2026 Petzl - Tous droits réservés
+Fermer la recherche
+Rechercher
+When entering at least 3 characters, the content below will be updated with a list of available categories and products related to your search. To navigate to them, use the TAB key. The “Search” button will take you to the details page for your search.
+Recherches populaires
+Produits pour le travail en hauteur
+Produits pour l'escalade sportive
+Techniques de secours
+Conseils d'alpinisme
+Produits pour l'accès sur corde
+Conseils techniques ABSORBICA
+Harnais pour enfant

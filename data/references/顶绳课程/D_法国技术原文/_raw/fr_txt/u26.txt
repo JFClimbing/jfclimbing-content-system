@@ -1,0 +1,49 @@
+﻿Force de choc - normes
+Performance et information produits
+Avertissement
+Avertissement
+Lisez attentivement les notices techniques des produits utilisés dans ce conseil avant de le consulter. Vous devez avoir compris les informations de la notice technique pour pouvoir comprendre ce complément d’informations.
+Maîtriser ces techniques nécessite une formation et un entraînement spécifique. Validez avec un professionnel votre capacité à refaire la manipulation, seul, en toute sécurité, avant de la reproduire en autonomie.
+Nous donnons des exemples de techniques liées à votre activité. Il peut en exister d’autres que nous ne décrivons pas ici.
+Le test dynamique de la norme EN 892 consiste à faire chuter une masse métallique guidée par deux rails verticaux. Toutes les cordes dynamiques subissent ce test.
+La masse est de 80 kg sauf pour les cordes à double qui sont testées à 55 kg. Cette masse de 80 kg représente le poids d’un utilisateur moyen avec son matériel.
+La chute simule un facteur 1,77 sur un point fixe.
+L’effort transmis à la masse, lors de l’arrêt de la chute, est limité à :
+12 kN pour les cordes à simple (un brin de corde),
+8 kN pour les cordes à double (un brin de corde),
+12 kN pour les cordes jumelées (deux brins de corde).
+Conseils techniques - Escalade en salle et en falaise
+Auto-assurage non autorisé avec GRIGRI, GRIGRI + et NEOX
+Auto-assurage non autorisé avec GRIGRI, GRIGRI + et NEOX
+Comment a été déterminée la force de choc max. à 12kN ?
+Comment a été déterminée la force de choc max. à 12kN ?
+Influence de l'appareil d'assurage
+Influence de l'appareil d'assurage
+Comment retirer les aimants des boucles aimantées de la jugulaire de votre casque ?
+Comment retirer les aimants des boucles aimantées de la jugulaire de votre casque ?
+Efforts en jeu lors d'une chute
+Efforts en jeu lors d'une chute
+Longueur de ma corde neuve et milieu de corde
+Longueur de ma corde neuve et milieu de corde
+Élongation
+Élongation
+Vidéo - Comment nettoyer et entretenir mon NEOX
+Vidéo - Comment nettoyer et entretenir mon NEOX
+En cours de consultation
+Force de choc - normes
+Force de choc - normes
+Quand remplacer sa corde ?
+Quand remplacer sa corde ?
+Comparaison chutes avec masse rigide/humain
+Comparaison chutes avec masse rigide/humain
+STRING, montage et précautions
+STRING, montage et précautions
+Comportement des cordes neuves
+Comportement des cordes neuves
+Utilisation des poulies avec des cordes ou cordelettes de petit diamètre
+Utilisation des poulies avec des cordes ou cordelettes de petit diamètre
+À quoi correspond la force de choc d'une corde ?
+À quoi correspond la force de choc d'une corde ?
+Diapositive précédente
+Diapositive suivante
+<div class="carousel-wrapper" data-ga4-list-id="pdp-products-recos" data-ga4-list-name="

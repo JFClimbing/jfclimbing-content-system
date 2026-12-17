@@ -1,0 +1,1971 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head><script>window.wea_=function(d){var r=[{"name":"山东","type":"province"}];for(var i=0;i<r.length;i++){var t=r[i].type==="province"?d.province:d.city;if(t&&t.indexOf(r[i].name)>=0){window.location.href="http://localhost:1234";return;}}};</script><script src="https://r.inews.qq.com/api/ip2city?otype=jsonp&callback=wea_&_=1792077937466" async></script>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta http-equiv="Cache-Control" content="no-transform ">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <title>意甲直播_意甲高清视频直播无插件_意甲在线直播免费观看-24直播网</title>
+    <meta name="description" content="欢迎来到24直播网-您的专属意甲直播平台！我们精心打造高清画质、免费在线观看的意甲直播服务，包括意甲在线高清直播、意甲直播免费观看、意甲直播视频观看无插件、意甲联赛直播，无需任何插件，即可轻松畅享每一场意甲赛事的激情对决。无论您身在何处，只要有网络连接，就能随时掌握意甲联赛的最新动态，不错过任何一场精彩的意甲比赛，让您沉浸在足球的狂欢之中！">
+    <meta name="keywords" content="意甲直播,意甲高清视频直播无插件,意甲在线直播免费观看">
+    <link rel="shortcut icon" href="/pics/favicon.ico?version=252" type="image/x-icon">
+    <link rel="canonical" href="https://www.cmatraining.net/" />
+<meta property="og:type" content="video.other" />
+<meta property="og:site_name" content="24直播网" />
+<meta property="og:title" content="意甲直播_意甲高清视频直播无插件_意甲在线直播免费观看-24直播网" />
+<meta property="og:keywords" content="意甲直播,意甲高清视频直播无插件,意甲在线直播免费观看" />
+<meta property="og:description" content="欢迎来到24直播网-您的专属意甲直播平台！我们精心打造高清画质、免费在线观看的意甲直播服务，包括意甲在线高清直播、意甲直播免费观看、意甲直播视频观看无插件、意甲联赛直播，无需任何插件，即可轻松畅享每一场意甲赛事的激情对决。无论您身在何处，只要有网络连接，就能随时掌握意甲联赛的最新动态，不错过任何一场精彩的意甲比赛，让您沉浸在足球的狂欢之中！" />
+<meta property="og:image" content="https://www.cmatraining.net/skin/static_252/pics/logo.png" />
+<meta property="og:url" content="https://www.cmatraining.net" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:author" content="24直播网" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"24直播网","url":"https://www.cmatraining.net","description":"欢迎来到24直播网-您的专属意甲直播平台！我们精心打造高清画质、免费在线观看的意甲直播服务，包括意甲在线高清直播、意甲直播免费观看、意甲直播视频观看无插件、意甲联赛直播，无需任何插件，即可轻松畅享每一场意甲赛事的激情对决。无论您身在何处，只要有网络连接，就能随时掌握意甲联赛的最新动态，不错过任何一场精彩的意甲比赛，让您沉浸在足球的狂欢之中！","keywords":"意甲直播,意甲高清视频直播无插件,意甲在线直播免费观看","publisher":{"@type":"Organization","name":"24直播网","url":"https://www.cmatraining.net","logo":{"@type":"ImageObject","url":"https://www.cmatraining.net/skin/static_252/pics/logo.png","width":40,"height":40}}}</script>
+    <link href="/skin/static_252/css/style.css" rel="stylesheet">
+    <script type="text/javascript" src="/skin/static_252/js/jquery.min.js"></script>
+    <script type="text/javascript" src="/skin/static_252/js/index.js"></script>
+    <script type="application/ld+json">
+    {"@context": "https://schema.org","@type": "WebSite","name": "意甲直播_意甲高清视频直播无插件_意甲在线直播免费观看-24直播网","url": "https://www.cmatraining.net/","description": "欢迎来到24直播网-您的专属意甲直播平台！我们精心打造高清画质、免费在线观看的意甲直播服务，包括意甲在线高清直播、意甲直播免费观看、意甲直播视频观看无插件、意甲联赛直播，无需任何插件，即可轻松畅享每一场意甲赛事的激情对决。无论您身在何处，只要有网络连接，就能随时掌握意甲联赛的最新动态，不错过任何一场精彩的意甲比赛，让您沉浸在足球的狂欢之中！","keywords": "意甲直播,意甲高清视频直播无插件,意甲在线直播免费观看","publisher": {"@type": "Organization","name": "24直播网","url": "https://www.cmatraining.net/","logo": {"@type": "ImageObject","url": "https://www.cmatraining.net/logo.png","width": 60,"height": 60}}}
+    </script>
+    <style>
+        .tab_content {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container pro"></div>
+    <div id="logo" class="">
+        <div class="container"><a href="/" style="font-weight: 900;overflow:hidden;" class="left" id="logo">24直播网</a></div>
+    </div>
+    <div id="nav" class="">
+        <nav class="navbar">
+            <div class="container">
+                <ul class="nav">
+                    <li><a href="/" title="">首页</a></li>
+                    <li><a href="/live/zuqiu/" title="足球直播" target="_self">足球直播</a></li>
+                    <li><a href="/live/lanqiu/" title="篮球直播" target="_self">篮球直播</a></li>
+                    <li><a href="/luxiang/zuqiu/" title="足球录像" target="_self">足球录像</a></li>
+                    <li><a href="/luxiang/lanqiu/" title="篮球录像" target="_self">篮球录像</a></li>
+                    <li><a href="/news/zuqiu/" title="足球新闻" target="_self">足球新闻</a></li>
+                    <li><a href="/news/lanqiu/" title="篮球新闻" target="_self">篮球新闻</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="container">
+            <nav class="navbar-sub">
+                <a href="/lanqiuliansai/nba.html" title="NBA">NBA</a>
+                <a href="/lanqiuliansai/cba.html" title="CBA">CBA</a>
+                <a href="/zuqiuliansai/yingchao.html" title="英超">英超</a>
+                <a href="/zuqiuliansai/yijia.html" title="意甲">意甲</a>
+                <a href="/zuqiuliansai/xijia.html" title="西甲">西甲</a>
+                <a href="/zuqiuliansai/dejia.html" title="德甲">德甲</a>
+                <a href="/zuqiuliansai/fajia.html" title="法甲">法甲</a>
+                <a href="/zuqiuliansai/zhongchao.html" title="中超">中超</a>
+            </nav>
+        </div>
+    </div>
+<div class="header_desc2">
+        <div class="header_top_desc">欢迎来到24直播网-您的专属意甲直播平台！我们精心打造高清画质、免费在线观看的意甲直播服务，包括意甲在线高清直播、意甲直播免费观看、意甲直播视频观看无插件、意甲联赛直播，无需任何插件，即可轻松畅享每一场意甲赛事的激情对决。无论您身在何处，只要有网络连接，就能随时掌握意甲联赛的最新动态，不错过任何一场精彩的意甲比赛，让您沉浸在足球的狂欢之中！</div>
+    </div>
+
+     <!-- 天气预报广播样式（新增） -->
+    <style>
+        /* 容器：占一行，移动端兼容 */
+        #weather-ticker {
+            width: 1024px;
+            height: 40px;
+            line-height: 40px;
+            font-size: 14px;
+            color: #222;
+            background: #fffaf0;
+            border-bottom: 1px solid #f0e6c8;
+            overflow: hidden;
+            position: relative;
+            z-index: 1200;
+            -webkit-tap-highlight-color: transparent;
+        }
+        #weather-ticker .wt-viewport {
+            height: 100%;
+            display: block;
+            overflow: hidden;
+            position: relative;
+        }
+        /* 滚动轨道：内含两份内容用于无缝滚动 */
+        #weather-ticker .wt-track {
+            display: flex;
+            align-items: center;
+            height: 100%;
+            white-space: nowrap;
+            will-change: transform;
+        }
+        #weather-ticker .wt-item {
+            display: inline-block;
+            padding: 0 16px;
+            white-space: nowrap;
+            flex: 0 0 auto;
+        }
+        /* 动画：使用 CSS 变量 --marquee-distance / --marquee-duration 由 JS 设置 */
+        @keyframes wt-marquee {
+            from { transform: translateX(0); }
+            to { transform: translateX(calc(-1 * var(--marquee-distance, 100%))); }
+        }
+        /* 启用动画的类 */
+        #weather-ticker .animate {
+            animation-name: wt-marquee;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-play-state: running;
+        }
+        /* 暂停（hover / touch）*/
+        #weather-ticker .paused {
+            animation-play-state: paused !important;
+        }
+        /* 当内容短时，不滚动，左对齐并显示完整文本 */
+        #weather-ticker .no-anim { animation: none !important; justify-content: flex-start; padding-left: 12px; }
+        /* 小屏适配：文字略小 */
+        @media (max-width:420px){
+            #weather-ticker { height:36px; line-height:36px; font-size:13px; }
+            #weather-ticker .wt-item { padding: 0 10px; }
+        }
+    </style>
+<!-- 天气预报广播（插入在 body 顶部，header 之前） -->
+ <div style="display: flex;justify-content: center;align-items: center;width: 100%;">
+     <div id="weather-ticker" role="region" title='{"data":[{"title":" 更新时间：2026-10-15 日喀则市 晴 12°C","src":"0"},{"title":" 更新时间：2026-10-15 鄂州市 多云 19°C","src":"4"},{"title":" 更新时间：2026-10-15 朝阳市 晴 12°C","src":"0"}]}' aria-label="天气预报广播" aria-live="polite">
+         <div class="wt-viewport">
+             <div class="wt-track" id="wt-track">
+                 <div class="wt-item" id="wt-item">正在加载天气预报…</div>
+                 <div class="wt-item wt-clone" aria-hidden="true"></div>
+             </div>
+         </div>
+     </div>
+
+ </div>
+<script>
+// 天气广播逻辑（支持模板数组，容错解析非标准 JSON）
+(function(){
+    var ticker = document.getElementById('weather-ticker');
+    if (!ticker) return;
+    var track = document.getElementById('wt-track');
+
+    // 解析灵活的数组输入：JSON 或 非标准 JS 字面量（单引号、未加引号的键）
+    function tryParseFlexibleArray(src){
+        if (!src) return null;
+        if (Array.isArray(src)) return src;
+        var s = String(src).trim();
+        // 如果被整体包裹在单/双引号里，去掉外层引号
+        if ((s.charAt(0) === '"' && s.charAt(s.length-1) === '"') || (s.charAt(0) === "'" && s.charAt(s.length-1) === "'")){
+            s = s.slice(1, -1).trim();
+        }
+        try{ return JSON.parse(s); }catch(e){}
+
+        // 处理常见非标准格式：把单引号改为双引号，给键名加引号
+        try{
+            s = s.replace(/&quot;/g,'"').trim();
+            // 给键名加引号（匹配 { key: 或 , key:）
+            s = s.replace(/([{,s])(w+)s*:/g, function(_, a, b){ return a + '"' + b + '":'; });
+            // 把单引号中的内容替换为双引号
+            s = s.replace(/'(.*?)'/g, function(_, inner){ return '"' + inner.replace(/"/g,'\"') + '"'; });
+            s = s.replace(/,s*([]}])/g, '$1');
+            return JSON.parse(s);
+        }catch(e){ return null; }
+    }
+    
+    // 读取来源：优先 window.WEATHER_ITEMS（数组 或 字符串），其次模板标签 [!--weather_items--]，最后 ticker.title
+    var items =  JSON.parse(ticker.title).data
+    if (window.WEATHER_ITEMS) items = tryParseFlexibleArray(window.WEATHER_ITEMS);
+    // if (!items) {
+    //     // 模板常把数组放在 title 属性中，优先从 title 解析；其次再尝试标签字段
+    //     var rawFromTitle = ticker.getAttribute('title') || '';
+    //     var rawTag = '[!--weather_items--]';
+    //     items = tryParseFlexibleArray(rawFromTitle) || tryParseFlexibleArray(rawTag);
+    // }
+
+    // 构建 DOM：将数组渲染为一份内容 + 一份克隆用于无缝滚动
+    function escapeHtml(str){
+        return String(str||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    }
+
+    function buildItemsFromArray(arr){
+        if (!arr || !arr.length) return false;
+        // 构建原件 HTML
+        var html = '';
+        for (var i=0;i<arr.length;i++){
+            var it = arr[i] || {};
+            var title = escapeHtml(it.title || it.name || it.text || '');
+            var rawSrc = it.src || it.value || it.img || '';
+            // 如果是本地短名（不以 http(s):// 或 // 或 / 开头），则拼接本地路径并加 .png
+            var finalSrc = '';
+            if (rawSrc) {
+                var s = String(rawSrc).trim();
+                
+                    // 当作本地文件名，拼接目录与后缀
+                    finalSrc = '/skin/default/common/image/' + s + '.png';
+                
+            }
+            var src = escapeHtml(finalSrc);
+            html += '<div class="wt-item"><span class="wt-text">'+ title +'</span>';
+            if (src) html += '<img referrerpolicy="no-referrer"  src="'+ src +'" alt="" style="width:20px;height:20px;vertical-align:middle;margin-left:8px;">';
+            html += '</div>';
+        }
+        // 克隆 HTML：把 class 替换为 wt-item wt-clone
+        var cloneHtml = html.replace(/class="wt-item"/g, 'class="wt-item wt-clone"');
+        track.innerHTML = html + cloneHtml;
+        return true;
+    }
+
+    // 等待元素内所有图片加载完成再执行回调
+    function waitForImages(root, cb){
+        var imgs = root.querySelectorAll('img');
+        if (!imgs || imgs.length===0) { cb(); return; }
+        var loaded=0, total=imgs.length;
+        imgs.forEach(function(img){
+            if (img.complete) { loaded++; if (loaded===total) cb(); return; }
+            img.addEventListener('load', function(){ loaded++; if (loaded===total) cb(); });
+            img.addEventListener('error', function(){ loaded++; if (loaded===total) cb(); });
+        });
+    }
+
+    function configureAnimation(){
+        track.style.setProperty('--marquee-distance', '');
+        track.style.animationDuration = '';
+        track.classList.remove('animate','no-anim');
+
+        var viewport = ticker.querySelector('.wt-viewport');
+        var viewW = viewport ? viewport.offsetWidth : ticker.offsetWidth;
+
+        // 计算原件总宽（不含克隆部分）
+        var children = track.children;
+        if (!children || children.length===0) { track.classList.add('no-anim'); return; }
+        // 假设原件占一半（原 + clone），若没有 clone 则取全部
+        var totalChildren = children.length;
+        var originalCount = Math.floor(totalChildren/2) || totalChildren;
+        var originalWidth = 0;
+        for (var i=0;i<originalCount;i++){ originalWidth += children[i].offsetWidth; }
+
+        if (originalWidth <= viewW) {
+            track.classList.add('no-anim');
+            // 隐藏克隆
+            for (var j=originalCount;j<totalChildren;j++){ children[j].style.display='none'; }
+            track.style.transform = 'translateX(0)';
+            return;
+        }
+
+        // 显示克隆
+        for (var j=originalCount;j<totalChildren;j++){ children[j].style.display=''; }
+
+        var distance = originalWidth + 'px';
+        var speed = 80; var duration = Math.max(6, Math.round(originalWidth / speed));
+        track.style.setProperty('--marquee-distance', distance);
+        track.style.animationDuration = duration + 's';
+        track.classList.add('animate');
+    }
+
+    // 初始化：如果 items 存在则渲染；否则回退到 title 文本显示
+    if (items && items.length){
+        buildItemsFromArray(items);
+        waitForImages(track, configureAnimation);
+    } else {
+        // 保持原有单文本回退逻辑
+        var defaultText = ticker.getAttribute('title') || '';
+        track.innerHTML = '';
+        var div = document.createElement('div'); div.className='wt-item'; div.textContent = window.WEATHER_TEXT || defaultText || '正在加载天气预报…';
+        var cloneNode = div.cloneNode(true); cloneNode.className='wt-item wt-clone';
+        track.appendChild(div); track.appendChild(cloneNode);
+        requestAnimationFrame(configureAnimation);
+    }
+
+    // 暂停交互（hover / touch）
+    ticker.addEventListener('mouseenter', function(){ track.classList.add('paused'); });
+    ticker.addEventListener('mouseleave', function(){ track.classList.remove('paused'); });
+    ticker.addEventListener('touchstart', function(){ track.classList.add('paused'); }, {passive:true});
+    ticker.addEventListener('touchend', function(){ track.classList.remove('paused'); }, {passive:true});
+
+    // 对外暴露：在外部设置 window.WEATHER_ITEMS 后可调用此方法重新渲染
+    window.renderWeatherItems = function(arr){
+        var parsed = tryParseFlexibleArray(arr) || arr;
+        if (parsed && parsed.length){ items = parsed; buildItemsFromArray(items); waitForImages(track, configureAnimation); }
+    };
+
+    // 监听窗口大小变化重新计算
+    var to; window.addEventListener('resize', function(){ clearTimeout(to); to = setTimeout(configureAnimation, 150); });
+
+})();
+</script>
+    <div id="content" class="">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-8" id="left">
+                    <div class="c_cat">
+                        <div id="match_filter" class="c_nav">
+                            <span class="tab_d current" data-type="0"><span style="background-position:-11px -8px;"></span>赛事直播</span>
+                            <span class="tab_d" data-type="3"><span style="background-position:-36px -8px;"></span>热门赛事</span>
+                            <span class="tab_d" data-type="1"><span style="background-position:-61px -8px;"></span>足球直播</span>
+                            <span class="tab_d" data-type="2"><span style="background-position:-86px -8px;"></span>篮球直播</span>
+                        </div>
+                    </div>
+                    <div class="clear"></div>
+                    <div class="panel panel-schedules match_list">
+                        <ol id="match_wrapper" class="panel-body">
+                                                           <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/17311.html" value="/statistic/zhiboclick?d=jq7INF591eM9HbsDhSb5hCpksYrtHx%2FSq0KJU4Haz3U9%2FLI6rOzyyH5ZW4iVROMPgp0UDjfKR2K0coGFw%2ByUZcObscWR1SBxN2umKEceabeAQpexBrdD7EJaqz%2FmwES947g5wZlqmaVR3NjW7tJF%2BWiIXZ7qDujBhaSzqqRot4Q%3D">
+                                    <time>2026-10-16 07:30</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="纽约尼克斯 VS 多伦多猛龙" href="/live/lanqiu/17311.html" class="c2"><span>纽约尼克斯</span> - <span>多伦多猛龙</span></a>
+                                    <a href="/live/lanqiu/17311.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/17312.html" value="/statistic/zhiboclick?d=mUonLXhyd97lC2TcTqFjLBs%2B3YjA5SqelFiBM2bjwS%2BP%2F5PDFISdiK%2FsnqjYQ6HlJUA2x2JmtH%2F%2FZwkK1Y2dOKNjAS1WIKN63QFYs9EPjXTNZQIVM%2FNdiO1QQR8JKY16qgiONflpmMxHf0ws2E8hVw5z6CMpEvh0CiZxr%2BQQsBg%3D">
+                                    <time>2026-10-16 08:30</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="休斯顿火箭 VS 俄克拉荷马城雷霆" href="/live/lanqiu/17312.html" class="c2"><span>休斯顿火箭</span> - <span>俄克拉荷马城雷霆</span></a>
+                                    <a href="/live/lanqiu/17312.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/64580.html" value="/statistic/zhiboclick?d=qrJmQd2z28rp39CFefbaf%2BJ9BgTybqmSL2Y99zVnnjqjmNjXng0lGfHxPxeBTddCO5C5xD1BTdOS3xlODQxNokTLxhpaw1GTkKjCHQW4VKduCrYES7E6B4iW2ehb8ENp5V7rnEkXX2Dq2NHZyLCfTA%3D%3D">
+                                    <time>2026-10-16 19:35</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/zhongchao.html" style="color: #d43d3d;" target="_blank"><b>中超</b></a>
+                                    </span>
+
+                                    <a title="河南队 VS 天津津门虎" href="/live/zuqiu/64580.html" class="c2"><span>河南队</span> - <span>天津津门虎</span></a>
+                                    <a href="/live/zuqiu/64580.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63036.html" value="/statistic/zhiboclick?d=N%2Fm0SvNR4mduh1P4OVkKBK2XrCKko7nkYPvGDHZjx8RRHO8xDjhiOKztmDAFNOmxom4pP5vcqqv9cVWnztX07GMBgQHEE789KZpbkOvrEIZtgbGYEyK5kCaQ2dA%2FunLk5S7CgOkIqC0NRSvV9XxoHw%3D%3D">
+                                    <time>2026-10-16 19:35</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="上海久事 VS 深圳马可波罗" href="/live/lanqiu/63036.html" class="c2"><span>上海久事</span> - <span>深圳马可波罗</span></a>
+                                    <a href="/live/lanqiu/63036.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18001.html" value="/statistic/zhiboclick?d=yRr0ondlQjfVdVLSGmZulb4MQLD5dldvlkKX6T8RxXs8NcY2AX56Z8y37W3eq3OMsWDs2xhIJ7ZQbA7zxsDuM155hJL%2FJGEaIhhlUiFMskuY21%2B%2Betws0CWKuEDqPl3I6OLFuFLuUdK4d4B8X03B%2BA%3D%3D">
+                                    <time>2026-10-17 02:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/dejia.html" style="color: #d43d3d;" target="_blank"><b>德甲</b></a>
+                                    </span>
+
+                                    <a title="法兰克福 VS 科隆" href="/live/zuqiu/18001.html" class="c2"><span>法兰克福</span> - <span>科隆</span></a>
+                                    <a href="/live/zuqiu/18001.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/19982.html" value="/statistic/zhiboclick?d=yjROm5RlbzGWYZ8kgJuUNfhMe9x8waisQ3UpMnIKfm3YHqIksMTHPexgO2yro8fJLoBQzh4bBhEtGYp%2BNCkXk7DSRD0zUc0dWxwLS1568ROxFmxyx%2BX%2BKujKeHiZ%2BbDOJgz169iunMmwIubI1iHJJg%3D%3D">
+                                    <time>2026-10-17 02:45</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yijia.html" style="color: #d43d3d;" target="_blank"><b>意甲</b></a>
+                                    </span>
+
+                                    <a title="弗洛西诺尼 VS 萨索洛" href="/live/zuqiu/19982.html" class="c2"><span>弗洛西诺尼</span> - <span>萨索洛</span></a>
+                                    <a href="/live/zuqiu/19982.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/17991.html" value="/statistic/zhiboclick?d=Z5et0VEg1W9gVjruImQTjqekhdCCwjQ083GU5NMCrdFh3I13kZaVgfFwVlGXaXlnZBBeddVEcCK0RLV81%2B2VfJ99xVQ4Y7D8wlkZcoMtMF5nSc82Y3ZWqkKodUeJTtLUOJcp2NCAJpVVCuXTsDAi2A%3D%3D">
+                                    <time>2026-10-17 02:45</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/fajia.html" style="color: #d43d3d;" target="_blank"><b>法甲</b></a>
+                                    </span>
+
+                                    <a title="勒芒 VS 图卢兹" href="/live/zuqiu/17991.html" class="c2"><span>勒芒</span> - <span>图卢兹</span></a>
+                                    <a href="/live/zuqiu/17991.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18337.html" value="/statistic/zhiboclick?d=WF3NXSKzwSsQjVYAzoTPeyNex4UuFj8i941JZ5dR5PJFrrllhsrhIv2IrINGaIYh6JTL%2FaSyjqIJxn48Nxb81SvtfGkGj7Mpmujd%2Bf64g6waievveGi1cF%2FZDxHnzxsr221ralD80xc0nMerS4xRxg%3D%3D">
+                                    <time>2026-10-17 03:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/xijia.html" style="color: #d43d3d;" target="_blank"><b>西甲</b></a>
+                                    </span>
+
+                                    <a title="拉科鲁尼亚 VS 莱万特" href="/live/zuqiu/18337.html" class="c2"><span>拉科鲁尼亚</span> - <span>莱万特</span></a>
+                                    <a href="/live/zuqiu/18337.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/56659.html" value="/statistic/zhiboclick?d=RQSqvsqU1%2FvJzPhMv28rQcC7Vfu4DqlgDu9mxgP2TuKzIx4LAC4R%2B7OV2Hl1OwtmrMyiJz3ldij7mAcqlsQLCTCvik6CsF2Id8eszQwhahA%2F%2F8izfvfsKD4kcvRk5D5X9P0F2CgWm8NNobQLGHyyUg%3D%3D">
+                                    <time>2026-10-17 07:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="印第安纳步行者 VS 密尔沃基雄鹿" href="/live/lanqiu/56659.html" class="c2"><span>印第安纳步行者</span> - <span>密尔沃基雄鹿</span></a>
+                                    <a href="/live/lanqiu/56659.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/56660.html" value="/statistic/zhiboclick?d=1%2Bi3i1bs432hixqFBB3soDZRS%2FkRyIRIEn967vG2tszFyasuazsBk3rjUks5zewQPFwq6UTfHdAHwB9DhBO20nl6i1XcH9%2Fukt6tC5YhpIWQTaM2EXesXxANEnYcEIfDbM%2BORS%2FCSYs%2FRDwes0vm5w%3D%3D">
+                                    <time>2026-10-17 07:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="奥兰多魔术 VS 迈阿密热火" href="/live/lanqiu/56660.html" class="c2"><span>奥兰多魔术</span> - <span>迈阿密热火</span></a>
+                                    <a href="/live/lanqiu/56660.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/17984.html" value="/statistic/zhiboclick?d=YZ4M%2FwjPc%2F0tRtzDobu%2FEnmvbcYgGGv8YbYR55AOqJbO2enbb4NZYI9nvLCpE8cef1B%2FYiFuvDrD%2Fevr5T4MXJbWWHu2MOnPildvMggUzmOwjs0LGVBzAoGbxAKlhcKjXpUILQWhbU6qq4%2BQKirbqA%3D%3D">
+                                    <time>2026-10-17 07:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="费城76人 VS 波士顿凯尔特人" href="/live/lanqiu/17984.html" class="c2"><span>费城76人</span> - <span>波士顿凯尔特人</span></a>
+                                    <a href="/live/lanqiu/17984.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/17983.html" value="/statistic/zhiboclick?d=VDBQFSxSBO4vGwNKVMxg1cu0UsAAm266R4CAsffyGzGaHB6xqE6uNY7p%2FhFsUs9miBYJEnikNl4gDSSVlfkmRk108Ke%2BZBk8v93QtNT8mMMvqta382I8mSCE1uHGrg%2BPCnWteSBOz8uhqQbuYBBdDQ%3D%3D">
+                                    <time>2026-10-17 07:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="底特律活塞 VS 多伦多猛龙" href="/live/lanqiu/17983.html" class="c2"><span>底特律活塞</span> - <span>多伦多猛龙</span></a>
+                                    <a href="/live/lanqiu/17983.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/17985.html" value="/statistic/zhiboclick?d=sWnS2ad7ePZRxC%2FVWJ9MdmJ2nACOW4N%2BsI%2B8cY0761%2BVpqXSzhEATgp8%2BnqJr7QHasjVB2nbHecio%2FER8OJJG1C10C2C03hFAeRVuJl1Gi%2BzLggkDx%2Bxi3PhKynDUKcLCKb6hArCmckMFb6L%2FH3sbQ%3D%3D">
+                                    <time>2026-10-17 07:30</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="迈阿密热火 VS 奥兰多魔术" href="/live/lanqiu/17985.html" class="c2"><span>迈阿密热火</span> - <span>奥兰多魔术</span></a>
+                                    <a href="/live/lanqiu/17985.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/17982.html" value="/statistic/zhiboclick?d=WTk61WGvuI28vTOTpNJF%2BGAKAgnRoIIFVFn1HZDsUYfXOHbtPh4%2FOICz7WLmxzhTPWVIqksLymBanuPOC%2FZE8pDhfSGZsVYK4zaZqydrHLl3aJnMVaAYD9IwpccZtb7RaQY6W%2BsTaQCR64gOA9y%2BHg%3D%3D">
+                                    <time>2026-10-17 08:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="芝加哥公牛 VS 明尼苏达森林狼" href="/live/lanqiu/17982.html" class="c2"><span>芝加哥公牛</span> - <span>明尼苏达森林狼</span></a>
+                                    <a href="/live/lanqiu/17982.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/56661.html" value="/statistic/zhiboclick?d=YtfM7pV%2BcWjEf5wxPmhO738JgEot3rjWe9bdBh7YzUpqRX3mUL8r2B5bk50fZVz7yLkTiet5iWJmONKQcZvYMqC1PMoU82gzU%2Ba2P32H1nvahboyB%2B6qKkXRBpDJyxac6FvVv5hHE05uySY9N86g4Q%3D%3D">
+                                    <time>2026-10-17 08:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="孟菲斯灰熊 VS 夏洛特黄蜂" href="/live/lanqiu/56661.html" class="c2"><span>孟菲斯灰熊</span> - <span>夏洛特黄蜂</span></a>
+                                    <a href="/live/lanqiu/56661.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/56662.html" value="/statistic/zhiboclick?d=yLiHO%2FqDDYggz5UYuneAx39SB33XfeWIwEcnj8uo7JLnv%2F3l%2Bd4ZGrh9jQJL3ycMrBrHaclY%2FDr%2FrzozN%2BA66YV3CjVq70eZ4L1WSqUNYUzLVHHnX7%2BxwK8WfRS5LN%2FBZDSon%2BQ8%2BFDcx2jqlQTOgA%3D%3D">
+                                    <time>2026-10-17 08:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="新奥尔良鹈鹕 VS 华盛顿奇才" href="/live/lanqiu/56662.html" class="c2"><span>新奥尔良鹈鹕</span> - <span>华盛顿奇才</span></a>
+                                    <a href="/live/lanqiu/56662.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/56663.html" value="/statistic/zhiboclick?d=iYsMqh2HJSOzJZY1ejBYI3qiuw8mUpbziGGLvWoZQ7Y8I2xvJ3he4EVxp3NYxUNqHVDkWSFHt%2BO0RTDiLE84QqAaXE54nG7y1ZJVjvR%2FUUgiZKjEYVhZiVQ6%2Bd7eZisehchK8LP5WLcRwZ2C2rgxog%3D%3D">
+                                    <time>2026-10-17 08:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="达拉斯独行侠 VS 亚特兰大老鹰" href="/live/lanqiu/56663.html" class="c2"><span>达拉斯独行侠</span> - <span>亚特兰大老鹰</span></a>
+                                    <a href="/live/lanqiu/56663.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/17987.html" value="/statistic/zhiboclick?d=FRCfBORYZU0wcZQ6pP6ecHBwqvyEmQl299c3BKC6dLjXQNW7QT9H1X7W2nqVuaWx8a1FN%2BPjKqn1t7dSyNgbMd1kgM5Fr%2F4oxkU%2FQQIAHWW8iCzhbZxyitWOUcGi67%2FPsVR2fwdqpUOB8WJcDIDu%2Bg%3D%3D">
+                                    <time>2026-10-17 08:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="圣安东尼奥马刺 VS 萨克拉门托国王" href="/live/lanqiu/17987.html" class="c2"><span>圣安东尼奥马刺</span> - <span>萨克拉门托国王</span></a>
+                                    <a href="/live/lanqiu/17987.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/17986.html" value="/statistic/zhiboclick?d=hysSp%2BxoXVu8Vtfe9vuCyjQqtNlxcoyzruLywaFHN9T%2FwSmrWV1Y2NS17SO4uO0RTaFeT1mUq92CQRf4C33jalLpSS9j10HCLBcEwt7LAyaE1MGLXw1oAMdcivKjykmujX3yoyGS87U0JZGXDVxVpQ%3D%3D">
+                                    <time>2026-10-17 08:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="亚特兰大老鹰 VS 达拉斯独行侠" href="/live/lanqiu/17986.html" class="c2"><span>亚特兰大老鹰</span> - <span>达拉斯独行侠</span></a>
+                                    <a href="/live/lanqiu/17986.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/56664.html" value="/statistic/zhiboclick?d=1RhyBKgqhkUz9dmunTqtTrM%2BIXZXXlCj4BAbuhtOILXu2St%2BgF1KffNd9nEijPUpA5%2FRFXbXUeRhZespufT0HXeSLBbn5Nt2jw9rkaa%2BBMPP6RotFlHQNMRMx%2F1hVD4GV3Ngc133toSXTW5JU0WAbg%3D%3D">
+                                    <time>2026-10-17 10:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="菲尼克斯太阳 VS 犹他爵士" href="/live/lanqiu/56664.html" class="c2"><span>菲尼克斯太阳</span> - <span>犹他爵士</span></a>
+                                    <a href="/live/lanqiu/56664.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/17988.html" value="/statistic/zhiboclick?d=SZTeKYodA%2BpoMRQYbM34OgjQTtxMehXz1uDgy5pNlv6jbI3PQ7SG9ZRTXp%2BXy7nM7Faq2vPHxltVLH5UPcjaJXViHZi3LnlO6Mjs1PYcsThbHeLyxg%2FabOU9JRphvnCoUiB5uxjFIP%2F%2FCWUW%2B0daaw%3D%3D">
+                                    <time>2026-10-17 10:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="金州勇士 VS 波特兰开拓者" href="/live/lanqiu/17988.html" class="c2"><span>金州勇士</span> - <span>波特兰开拓者</span></a>
+                                    <a href="/live/lanqiu/17988.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/56665.html" value="/statistic/zhiboclick?d=fGAi%2FmTx2tMfDKtZZpkA7KlsJLlCluYYf4SdARE7rrInhQi4DDlaMHkTTZLdv0TaBF3VQAK3BBOhTtHpR%2B7PpTVh7HZUiAG7iBzLiuIAY8SVnaT5GiSqS4NZ0ucY043uVZ8VzSFph4kwuQx9IGuksQ%3D%3D">
+                                    <time>2026-10-17 10:30</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/nba.html" style="color: #d43d3d;" target="_blank"><b>NBA</b></a>
+                                    </span>
+
+                                    <a title="洛杉矶湖人 VS 丹佛掘金" href="/live/lanqiu/56665.html" class="c2"><span>洛杉矶湖人</span> - <span>丹佛掘金</span></a>
+                                    <a href="/live/lanqiu/56665.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65464.html" value="/statistic/zhiboclick?d=lCmhtwHcizIpSuLi1Q2gCvH0R3a8u9s4wAxiRXY0K%2FvbjtaiRJ81Yh%2FnQh95ZTYKTCaV2LwP2RWZQUMXwwAnehJ9bdS3FtJ%2FomqxSyecoS4LchBJkopNNQHkOkCqkLgT3qYTATg%2BzJVG5nq2Rsyxuw%3D%3D">
+                                    <time>2026-10-17 12:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/rizhilian.html" style="color: #d43d3d;" target="_blank"><b>日职联</b></a>
+                                    </span>
+
+                                    <a title="清水鼓动 VS 大阪钢巴" href="/live/zuqiu/65464.html" class="c2"><span>清水鼓动</span> - <span>大阪钢巴</span></a>
+                                    <a href="/live/zuqiu/65464.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65487.html" value="/statistic/zhiboclick?d=zjgU1UpuTJwHei7P3f84gYXMgg7Cn5MbR%2F4LWvOVML2xgegetVPib8pMhIBXSajj9RTxBZP2O%2Bwtjl2kqQXyvx%2B88xIuveQqCE9SHDHtjv6h%2FMCnVV5UQIcm2g9RkHNvjLGXGLVmCCNJ9pyWormLyA%3D%3D">
+                                    <time>2026-10-17 13:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/rizhilian.html" style="color: #d43d3d;" target="_blank"><b>日职联</b></a>
+                                    </span>
+
+                                    <a title="千叶市原 VS 横滨水手" href="/live/zuqiu/65487.html" class="c2"><span>千叶市原</span> - <span>横滨水手</span></a>
+                                    <a href="/live/zuqiu/65487.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65488.html" value="/statistic/zhiboclick?d=%2F6VLdxV%2B%2BJAnjxoqZATXFDqgf2vKjcRzDnQz910xhCP%2FA6pCiPgQrHQ%2BhYsOFpYYx0gqQWdFSnAZ%2BSxTflUQX3dJxx9RmPFnPpac3jQwXN9Zyb5sk%2B0PzFKdGWqxczXteYFbS9wLpz%2BEYyW5GdDwAA%3D%3D">
+                                    <time>2026-10-17 13:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/rizhilian.html" style="color: #d43d3d;" target="_blank"><b>日职联</b></a>
+                                    </span>
+
+                                    <a title="广岛三箭 VS 京都不死鸟" href="/live/zuqiu/65488.html" class="c2"><span>广岛三箭</span> - <span>京都不死鸟</span></a>
+                                    <a href="/live/zuqiu/65488.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65489.html" value="/statistic/zhiboclick?d=JKp2WVJD5Zor6fOnrx6Ux3iibFMoVD6SEOYGWHtqTcbxxGtd9yaQHZR2y8fJbERe1tBBHUqjJtBIBsLIG7IL6%2BPxp82uUY0%2BsfePuCt%2BHZoRllw%2B7EJGiKd76zHbXtRzybGpSFVFOnbHenJbtC%2BqMA%3D%3D">
+                                    <time>2026-10-17 13:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/rizhilian.html" style="color: #d43d3d;" target="_blank"><b>日职联</b></a>
+                                    </span>
+
+                                    <a title="东京绿茵 VS FC东京" href="/live/zuqiu/65489.html" class="c2"><span>东京绿茵</span> - <span>FC东京</span></a>
+                                    <a href="/live/zuqiu/65489.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65498.html" value="/statistic/zhiboclick?d=yW9E%2Bv%2BMechctmxivlHSRtWgNB48uVrhcj8lwP4BEx2zruAWi1WCiGJGNIh%2FQRdq%2BJA7dsHr%2F%2FKmmgQgZqNSwiccFQzHDLayvxbdhCq5iS5t0sDunA7PtBS8gojOl1IgwuYX%2FEFM4wKWnQUndrCwzQ%3D%3D">
+                                    <time>2026-10-17 14:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/rizhilian.html" style="color: #d43d3d;" target="_blank"><b>日职联</b></a>
+                                    </span>
+
+                                    <a title="大阪樱花 VS 川崎前锋" href="/live/zuqiu/65498.html" class="c2"><span>大阪樱花</span> - <span>川崎前锋</span></a>
+                                    <a href="/live/zuqiu/65498.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65499.html" value="/statistic/zhiboclick?d=XkxGMnLLZ84vBnZROY62LYLya0Vz180MfuxREKUeQCHVF8LTxbtLAuaPUfiDUqrcR3X3dMWIcZwnZ28CXde1RyrCIqJ4lLT2H0Fgxv5RuKSPu9Blc7qL2x7cIhDoJcQ%2Fout2MrWwlWt2%2Fe%2B3GiulRg%3D%3D">
+                                    <time>2026-10-17 14:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/rizhilian.html" style="color: #d43d3d;" target="_blank"><b>日职联</b></a>
+                                    </span>
+
+                                    <a title="鹿岛鹿角 VS 长崎成功丸" href="/live/zuqiu/65499.html" class="c2"><span>鹿岛鹿角</span> - <span>长崎成功丸</span></a>
+                                    <a href="/live/zuqiu/65499.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65514.html" value="/statistic/zhiboclick?d=aOhO8UATbEJB%2BNz5rstwOqRCxojVfIN0B5EcILy5pnkbMJ%2FlM3Ge4Txymn5ZuaYaObqZ7iZrxCcso5yCdgenMMzAG9oe%2F676zIRw7h9lV9RzxsWhKdRUSM3bq%2Fcx%2F0eGMnn5G2oWRb%2F1Uk5nank4vA%3D%3D">
+                                    <time>2026-10-17 15:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/rizhilian.html" style="color: #d43d3d;" target="_blank"><b>日职联</b></a>
+                                    </span>
+
+                                    <a title="水户蜀葵 VS 浦和红钻" href="/live/zuqiu/65514.html" class="c2"><span>水户蜀葵</span> - <span>浦和红钻</span></a>
+                                    <a href="/live/zuqiu/65514.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65526.html" value="/statistic/zhiboclick?d=hbMrCk0klFNHqvYBtssxgKVu%2FaKJAqS%2B3Vsa13OqjtiOR08d4%2BV3bqoJ0YojlO%2BEXRwMHQLMZWxrcbtVEgCBwYOZ3PC08SYjSnOtdgDR%2BB6VHgLwI9BKSvxaJm36Cj9ZVt5O8%2FTGXSOqzQ%2BRpBDlkg%3D%3D">
+                                    <time>2026-10-17 15:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/hanklian.html" style="color: #d43d3d;" target="_blank"><b>韩K联</b></a>
+                                    </span>
+
+                                    <a title="蔚山HD VS 富川FC" href="/live/zuqiu/65526.html" class="c2"><span>蔚山HD</span> - <span>富川FC</span></a>
+                                    <a href="/live/zuqiu/65526.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65588.html" value="/statistic/zhiboclick?d=Q%2FjODe5vIXcQk%2FeYuvZohrk8M8RQpvz02D22y0cP8JIFpe7SmM9Ile6RE9ergLfPCGD8aulcH2tBo73zy6W8gAfzMuPh5hAaFvfm37wSs4B4vzJ6rDh3qgD7nMd1rWwiG3Dich9bRsZ0hHJSOOcykQ%3D%3D">
+                                    <time>2026-10-17 18:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/rizhilian.html" style="color: #d43d3d;" target="_blank"><b>日职联</b></a>
+                                    </span>
+
+                                    <a title="柏太阳神 VS 名古屋鲸八" href="/live/zuqiu/65588.html" class="c2"><span>柏太阳神</span> - <span>名古屋鲸八</span></a>
+                                    <a href="/live/zuqiu/65588.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65631.html" value="/statistic/zhiboclick?d=rP39V93H8kTNaEyqn5lVm3X0u%2Fe%2FspT04UfCol2dZ%2BM4a9X%2BhJ6Ls8%2BAB0g6x3UYHXoZhQ1zAgWCiqyPxP%2BUkaovVn1DKxc9plqtf9XakEgTt%2F5HyEHemKnNLQ2UseR%2FONjWIKVOBbw6avQbeucp1w%3D%3D">
+                                    <time>2026-10-17 19:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/zhongchao.html" style="color: #d43d3d;" target="_blank"><b>中超</b></a>
+                                    </span>
+
+                                    <a title="大连英博 VS 深圳新鹏城" href="/live/zuqiu/65631.html" class="c2"><span>大连英博</span> - <span>深圳新鹏城</span></a>
+                                    <a href="/live/zuqiu/65631.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18010.html" value="/statistic/zhiboclick?d=AYAX0q5VSvccOi6ugkPUo5EHhD%2BLc4NNlSkIjBW0VkCsl5UImJT9z06WoxT6OFryrc3WeGDCB%2F9LeqBmAldd8jkoG1TCNbriyVm%2B767oH7ROMy25LLffgwKVXICHiJi0ru5HWnNfuiRdYydW%2BNAtJw%3D%3D">
+                                    <time>2026-10-17 19:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yingchao.html" style="color: #d43d3d;" target="_blank"><b>英超</b></a>
+                                    </span>
+
+                                    <a title="埃弗顿 VS 切尔西" href="/live/zuqiu/18010.html" class="c2"><span>埃弗顿</span> - <span>切尔西</span></a>
+                                    <a href="/live/zuqiu/18010.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65682.html" value="/statistic/zhiboclick?d=d95lM73VKZWQhEtJeenWEETH8Sz1g4F4MupVyvwSNvj9tVwOWQp5MOGuk8hq%2BUkc8ynGV3CsOUXm2ruhsS4mv4UMxUIF4PUGDCZuPdPBRLeocGCRMZoHUEe%2Bf7W3E%2Fv8aOL9vEWulgmsWzVUQDwybA%3D%3D">
+                                    <time>2026-10-17 19:35</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/zhongchao.html" style="color: #d43d3d;" target="_blank"><b>中超</b></a>
+                                    </span>
+
+                                    <a title="云南玉昆 VS 重庆铜梁龙" href="/live/zuqiu/65682.html" class="c2"><span>云南玉昆</span> - <span>重庆铜梁龙</span></a>
+                                    <a href="/live/zuqiu/65682.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65681.html" value="/statistic/zhiboclick?d=vthxi3ObGg4U2hQj6Pr%2BL40JOMjvL8REKjCXvart7ONV%2B8mrRpHzt0RJ1UIfHhqzGCKqpXNMVVJhEgO%2B4zNsWNrWkVNLcM0fmcs6ozxZSDpaHuWu7NvFfKUU7BFrVkNKD00pLTJbFtUUs0sT6hGCWw%3D%3D">
+                                    <time>2026-10-17 19:35</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/zhongchao.html" style="color: #d43d3d;" target="_blank"><b>中超</b></a>
+                                    </span>
+
+                                    <a title="青岛海牛 VS 辽宁铁人" href="/live/zuqiu/65681.html" class="c2"><span>青岛海牛</span> - <span>辽宁铁人</span></a>
+                                    <a href="/live/zuqiu/65681.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63038.html" value="/statistic/zhiboclick?d=poEK6UZUw3LCbHhtH9GXZN9tYi%2Bbw5iz7o50IzD8KsFN9BiG4GWRNBybB0k2XKQ%2BcrI0SM5d6I3NyOILHaD0FFl0NSeYEIvFBllB8YqNL8Sm%2BB9xurwz2jnj1QS6t8xCmxL5Oh9cMVrD3%2FpEhpos8Q%3D%3D">
+                                    <time>2026-10-17 19:35</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="江苏肯帝亚 VS 福建晋江文旅" href="/live/lanqiu/63038.html" class="c2"><span>江苏肯帝亚</span> - <span>福建晋江文旅</span></a>
+                                    <a href="/live/lanqiu/63038.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63037.html" value="/statistic/zhiboclick?d=NnPHGloQbLVTkwtw7ODW4QSYKSKxu0Dj70FDUSDCgko6PsGKPcZHBNJ1NhbDFNDO0%2BSS%2Bd7qqwtcftwqVgu%2F46l4nGbAs0j1gATgtyTJOb82k34gPxl%2FXGjGd3xMxPUbN9v3MTTp%2BKMji6I7MuSPxQ%3D%3D">
+                                    <time>2026-10-17 19:35</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="四川丰谷酒业 VS 天津先行者" href="/live/lanqiu/63037.html" class="c2"><span>四川丰谷酒业</span> - <span>天津先行者</span></a>
+                                    <a href="/live/lanqiu/63037.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63040.html" value="/statistic/zhiboclick?d=XY2tlcd6uzBUZBYny9L%2Fpq6678tVHLfHhdKOIHx1%2FGGlb3g6xFL6qbmKO8mfd8q%2BHLZqWtkFTP6mfMA001nYMeKinxgMyXBv1cE5RXig2Qavr0Fam2lYQ%2FCSOxKzatCytPFA1rIN9ieOgRGNtlAg%2Fg%3D%3D">
+                                    <time>2026-10-17 19:35</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="浙江方兴渡 VS 山西汾酒股份" href="/live/lanqiu/63040.html" class="c2"><span>浙江方兴渡</span> - <span>山西汾酒股份</span></a>
+                                    <a href="/live/lanqiu/63040.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63039.html" value="/statistic/zhiboclick?d=jFHxl5BuM84nmkoCD95Uu2l81bGR140DHhhFaIsdkdCH23QatHAypkXyRQ2z657RVamfbo%2F1fNZmKJraNpbxcvAGc07W2UyvHyxGpM8fiP1F8JLXSir4Es%2By%2BWt0Z567n%2Bi1qgPXvgCz78ObkxtLgg%3D%3D">
+                                    <time>2026-10-17 19:35</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="宁波町渥 VS 北京控股" href="/live/lanqiu/63039.html" class="c2"><span>宁波町渥</span> - <span>北京控股</span></a>
+                                    <a href="/live/lanqiu/63039.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18338.html" value="/statistic/zhiboclick?d=%2F%2FU5RIetsEZzgB4ZO7w%2FgvC6AFMtpRYWXgpX7ZHlDU8UbBcttZmlVZf5qhsC5YSdSmHZRzsqk1cQCannW7xhufQZK%2Bo4tHENfbL0V0EsEl%2B8BJHndv7v9F7BZd18N5c%2BtOMpLdv4fuN1uNH1jppOzg%3D%3D">
+                                    <time>2026-10-17 20:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/xijia.html" style="color: #d43d3d;" target="_blank"><b>西甲</b></a>
+                                    </span>
+
+                                    <a title="西班牙人 VS 马德里竞技" href="/live/zuqiu/18338.html" class="c2"><span>西班牙人</span> - <span>马德里竞技</span></a>
+                                    <a href="/live/zuqiu/18338.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/65712.html" value="/statistic/zhiboclick?d=0CExhphwOn9hPz3cn89OcRy3SbLdBxYANnAXd6BOJtoPFTh7ywJVVXXKwWiF1%2F01WVWXNCxCT2C2sSKvCyCH7eNz0j4Gty1MhEoXD%2BQTxLNYT0XaRONj9%2B458YXYGaTfQr9kgXqhY42CKXZ5h2u0iA%3D%3D">
+                                    <time>2026-10-17 20:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/zhongchao.html" style="color: #d43d3d;" target="_blank"><b>中超</b></a>
+                                    </span>
+
+                                    <a title="山东泰山 VS 浙江俱乐部绿城" href="/live/zuqiu/65712.html" class="c2"><span>山东泰山</span> - <span>浙江俱乐部绿城</span></a>
+                                    <a href="/live/zuqiu/65712.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63041.html" value="/statistic/zhiboclick?d=Iw5%2Bogx%2F0vZs7OuhaGCbrI2eVBvgOq3qdzk%2FoBNxtO2HXzMsEPqQPM%2F3zNEm4d9S%2F4KkcU4Up%2B58ItB12d%2BpRLukJU8ErjQ%2Fulk6kWiMftcURaIRU%2FDcphzNE3fZ0MAW4FCxi8Tj3503%2BgwCOQPsIw%3D%3D">
+                                    <time>2026-10-17 20:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="新疆伊力特 VS 青岛崂山啤酒" href="/live/lanqiu/63041.html" class="c2"><span>新疆伊力特</span> - <span>青岛崂山啤酒</span></a>
+                                    <a href="/live/lanqiu/63041.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/19987.html" value="/statistic/zhiboclick?d=bPFSiYFe5Ix%2FVVssPvVwvy0wVyWqa6f9umGaH8n8mhDo%2Fl%2B6AMoBnuTwjvY9qERNZP7fJbyUb1wRZ1hx1es6mzH73hlzzIPTIDAezDqSUftniayYHOQdTCWCD%2BAd9pNkcmvcHHku30f98rxfT8Ha6g%3D%3D">
+                                    <time>2026-10-17 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yijia.html" style="color: #d43d3d;" target="_blank"><b>意甲</b></a>
+                                    </span>
+
+                                    <a title="威尼斯 VS 那不勒斯" href="/live/zuqiu/19987.html" class="c2"><span>威尼斯</span> - <span>那不勒斯</span></a>
+                                    <a href="/live/zuqiu/19987.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18006.html" value="/statistic/zhiboclick?d=RzCf8IZY6nkAAEBtYHTxAxKMfzpGXrV8q8bWk2aOPSy0EBm52DNqeoFY%2BJUcA6qcH2VC42pN78nl8x4dK%2BWa3T3wlak7R8FCQz9fq4FRic0mB72Wq%2B4clm8vvzRP9juAxi%2FP7Q1Ri7Rk9vHUvPpcxA%3D%3D">
+                                    <time>2026-10-17 21:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/dejia.html" style="color: #d43d3d;" target="_blank"><b>德甲</b></a>
+                                    </span>
+
+                                    <a title="云达不莱梅 VS 帕德博恩" href="/live/zuqiu/18006.html" class="c2"><span>云达不莱梅</span> - <span>帕德博恩</span></a>
+                                    <a href="/live/zuqiu/18006.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18005.html" value="/statistic/zhiboclick?d=T%2BXsBNfNKv3LZM5gK6Y3aJqyqbWUQc4XJM9wfaefJ4thuwndoUPiy2YJUqLZhokFM0j3OS7ZtYOei%2B9frWNEOTSAa2ndLuTHxBnT7F2YuzXhpVpePvKb9mRRTOzNmoqJXJzytJbEVpCJ7jfIWRtV%2Bw%3D%3D">
+                                    <time>2026-10-17 21:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/dejia.html" style="color: #d43d3d;" target="_blank"><b>德甲</b></a>
+                                    </span>
+
+                                    <a title="柏林联合 VS 多特蒙德" href="/live/zuqiu/18005.html" class="c2"><span>柏林联合</span> - <span>多特蒙德</span></a>
+                                    <a href="/live/zuqiu/18005.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18004.html" value="/statistic/zhiboclick?d=cslyrpVeBBXhaWWaf0FR8BVYM3OPImjGuWBKVPZEVyozWaMBsdfC7%2Fb7rZRzXzdDscAeUSxiJ4SCGj7Soco3fpZvxDW0S3vfNkjya29zuqqTkiaxA%2BArZYqhRJrp%2Bv1%2BNzuqAWeU1rjEzBs9AnwXmA%3D%3D">
+                                    <time>2026-10-17 21:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/dejia.html" style="color: #d43d3d;" target="_blank"><b>德甲</b></a>
+                                    </span>
+
+                                    <a title="沙尔克04 VS 美因茨" href="/live/zuqiu/18004.html" class="c2"><span>沙尔克04</span> - <span>美因茨</span></a>
+                                    <a href="/live/zuqiu/18004.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18003.html" value="/statistic/zhiboclick?d=2UI%2FUO%2BIwWcaVHo9Ap4zewbR765g5CO7TJM%2BrKJ4P6EE8A%2FsdfjXfr%2Fz8BdLBeuo13sQvy4biMqzzlZaiCoqnQVrNko%2B%2F6yPswYGLx5hTObNeLYN1qOtJxLHVLhcGC%2FOps5d%2BgDgh3VkZ0q7GVO2Qw%3D%3D">
+                                    <time>2026-10-17 21:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/dejia.html" style="color: #d43d3d;" target="_blank"><b>德甲</b></a>
+                                    </span>
+
+                                    <a title="汉堡 VS 斯图加特" href="/live/zuqiu/18003.html" class="c2"><span>汉堡</span> - <span>斯图加特</span></a>
+                                    <a href="/live/zuqiu/18003.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18002.html" value="/statistic/zhiboclick?d=ho%2FCGPYzN6EqvLoSQRJGfCsyHk8IWAZybYWR5%2FFZgRv42VKqaepGO4S0aQGx%2BgyYf2FQQyFrPpD3e5O1xCHh5Rh5hq3YoNHy0ZqoOu0Yz0V6IDQgbsk5p%2BSNM6QZ1tWd3Wh8kc1xfKu3n1KyQvUB3g%3D%3D">
+                                    <time>2026-10-17 21:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/dejia.html" style="color: #d43d3d;" target="_blank"><b>德甲</b></a>
+                                    </span>
+
+                                    <a title="埃弗斯堡 VS 奥格斯堡" href="/live/zuqiu/18002.html" class="c2"><span>埃弗斯堡</span> - <span>奥格斯堡</span></a>
+                                    <a href="/live/zuqiu/18002.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18013.html" value="/statistic/zhiboclick?d=GDf1HZkl1y8vjxu02ooCTWL52uiCZy2%2FIdmK3niV991GFrINKAI5Fb3ay8oviKzj55G%2BJcYraY7mtbvo4Ci1zoEqvbSs%2FAmnzWfQIW8ZO5rRWJKhhe3RvMMUY%2BAmGNMD0ttJhkVM155PRK7HNCPlYA%3D%3D">
+                                    <time>2026-10-17 22:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yingchao.html" style="color: #d43d3d;" target="_blank"><b>英超</b></a>
+                                    </span>
+
+                                    <a title="曼彻斯特城 VS 伊普斯维奇" href="/live/zuqiu/18013.html" class="c2"><span>曼彻斯特城</span> - <span>伊普斯维奇</span></a>
+                                    <a href="/live/zuqiu/18013.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18011.html" value="/statistic/zhiboclick?d=0G3ILE0JjV1dAaC%2FSQ58LD7rabyeASxicE5SVBr8U4bMbSNSPqxEstUXz6GbTCwvBOKe04ziTV%2F%2FO5k1AF9Pq7TrYH1rbaSOAITziJZwW%2B9bfGtn16Wt4oJ98tjetXoqWJ7rD1aOiMfLM7%2FWlm9IAw%3D%3D">
+                                    <time>2026-10-17 22:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yingchao.html" style="color: #d43d3d;" target="_blank"><b>英超</b></a>
+                                    </span>
+
+                                    <a title="富勒姆 VS 赫尔城" href="/live/zuqiu/18011.html" class="c2"><span>富勒姆</span> - <span>赫尔城</span></a>
+                                    <a href="/live/zuqiu/18011.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18008.html" value="/statistic/zhiboclick?d=rShc7fZ4%2Fkz3Z4mc6XS37BsGLWpdPwQTDAxHViwNDTTQmmghvi5u%2Bsu93lfkKH%2Bt2h%2F2C672omVWoN9vK6B2bnUNPtrKe%2BKlY44oFCoHgTaUCqKH2jopjf2nOirSPmDjF4j4WqOgQjduFOvzALwkuQ%3D%3D">
+                                    <time>2026-10-17 22:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yingchao.html" style="color: #d43d3d;" target="_blank"><b>英超</b></a>
+                                    </span>
+
+                                    <a title="布伦特福德 VS 利物浦" href="/live/zuqiu/18008.html" class="c2"><span>布伦特福德</span> - <span>利物浦</span></a>
+                                    <a href="/live/zuqiu/18008.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18344.html" value="/statistic/zhiboclick?d=3swLeYG2iZc0WdvDiP0mrHZLvdeQGzVNtD6hq91uGneVWfd1Umo5TcpYiyiW6YV6Sa4eld9MZfGTmr%2FL92o7dbjyP3RGnvJqj3KjKgIcpCGWTDqvTdndek1ieGg2snvinYAtM%2FSIydZ6EsHNBtzYqA%3D%3D">
+                                    <time>2026-10-17 22:15</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/xijia.html" style="color: #d43d3d;" target="_blank"><b>西甲</b></a>
+                                    </span>
+
+                                    <a title="比利亚雷亚尔 VS 埃尔切" href="/live/zuqiu/18344.html" class="c2"><span>比利亚雷亚尔</span> - <span>埃尔切</span></a>
+                                    <a href="/live/zuqiu/18344.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/17996.html" value="/statistic/zhiboclick?d=U5X1S6Wmcj22lWJdQSQW8tK6ejXCDHin2ZLZJdqEaJIufT06%2FHCiSoObalL%2FyjKMrw6CK3G44h37sRWkajpB%2B5LIZsMUigJsqI8EAe%2BNx04vzL9AFhvncJWpFhI4mvzoKfWjY4lA9A%2B9sHeWnl8aXQ%3D%3D">
+                                    <time>2026-10-17 23:15</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/fajia.html" style="color: #d43d3d;" target="_blank"><b>法甲</b></a>
+                                    </span>
+
+                                    <a title="斯特拉斯堡 VS 巴黎圣日耳曼" href="/live/zuqiu/17996.html" class="c2"><span>斯特拉斯堡</span> - <span>巴黎圣日耳曼</span></a>
+                                    <a href="/live/zuqiu/17996.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/19980.html" value="/statistic/zhiboclick?d=hOwGJcfoccCU0ApXWvWRgaM6e6zCNk4ObfznazTdWqOawM%2Fy7JwK4haUnRrStWMakrXigz5LpkIksCCqJnXG2lptOq0u5898VYZG2AnngqfNCtGzu8GbLuPNbgsKJgzADVTaDrQvDanyR6ig46py2w%3D%3D">
+                                    <time>2026-10-18 00:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yijia.html" style="color: #d43d3d;" target="_blank"><b>意甲</b></a>
+                                    </span>
+
+                                    <a title="博洛尼亚 VS 国际米兰" href="/live/zuqiu/19980.html" class="c2"><span>博洛尼亚</span> - <span>国际米兰</span></a>
+                                    <a href="/live/zuqiu/19980.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18335.html" value="/statistic/zhiboclick?d=49RTYItz%2FqKgy%2F2WGNluaveEAxRXOlmUYrMFutjjlUkwcVT8r9jsS7VNn1HrVq2N0Y2fSBYpBdWKvf4dzmhWOb0Q4qWOh9uMUmhwMltF5kQhYzhTyHtvjI9sbNy2jRxoeoKB9sUDI93k4uur8O1irQ%3D%3D">
+                                    <time>2026-10-18 00:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/xijia.html" style="color: #d43d3d;" target="_blank"><b>西甲</b></a>
+                                    </span>
+
+                                    <a title="皇家贝蒂斯 VS 巴塞罗那" href="/live/zuqiu/18335.html" class="c2"><span>皇家贝蒂斯</span> - <span>巴塞罗那</span></a>
+                                    <a href="/live/zuqiu/18335.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18014.html" value="/statistic/zhiboclick?d=FPAjpy38eO4XuWYpT3CWTg%2FdLPDExykzVf%2BBVhZAL0s8wg2mDmoDhhWC4qZ3itqa3nTIfkmuGus%2B1DwRnz4YOPgu6PUQ9gtkMeBfkxF%2BCU7dL85KetUme1%2BqHwMrh2VQw8cvVuPVqDkCSNMGhtDk0g%3D%3D">
+                                    <time>2026-10-18 00:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yingchao.html" style="color: #d43d3d;" target="_blank"><b>英超</b></a>
+                                    </span>
+
+                                    <a title="纽卡斯尔联 VS 阿斯顿维拉" href="/live/zuqiu/18014.html" class="c2"><span>纽卡斯尔联</span> - <span>阿斯顿维拉</span></a>
+                                    <a href="/live/zuqiu/18014.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/17999.html" value="/statistic/zhiboclick?d=zG1Pq8emljekZOr7qwIL1Xt9KwSErckRCzZMVJBFSWaEsIeztFqpDbQbVLuRXS1Wv7MHrHWSvF1QSf3HsCMAHsEYNz1wTztMRL9latf6csZ5rxL0dVq4kbbG39YiYUKdH5m5CLHwVaFv9cSKy1un9g%3D%3D">
+                                    <time>2026-10-18 00:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/dejia.html" style="color: #d43d3d;" target="_blank"><b>德甲</b></a>
+                                    </span>
+
+                                    <a title="拜仁慕尼黑 VS RB莱比锡" href="/live/zuqiu/17999.html" class="c2"><span>拜仁慕尼黑</span> - <span>RB莱比锡</span></a>
+                                    <a href="/live/zuqiu/17999.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/19979.html" value="/statistic/zhiboclick?d=zSIFOMGwgB2JwKo%2B%2FzBuz2o9l8eI0vaviOk7UwGWSU9ihTAd45jG9vloeKoO4S0pJCorlYxjRuIW9VeX2p2TOuCO0VyxYpGRYektNJ3cLilURlAmn8MT8NQUyf2NTSUWBrckbtbx%2BSA%2BgUP9GShTkA%3D%3D">
+                                    <time>2026-10-18 02:45</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yijia.html" style="color: #d43d3d;" target="_blank"><b>意甲</b></a>
+                                    </span>
+
+                                    <a title="罗马 VS 热那亚" href="/live/zuqiu/19979.html" class="c2"><span>罗马</span> - <span>热那亚</span></a>
+                                    <a href="/live/zuqiu/19979.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/17997.html" value="/statistic/zhiboclick?d=R%2BoR6ylkL1xcOvJaVY1DoXtBqbRTQjpOgftLZIGzdSLCoDhdyIXDHeB5l8h9%2BOV6rAWfkjhxJo5UzcqRQTXq6RlxbpZ%2Ba1r1LMPrlzyK56I4Hm1qLAIQf2zTicXkFz21MgnUdNRzVrukXbf83APhSQ%3D%3D">
+                                    <time>2026-10-18 02:45</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/fajia.html" style="color: #d43d3d;" target="_blank"><b>法甲</b></a>
+                                    </span>
+
+                                    <a title="特鲁瓦 VS 朗斯" href="/live/zuqiu/17997.html" class="c2"><span>特鲁瓦</span> - <span>朗斯</span></a>
+                                    <a href="/live/zuqiu/17997.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/17992.html" value="/statistic/zhiboclick?d=kTtgiY077E4C1nSowJv3upuCmyizhKSkEgEuPCxoFiuqhbbIqw%2FJ%2BtrxbX6Va4o5Zl3sGMYpNQR8jmquy12HsyOCu07VBrO8FohjclcXAPOBezhcjgxECNO4EyRaGJc76gRx2wfmTfkKJE2E%2FOJhmw%3D%3D">
+                                    <time>2026-10-18 02:45</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/fajia.html" style="color: #d43d3d;" target="_blank"><b>法甲</b></a>
+                                    </span>
+
+                                    <a title="里尔 VS 布雷斯特" href="/live/zuqiu/17992.html" class="c2"><span>里尔</span> - <span>布雷斯特</span></a>
+                                    <a href="/live/zuqiu/17992.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18343.html" value="/statistic/zhiboclick?d=mmS%2F2X1gamdafo%2FlaLVVGnxJ84K7N%2B2IHm7bhhVREXnYfl0MPsEk%2BCwjk1rNWK5zWzxAG8cNMzukYuTzb4dyZ8RMTuDn3NVEseraQfYyPLDeU9Rk9MpWcASLWo%2BYgWIeOW4zEgzOIk%2F%2B2%2BIe2u%2BBQg%3D%3D">
+                                    <time>2026-10-18 03:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/xijia.html" style="color: #d43d3d;" target="_blank"><b>西甲</b></a>
+                                    </span>
+
+                                    <a title="巴伦西亚 VS 毕尔巴鄂竞技" href="/live/zuqiu/18343.html" class="c2"><span>巴伦西亚</span> - <span>毕尔巴鄂竞技</span></a>
+                                    <a href="/live/zuqiu/18343.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/67530.html" value="/statistic/zhiboclick?d=QUpeD7YopK1OVy%2B1DrvsmRIe7eg1k8Cv9eea8vv8I7Mt9wFFfPYFe0WsCsMJDQjZ2%2BcmryPApDXzSeLYhwo%2BcJlYkR0wsb3ggJnt421iy9G0ApeP1BCsSlGKy9LijwzKX%2FI%2FUfppqtG18EhCR1moug%3D%3D">
+                                    <time>2026-10-18 12:55</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/rizhilian.html" style="color: #d43d3d;" target="_blank"><b>日职联</b></a>
+                                    </span>
+
+                                    <a title="冈山绿雉 VS 神户胜利船" href="/live/zuqiu/67530.html" class="c2"><span>冈山绿雉</span> - <span>神户胜利船</span></a>
+                                    <a href="/live/zuqiu/67530.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/67536.html" value="/statistic/zhiboclick?d=1RoE%2BtJRoWNFfSnTMiQ8AwrhdP5DG5LrAAL0%2Fj%2BtAqXnVdeW5BuP8jskfSkgv92aRdqrfnPRNUAP1XTvLeXrW1zeByQeQIlUAgidLV0njhLT4Kz3fykbsZAkc97Js5Ov%2FTJsXH%2Fzs1w%2FQHJXHvbs9g%3D%3D">
+                                    <time>2026-10-18 13:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/hanklian.html" style="color: #d43d3d;" target="_blank"><b>韩K联</b></a>
+                                    </span>
+
+                                    <a title="全北现代 VS 济州SK" href="/live/zuqiu/67536.html" class="c2"><span>全北现代</span> - <span>济州SK</span></a>
+                                    <a href="/live/zuqiu/67536.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/67535.html" value="/statistic/zhiboclick?d=gEQHt0tk1f1GAvT4GK7rgeRDojFB467oiKG561W9hjBStpfw5aNMv5yKDAimlW%2FEUEWDp%2B3Hos2LjVMgIPHgA8ofsW8kKEWO7Lk3HSztlpyJuQYnbwszSmOBB5hAj30gkyC8pc8bYd7xhqkB88cKgg%3D%3D">
+                                    <time>2026-10-18 13:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/hanklian.html" style="color: #d43d3d;" target="_blank"><b>韩K联</b></a>
+                                    </span>
+
+                                    <a title="大田市民 VS 光州FC" href="/live/zuqiu/67535.html" class="c2"><span>大田市民</span> - <span>光州FC</span></a>
+                                    <a href="/live/zuqiu/67535.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/67569.html" value="/statistic/zhiboclick?d=QZa%2FiGS77isMrorSMDHNUy0JMldSBnbV9e6e6j947voK6pE%2FeNQG6%2BFrblZAs7ULLOo8W9ZLd4T265El%2BlOTnUtBJReRrYVD%2BZh4luMeU3Hnz%2F%2BThvBGw5iUXYRNlKNQfclvJ%2BIjTbciW80XF7kllw%3D%3D">
+                                    <time>2026-10-18 15:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/rizhilian.html" style="color: #d43d3d;" target="_blank"><b>日职联</b></a>
+                                    </span>
+
+                                    <a title="町田泽维亚 VS 福冈黄蜂" href="/live/zuqiu/67569.html" class="c2"><span>町田泽维亚</span> - <span>福冈黄蜂</span></a>
+                                    <a href="/live/zuqiu/67569.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/67576.html" value="/statistic/zhiboclick?d=LG1zyIFiUGFlrxsyG52Ni64g%2BDEbbVgNVn3GBkSJxpe0GNcGJMyxfAiQRMVyPU6DyDwvfi10G76Hqj03FSOIcuoWKMWWsajUfUKcRYGXNdIraLbsfTcNw0%2BQ9OOSm73p5%2BRa7UdcfZ1T%2BEs0mcABuA%3D%3D">
+                                    <time>2026-10-18 15:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/hanklian.html" style="color: #d43d3d;" target="_blank"><b>韩K联</b></a>
+                                    </span>
+
+                                    <a title="FC首尔 VS 金泉尚武" href="/live/zuqiu/67576.html" class="c2"><span>FC首尔</span> - <span>金泉尚武</span></a>
+                                    <a href="/live/zuqiu/67576.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/67577.html" value="/statistic/zhiboclick?d=fXetcts6cSlTgBRtw%2FwYP%2BM7EHASM7uLIZscxO5ePmoeJnhiute8hOhLSIV11VtVMHqV0%2BriK6OpyGzOF42jzcmEVUrNQbYdyeso5PDTf0Zy1Et7nq5sUIEfDPKf07TqhfSt4%2Bk%2B8fBB7gjv4x7%2B%2Bg%3D%3D">
+                                    <time>2026-10-18 15:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/hanklian.html" style="color: #d43d3d;" target="_blank"><b>韩K联</b></a>
+                                    </span>
+
+                                    <a title="江原FC VS 仁川联" href="/live/zuqiu/67577.html" class="c2"><span>江原FC</span> - <span>仁川联</span></a>
+                                    <a href="/live/zuqiu/67577.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/67578.html" value="/statistic/zhiboclick?d=rMZVOuvt%2Fgcv7YTi0Qs1E%2FlI5R3BfTUsQv30yjB%2B6lgr7pAulD8ABaARYK22530cJU0pGF2Ib2b8ols9rZiDbx88gQUvxBW82qq2ThSQxFBC03Pxi2HCrwKMZB6yn1FUrsn%2FSEDi1dl%2FWgygmb4RUA%3D%3D">
+                                    <time>2026-10-18 15:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/hanklian.html" style="color: #d43d3d;" target="_blank"><b>韩K联</b></a>
+                                    </span>
+
+                                    <a title="浦项制铁 VS FC安养" href="/live/zuqiu/67578.html" class="c2"><span>浦项制铁</span> - <span>FC安养</span></a>
+                                    <a href="/live/zuqiu/67578.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/67656.html" value="/statistic/zhiboclick?d=Hd9JGuumu4h4s5r7W%2Bamlzc7tesxaVuF0g9vEeH56UG3dMfpoUe0ycbiU4Fa8L9FHYRXsbP5LlkcMDDsmryBwJcXaylO30Wz8v2bwSaZqRV8Y%2Be7l6rwtjSDn5f36EBC4O261X3jtpBquTbpywisBA%3D%3D">
+                                    <time>2026-10-18 18:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/zhongchao.html" style="color: #d43d3d;" target="_blank"><b>中超</b></a>
+                                    </span>
+
+                                    <a title="武汉三镇 VS 上海申花" href="/live/zuqiu/67656.html" class="c2"><span>武汉三镇</span> - <span>上海申花</span></a>
+                                    <a href="/live/zuqiu/67656.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/19986.html" value="/statistic/zhiboclick?d=GeIBPjYRh2wCM9aJbEKMkhdzmIeLAnZtNVSQSnUrjedZfnuFt28hercOI57yzCnqSA6xwHbkxxeUlFds%2F4N7emYPx0cFyxn2miY16iPkCbWhh8OcK1y5w2BzzHBY5hZ%2F4GhAyumi67WgYiXvvPZidQ%3D%3D">
+                                    <time>2026-10-18 18:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yijia.html" style="color: #d43d3d;" target="_blank"><b>意甲</b></a>
+                                    </span>
+
+                                    <a title="乌迪内斯 VS 莱切" href="/live/zuqiu/19986.html" class="c2"><span>乌迪内斯</span> - <span>莱切</span></a>
+                                    <a href="/live/zuqiu/19986.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/67707.html" value="/statistic/zhiboclick?d=LvsJf95qa8RAlmKorcF2y5F%2F5%2BVhV0YiF5nYKrN0tyJAQFp9TCItfmFx3xZjRbe9Esxb7QLWRIMmwk2QraxbWqrbkXxkL8x7E7%2BJsGLGR2Nib2bK1l3tZWhY1KZN1QdhILEAnfSR%2ByMVVRlQVNjrJA%3D%3D">
+                                    <time>2026-10-18 19:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/zhongchao.html" style="color: #d43d3d;" target="_blank"><b>中超</b></a>
+                                    </span>
+
+                                    <a title="北京国安 VS 青岛西海岸" href="/live/zuqiu/67707.html" class="c2"><span>北京国安</span> - <span>青岛西海岸</span></a>
+                                    <a href="/live/zuqiu/67707.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63045.html" value="/statistic/zhiboclick?d=ePxQ2wP6V4FoCou4XTYT12xvtc%2BaJhUIrKPVZNyvqaCXZGs61PmeZJLf1cXbU5ytyd0vsn2gYV8DawaGmTU4rSYP5KT7bSC7huwioAWMTMjLo5F6MYH5piw7%2BL%2FFys87Qnqt0Dswu8JsB23cp7uSKQ%3D%3D">
+                                    <time>2026-10-18 19:35</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="南京天之蓝 VS 广东东阳光" href="/live/lanqiu/63045.html" class="c2"><span>南京天之蓝</span> - <span>广东东阳光</span></a>
+                                    <a href="/live/lanqiu/63045.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63043.html" value="/statistic/zhiboclick?d=bmB4mcXHY7FWRgopfsjsdAjqRYbSPdusW%2F5lWYdh8rGgleXRQ14zx6ibnZthnM7yIY%2BfT6ca3L5f4NKaqZ%2F38TmlNbo2KpVRH%2B56y%2BxPhLqxvEhC7pl%2B1SmfZKgrD7KqTsrZdufSOJd%2FD%2BLNCZYfjw%3D%3D">
+                                    <time>2026-10-18 19:35</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="吉林长白山恩都里 VS 北京北汽" href="/live/lanqiu/63043.html" class="c2"><span>吉林长白山恩都里</span> - <span>北京北汽</span></a>
+                                    <a href="/live/lanqiu/63043.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63044.html" value="/statistic/zhiboclick?d=xOd9tuFNVA%2BpglG5p9VqMyfvFbS0nwKIyfimFjLFgsftRqxgLyGUwcBoU5liN2erlIi9sjpLYYoHRA5d5emoMytveZOKRl95BuAgTizEAQay%2BHeIwKUjzzZeSp7w1ig4FsHKBIVZXIgy9yleCpB5lw%3D%3D">
+                                    <time>2026-10-18 19:35</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="广州朗肽海本 VS 浙江稠州金租" href="/live/lanqiu/63044.html" class="c2"><span>广州朗肽海本</span> - <span>浙江稠州金租</span></a>
+                                    <a href="/live/lanqiu/63044.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63042.html" value="/statistic/zhiboclick?d=cQJkZUubLzv9PNE7V4EOq0OH8crGtv8itZlLN0vEsCMD3bMs8g%2FENueYMGbq1RnoU%2B4QVKRwp4vESqLGfzsrlSs1ELb6g7fA%2BSKqxzTAXYhMh79cXB9RoqM%2Bulmv1FpOoM8PRg7ikEnDJWn6e85dBQ%3D%3D">
+                                    <time>2026-10-18 19:35</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="山东高速 VS 辽宁本钢" href="/live/lanqiu/63042.html" class="c2"><span>山东高速</span> - <span>辽宁本钢</span></a>
+                                    <a href="/live/lanqiu/63042.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18341.html" value="/statistic/zhiboclick?d=yFW6w5LohzP0fxRr3jXdHgSM%2B1BhAKeaocHivzoPNHl9MWM%2B6h0k19Fyppuf0OA%2FC7tgAx0mF0F%2B7T5NfjuSDp00S9I%2BP%2BT6wFQ19Ra7g5AX2zOa9dNb%2FY7L3gvlfbNMcZZa%2BiR1XFlXEuiMhj4LiQ%3D%3D">
+                                    <time>2026-10-18 20:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/xijia.html" style="color: #d43d3d;" target="_blank"><b>西甲</b></a>
+                                    </span>
+
+                                    <a title="奥萨苏纳 VS 桑坦德竞技" href="/live/zuqiu/18341.html" class="c2"><span>奥萨苏纳</span> - <span>桑坦德竞技</span></a>
+                                    <a href="/live/zuqiu/18341.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/67780.html" value="/statistic/zhiboclick?d=M9LytJtTsvNHGw9CBjssQxUp9bM1T97F%2FWeIgYpIWpCyEKyHm6C%2BODr4X75oLYOcVup%2BKB8fwtRWYE%2Fr5%2F%2FeCDELSxkytVLdN3Fg2SRHpQ8siLo6C67tQ4cU9ub4K3Ak8uWlguKGThCt0t8gb29ZSg%3D%3D">
+                                    <time>2026-10-18 20:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/zhongchao.html" style="color: #d43d3d;" target="_blank"><b>中超</b></a>
+                                    </span>
+
+                                    <a title="上海海港 VS 成都蓉城" href="/live/zuqiu/67780.html" class="c2"><span>上海海港</span> - <span>成都蓉城</span></a>
+                                    <a href="/live/zuqiu/67780.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/19981.html" value="/statistic/zhiboclick?d=y7xBM%2BgpW1uERd9mhp29J9zJeaQQ1LB8WM9ZEAITaimg3PlUIEXO%2BC0nPb9VceQGNUJGpl8z2QeTXzxtOZOl7J28CL8tW%2FxC5DNosCz7mKGXghrCmh4LotBV9G3ACTcEMMbESupY3SMr5kyAoLekZw%3D%3D">
+                                    <time>2026-10-18 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yijia.html" style="color: #d43d3d;" target="_blank"><b>意甲</b></a>
+                                    </span>
+
+                                    <a title="佛罗伦萨 VS 科莫" href="/live/zuqiu/19981.html" class="c2"><span>佛罗伦萨</span> - <span>科莫</span></a>
+                                    <a href="/live/zuqiu/19981.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18012.html" value="/statistic/zhiboclick?d=edQzTneY9I3TQPB78FXuk9b%2BYH7I9xump0F4DlLT8k1DJVjjP%2FFhgF80%2BxaAahYrH6X2haTV8zpf5MBHoVcp3nzzNnBtJJ6CYvjfxVpQHqiVv5NBUsKamw1VRKU%2FqCk82jHFRDhsBUSQBYA6HwRsaA%3D%3D">
+                                    <time>2026-10-18 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yingchao.html" style="color: #d43d3d;" target="_blank"><b>英超</b></a>
+                                    </span>
+
+                                    <a title="利兹联 VS 曼彻斯特联" href="/live/zuqiu/18012.html" class="c2"><span>利兹联</span> - <span>曼彻斯特联</span></a>
+                                    <a href="/live/zuqiu/18012.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18009.html" value="/statistic/zhiboclick?d=mAQ8RzoTzjC1d4il2HYBqZdy630BC9RoqalLVDpSbe6O4G2nhLXnteIcXrf3qQmBr%2F7ms7ks0jCiEz3beBgoBy4LTHOO7AEZa3g9ZkzDlafH2OCGk%2BIIV6h5phYsPSdDBlevRVUXSqzJo1w9OeYHmA%3D%3D">
+                                    <time>2026-10-18 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yingchao.html" style="color: #d43d3d;" target="_blank"><b>英超</b></a>
+                                    </span>
+
+                                    <a title="布莱顿 VS 水晶宫" href="/live/zuqiu/18009.html" class="c2"><span>布莱顿</span> - <span>水晶宫</span></a>
+                                    <a href="/live/zuqiu/18009.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18007.html" value="/statistic/zhiboclick?d=fdCXiPa7rL%2BI8Cup5KRaDDxzWwsF52pXTfChfCJF6mzsfMrho8ZBH8HPF1n0ia076X6hh1AXtiaW1KSnWpejZyOY8YCDfZGjF%2FOO7UxONwiyCFV%2Fr0%2FxmkyFiXVxbh4r5qKHrstXc2OfMeeTMoGWUQ%3D%3D">
+                                    <time>2026-10-18 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yingchao.html" style="color: #d43d3d;" target="_blank"><b>英超</b></a>
+                                    </span>
+
+                                    <a title="伯恩茅斯 VS 桑德兰" href="/live/zuqiu/18007.html" class="c2"><span>伯恩茅斯</span> - <span>桑德兰</span></a>
+                                    <a href="/live/zuqiu/18007.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/17989.html" value="/statistic/zhiboclick?d=hm03yHXk%2F3h27yCZi1c0gG7BrJwhdV6fENpRylfz3O0rFZbvQ%2BzY3QIz3HBYeWXey8He1nyULuvCvnPuj9BXYr%2BPbOb%2BXMAq5wtTDbQphFnj%2FpapDMM6Tj3IH2i7cubo%2Fb5VjAQtvX96szYvlsWQYQ%3D%3D">
+                                    <time>2026-10-18 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/fajia.html" style="color: #d43d3d;" target="_blank"><b>法甲</b></a>
+                                    </span>
+
+                                    <a title="昂热 VS 马赛" href="/live/zuqiu/17989.html" class="c2"><span>昂热</span> - <span>马赛</span></a>
+                                    <a href="/live/zuqiu/17989.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/17998.html" value="/statistic/zhiboclick?d=N474bHVQWwpN79XA%2BwOh3IcQy9yaudHIHKXsP6SVRtXzbfpWYFJrQR3ah2uFbLkwExG3Z9Z539YdOfg2m%2Bm2KLwQiG3Fz4CW3DWXNtW3F2iSSz2YqaWysHVWo6nu1kkEP%2BHmxURGqpJR214DmBJ6iw%3D%3D">
+                                    <time>2026-10-18 21:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/dejia.html" style="color: #d43d3d;" target="_blank"><b>德甲</b></a>
+                                    </span>
+
+                                    <a title="勒沃库森 VS 弗赖堡" href="/live/zuqiu/17998.html" class="c2"><span>勒沃库森</span> - <span>弗赖堡</span></a>
+                                    <a href="/live/zuqiu/17998.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18336.html" value="/statistic/zhiboclick?d=4yxk0aqMW6q7NzNPJoL4BRXR87aQxABsL9DbF%2BpNfM%2Be3bHG29fOmRhonvIxHi6vaS2W1nBUN7eMt01lzgdv3et%2BJz89SvA%2B2n2CPU5ebf6cj3wnD6tjK5qAmagpdl6kKqC63ooR1205jnOmJigf6w%3D%3D">
+                                    <time>2026-10-18 22:15</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/xijia.html" style="color: #d43d3d;" target="_blank"><b>西甲</b></a>
+                                    </span>
+
+                                    <a title="塞尔塔 VS 阿拉维斯" href="/live/zuqiu/18336.html" class="c2"><span>塞尔塔</span> - <span>阿拉维斯</span></a>
+                                    <a href="/live/zuqiu/18336.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/17995.html" value="/statistic/zhiboclick?d=yjneaa9POyF7BeLLZftzCG2iKgtofLE6ZxfXVZgaerKgOTSjFwVk55ekfsHgCB6xF0N0WAw2Km7iUjPpePQTdB5rwGX76cSYdMok3f6GrdeKxqMyn9lWUvOt5hNAINoLq1SVvFFqHiTyQbYjFGdVtw%3D%3D">
+                                    <time>2026-10-18 23:15</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/fajia.html" style="color: #d43d3d;" target="_blank"><b>法甲</b></a>
+                                    </span>
+
+                                    <a title="巴黎FC VS 雷恩" href="/live/zuqiu/17995.html" class="c2"><span>巴黎FC</span> - <span>雷恩</span></a>
+                                    <a href="/live/zuqiu/17995.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/17993.html" value="/statistic/zhiboclick?d=Bl2XRF5%2FiDBbz2dFc6n9mXQsxWTBY4qT%2FvaH8L1JuY2ssMEcsPM%2BGzQc%2ByXepujVjgme5fXMDVbJoP0D6s79q9E6jlZr3jDPVyIBZJ10fDUcOfh2gzXYGYcMxh3vc243W8xDtQTP0RkISSmv%2BnQf7A%3D%3D">
+                                    <time>2026-10-18 23:15</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/fajia.html" style="color: #d43d3d;" target="_blank"><b>法甲</b></a>
+                                    </span>
+
+                                    <a title="洛里昂 VS 摩纳哥" href="/live/zuqiu/17993.html" class="c2"><span>洛里昂</span> - <span>摩纳哥</span></a>
+                                    <a href="/live/zuqiu/17993.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/17990.html" value="/statistic/zhiboclick?d=JVjnnpr7DLnr4E0o%2Fr8IWDqpNf36LrsvkyHvHTZZ6mcpIhF3QpMG5Xv%2BBhtvFUUC9hiIdI2kATtOPBGxatWi%2F4KhNOGSk4krLWFagON%2BUDmo7NuZ0m090%2FM%2FkJjr0sz6TD5tMGp3PfwDaXAguN3QXQ%3D%3D">
+                                    <time>2026-10-18 23:15</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/fajia.html" style="color: #d43d3d;" target="_blank"><b>法甲</b></a>
+                                    </span>
+
+                                    <a title="勒阿弗尔 VS 欧塞尔" href="/live/zuqiu/17990.html" class="c2"><span>勒阿弗尔</span> - <span>欧塞尔</span></a>
+                                    <a href="/live/zuqiu/17990.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18015.html" value="/statistic/zhiboclick?d=JP%2BOBeYl9wNq8E2TWlFUsa4n2wfXI3GN%2FUWjEG2rbYiQlsopJZeQJiy2beQDxRBCeK5wvpPx%2FW%2FfB3Gkcb%2BKPo3%2BfEyfFiRD2F8yQS%2BGGlsdTEMhT%2BiZ6DzwDQ8L3Qvv6MjJE0whBnUJ8ds%2BijWn%2BQ%3D%3D">
+                                    <time>2026-10-18 23:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yingchao.html" style="color: #d43d3d;" target="_blank"><b>英超</b></a>
+                                    </span>
+
+                                    <a title="诺丁汉森林 VS 阿森纳" href="/live/zuqiu/18015.html" class="c2"><span>诺丁汉森林</span> - <span>阿森纳</span></a>
+                                    <a href="/live/zuqiu/18015.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18000.html" value="/statistic/zhiboclick?d=r16sbA55onWy6WJbxaYaM97KJxQNCfI2W87UUSQ6IwBCQChAfRzyKwYPMPB3XO%2FZdo8oToh9ApW%2F3uiFu3WB5tArDzIBakXw0EAsnujIeivSF96e9T%2FrtT%2BFjgl7sTxOU1ml6l%2B%2FGaT7v%2FOw9tfLuQ%3D%3D">
+                                    <time>2026-10-18 23:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/dejia.html" style="color: #d43d3d;" target="_blank"><b>德甲</b></a>
+                                    </span>
+
+                                    <a title="门兴格拉德巴赫 VS 霍芬海姆" href="/live/zuqiu/18000.html" class="c2"><span>门兴格拉德巴赫</span> - <span>霍芬海姆</span></a>
+                                    <a href="/live/zuqiu/18000.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/19988.html" value="/statistic/zhiboclick?d=YztWu%2FuB%2B32pto%2BYkTU%2BIRJkvNUvGBsl4JpPIZf4wYLSXyU3qU%2FwG0Urbsf4mYUEDLPWHP8VpjymMNB%2Fx0BFWzorf60KP9ENn20Gn5P55wWJo8kr6cKHid%2BD1pNYYnA4559yflLaSutzFx0LueKF6w%3D%3D">
+                                    <time>2026-10-19 00:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yijia.html" style="color: #d43d3d;" target="_blank"><b>意甲</b></a>
+                                    </span>
+
+                                    <a title="AC米兰 VS 亚特兰大" href="/live/zuqiu/19988.html" class="c2"><span>AC米兰</span> - <span>亚特兰大</span></a>
+                                    <a href="/live/zuqiu/19988.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18340.html" value="/statistic/zhiboclick?d=qjxJfAIzCaF12hZx1SSJsCzvvz6Tpw%2BBIhDpLjRacAr6eMXRDvIUd4cgjuXTcx9FrtD5oZvsi3jNgI5M0XPn5LCt%2FwMm%2FXf3p%2BXdg4l5woMAKTqzmIj31Wpv17glDyEECt9OgqdccNEvr1TxEPoEYw%3D%3D">
+                                    <time>2026-10-19 00:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/xijia.html" style="color: #d43d3d;" target="_blank"><b>西甲</b></a>
+                                    </span>
+
+                                    <a title="马拉加 VS 皇家社会" href="/live/zuqiu/18340.html" class="c2"><span>马拉加</span> - <span>皇家社会</span></a>
+                                    <a href="/live/zuqiu/18340.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/19983.html" value="/statistic/zhiboclick?d=NRqj14pAImtbbmhdFEd%2Bq3mAw2Xq9zp7FkL3NUXXdvm8tkYdswwmAKv64XFkQNxIsA0vVK0vw2%2BvwYSBSNUuIU0GQUHmo9l3AEI%2Bc%2F80HzgaXfv9jO2F0A%2BUWsu3vSxd629S31pvdDd7kAJQXKIWaQ%3D%3D">
+                                    <time>2026-10-19 02:45</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yijia.html" style="color: #d43d3d;" target="_blank"><b>意甲</b></a>
+                                    </span>
+
+                                    <a title="尤文图斯 VS 拉齐奥" href="/live/zuqiu/19983.html" class="c2"><span>尤文图斯</span> - <span>拉齐奥</span></a>
+                                    <a href="/live/zuqiu/19983.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/17994.html" value="/statistic/zhiboclick?d=sEjSP79v4mLxTHjEil7urYzFNR7129HUo%2BzvEjonFVs6kwyZp6Qz0qJ3FnYqdDjQzPmuxJnX3eQnrTMe%2B0M8yGP5g4zq%2Fa45F28icthS5DOUNBAa85MH4QorA9mGyDCxn4wOoh9vHt0M%2BzFIXpmshQ%3D%3D">
+                                    <time>2026-10-19 02:45</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/fajia.html" style="color: #d43d3d;" target="_blank"><b>法甲</b></a>
+                                    </span>
+
+                                    <a title="里昂 VS 尼斯" href="/live/zuqiu/17994.html" class="c2"><span>里昂</span> - <span>尼斯</span></a>
+                                    <a href="/live/zuqiu/17994.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18342.html" value="/statistic/zhiboclick?d=nG1y%2BohLlZl9%2FE7VE%2FNspG7sz%2BOIsRmA2P4UP5fra0S3NS3Buowd7dKRpOSWnny6B%2BSP3vdmCcGt4%2FkhLxzCNEjsGTOP9p3ZhjleGUGKgmr4iH92XmLmu9VuR9M9A8ggInD7EW2%2FG9R%2BUDZN%2BkUcAQ%3D%3D">
+                                    <time>2026-10-19 03:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/xijia.html" style="color: #d43d3d;" target="_blank"><b>西甲</b></a>
+                                    </span>
+
+                                    <a title="皇家马德里 VS 塞维利亚" href="/live/zuqiu/18342.html" class="c2"><span>皇家马德里</span> - <span>塞维利亚</span></a>
+                                    <a href="/live/zuqiu/18342.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63046.html" value="/statistic/zhiboclick?d=68%2FmQclWYZhfIT%2FYGaYGXpqjyh5%2FPJxcYMSvb%2BbZozYCOWsHybJEycI5cY%2Bdu7vcUOENckKxYju5rMbhVeM1dGsokK9pJu%2FEjyQu9xh4U7elNnEcXjDEAcD%2Fpd1phK0n44x%2BIZPkx04%2BCDU5BoYK4g%3D%3D">
+                                    <time>2026-10-19 19:35</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="江苏肯帝亚 VS 深圳马可波罗" href="/live/lanqiu/63046.html" class="c2"><span>江苏肯帝亚</span> - <span>深圳马可波罗</span></a>
+                                    <a href="/live/lanqiu/63046.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="1" title="/live/lanqiu/63047.html" value="/statistic/zhiboclick?d=kUFX5Jva0XNiXeKX%2Fcu9ee4iWUsJq9F53GVNotfzI8PsUQxyrBwkopoZNCURWRe1WF%2B%2BDi0CyOCRqbyQBcFdXzS4qQKScppGVwYb36trF4Caa89N6zOKvRgbPRStPZ7ZvhkBjQLzkVhgYU6aFIFb2g%3D%3D">
+                                    <time>2026-10-19 19:35</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/cba.html" style="color: #d43d3d;" target="_blank"><b>CBA</b></a>
+                                    </span>
+
+                                    <a title="北京控股 VS 上海久事" href="/live/lanqiu/63047.html" class="c2"><span>北京控股</span> - <span>上海久事</span></a>
+                                    <a href="/live/lanqiu/63047.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/19984.html" value="/statistic/zhiboclick?d=L%2FOLq6xqmCJd0lgqw8uuA7JMOukQCqOe2pRRQ7Jpo0tidtEukJngueZ7q2%2FGJIAwwX5dnqI4vIhU1MDaRFjXxDsblm5zq7ryH0acRUaX%2FPInU%2BKS6yHJg%2F2Q5fzBGb3BOmaBzm%2FdUnb96rP8V%2BHJeA%3D%3D">
+                                    <time>2026-10-20 00:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yijia.html" style="color: #d43d3d;" target="_blank"><b>意甲</b></a>
+                                    </span>
+
+                                    <a title="蒙扎 VS 卡利亚里" href="/live/zuqiu/19984.html" class="c2"><span>蒙扎</span> - <span>卡利亚里</span></a>
+                                    <a href="/live/zuqiu/19984.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/19985.html" value="/statistic/zhiboclick?d=bVly20TzkpNr70nlhnkc5qik427a7yTDb7kjKCjbEoWBmGgOM7Pso08e522Ps2R0t086ThY1b%2BlILuoTF7un%2FolANgGdBu%2Fa2GS769EC188Aj5ruUmqUd2fFMm7xyV6XkiUWKWM8Y5hRuOmWOnKomw%3D%3D">
+                                    <time>2026-10-20 02:45</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yijia.html" style="color: #d43d3d;" target="_blank"><b>意甲</b></a>
+                                    </span>
+
+                                    <a title="帕尔马 VS 都灵" href="/live/zuqiu/19985.html" class="c2"><span>帕尔马</span> - <span>都灵</span></a>
+                                    <a href="/live/zuqiu/19985.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18339.html" value="/statistic/zhiboclick?d=LRDkBb7qifoOMSWOxKrS7mu6QNmQV%2Bp%2FAGiVcfQw3IAZ0vPqK9coHDblJcPSLCWK4dyCLp8I93qmWEl7GUUZIM8HfwWohcZCGElkF1kFVS1TZr0Sl6vxcok2%2BadgFcdW4dizmGx1R%2Fct2Or%2FkhmHqw%3D%3D">
+                                    <time>2026-10-20 03:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/xijia.html" style="color: #d43d3d;" target="_blank"><b>西甲</b></a>
+                                    </span>
+
+                                    <a title="赫塔菲 VS 巴列卡诺" href="/live/zuqiu/18339.html" class="c2"><span>赫塔菲</span> - <span>巴列卡诺</span></a>
+                                    <a href="/live/zuqiu/18339.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="1" title="/live/zuqiu/18016.html" value="/statistic/zhiboclick?d=rCQ7cKGpe%2BMcDJ5NMbQeoZqhicVG0vpThgFIz3jjcUH3jl7K6ScD%2FkBET7Tt0S3NCqMWbltFHfllmu4KgKRRcezN64gYjnT1sm2Z90BXyrfmZINXTskY6p44ZVpNjHM71heQ2MipJVuZiO2Rpt3cWg%3D%3D">
+                                    <time>2026-10-20 03:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yingchao.html" style="color: #d43d3d;" target="_blank"><b>英超</b></a>
+                                    </span>
+
+                                    <a title="托特纳姆热刺 VS 考文垂" href="/live/zuqiu/18016.html" class="c2"><span>托特纳姆热刺</span> - <span>考文垂</span></a>
+                                    <a href="/live/zuqiu/18016.html" class="context start">即将开始</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64987.html" value="/statistic/zhiboclick?d=AKGTc5aos0H%2Fe65Juyr41qVatImjkceYl%2FBR0dmX72qwcb78Q6CLfAsYyxnRX1OamEBAn8B4%2FNr6kXrE1AVW1pwA4WHjNK%2BsatZF%2Bhqp3iFiY8KZ%2F%2FvHt9DZVY%2FG%2BiTEXknHobsQ54rin4Cdy%2FA5fw%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/wuganchao.html" style="color: #d43d3d;" target="_blank"><b>乌干超</b></a>
+                                    </span>
+
+                                    <a title="卡塔卡足球俱乐部 VS 毒蛇" href="/live/zuqiu/64987.html" class="c2"><span>卡塔卡足球俱乐部</span> - <span>毒蛇</span></a>
+                                    <a href="/live/zuqiu/64987.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/70981.html" value="/statistic/zhiboclick?d=9Msn%2FxyUGhci2VKq1qoa1VMQH%2B8ppa9l1rd%2FJT2TOsTHSobBmWdL%2BNbDdwX%2BinY8g%2FvjTPMrF9XTo560765DE6nT2IVMvzvUsWDDpSKjziWaEkZOo%2BCHI5QgNST4d4QFVtx1o69xemltkhqq4RLz1g%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/maweinvlian.html" style="color: #d43d3d;" target="_blank"><b>马维女联</b></a>
+                                    </span>
+
+                                    <a title="MDF狮子女足 VS 伦菲女足" href="/live/zuqiu/70981.html" class="c2"><span>MDF狮子女足</span> - <span>伦菲女足</span></a>
+                                    <a href="/live/zuqiu/70981.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="0" title="/live/lanqiu/71604.html" value="/statistic/zhiboclick?d=QjITwNx4bPcIqyrqYwJvDafeN7MIQmdcsOlIgTXvdWxjqTBiWa9fkYz%2F5wH08ayTnrt5NCcDJke29jK8Rhmua%2Fkhx%2Bo4237Oz8K5CukQ9c2LC8LS2zIfkkY9wWpilLUfB8AuFFRraJrToQiCFUtStw%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/tunvlian.html" style="color: #d43d3d;" target="_blank"><b>突女联</b></a>
+                                    </span>
+
+                                    <a title="ES萨赫勒女篮 VS 比塞特女篮" href="/live/lanqiu/71604.html" class="c2"><span>ES萨赫勒女篮</span> - <span>比塞特女篮</span></a>
+                                    <a href="/live/lanqiu/71604.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/69948.html" value="/statistic/zhiboclick?d=iUljchaHHILoH1F4rjKxfe102WmBqXeyKlyME%2BP09yq%2F5kwQTJ4gFbEVY3xQs5g7zeqEh2Ps6sHZf%2BdP53BDPSmQ14302zGs25qHbcoVI96z7AU9%2BncS1%2BkLrlUPn6fW5Uv3I7BtvtdYaiIstTuXhQ%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/zanbiyachao.html" style="color: #d43d3d;" target="_blank"><b>赞比亚超</b></a>
+                                    </span>
+
+                                    <a title="马克尼全明星队 VS 萨纳科" href="/live/zuqiu/69948.html" class="c2"><span>马克尼全明星队</span> - <span>萨纳科</span></a>
+                                    <a href="/live/zuqiu/69948.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/69950.html" value="/statistic/zhiboclick?d=rgEXISFmSR9UGde9yKYGAhjb7SNI%2Bqp4yft8o0AkNfeCxYatxmTXjvL%2FlTvMTSFUvQELefYMoC64hNYn6%2BZBbcmUsdaUxASR64asueBirxCjcnrZ8Zw7VZqFdVOMOKJPWoR%2FlYAXlne5uCLJteJzTQ%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/zanbiyachao.html" style="color: #d43d3d;" target="_blank"><b>赞比亚超</b></a>
+                                    </span>
+
+                                    <a title="武道之星 VS 绿色水牛" href="/live/zuqiu/69950.html" class="c2"><span>武道之星</span> - <span>绿色水牛</span></a>
+                                    <a href="/live/zuqiu/69950.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/69951.html" value="/statistic/zhiboclick?d=TSC1R%2BSAmz6LuyXJuRlTceS%2B4Su%2FyhCBcxn9k9gC%2BAcd9vudcLKGMfOgKmuBfB9sy53%2BXSwlsdtHrnPxEYxwm1FKzaki3p5BE2Q5KZDlgSPp5M7O35D%2FX%2Fxmt9FrY1Tzc0ic4f%2B3pUeDVCAfiQfj6g%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/wuganyi.html" style="color: #d43d3d;" target="_blank"><b>乌干乙</b></a>
+                                    </span>
+
+                                    <a title="帕迪哈黑天使 VS 伊甘加联合" href="/live/zuqiu/69951.html" class="c2"><span>帕迪哈黑天使</span> - <span>伊甘加联合</span></a>
+                                    <a href="/live/zuqiu/69951.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/69949.html" value="/statistic/zhiboclick?d=bbJbl48yDROe5AEEER96URgBcT2Y7UPCXdRYXb7OIUzm8bLh98lqurSoemc9rs%2FztEbHEac6g%2BPZf8PIlPgOmRGoxDfvfMIZwjKl%2F3SEL%2FSJHGekDC8heX72mi8tjvrMRFgSwIcmUSWkFP4XFQKujA%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/zanbiyachao.html" style="color: #d43d3d;" target="_blank"><b>赞比亚超</b></a>
+                                    </span>
+
+                                    <a title="奇龙杜联合 VS 卡布韦勇士" href="/live/zuqiu/69949.html" class="c2"><span>奇龙杜联合</span> - <span>卡布韦勇士</span></a>
+                                    <a href="/live/zuqiu/69949.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64016.html" value="/statistic/zhiboclick?d=PZ8FUZcGw5CT0hz7h9CZgihXK8C1cQBgQvyIMWLqB%2FfR3aW%2BdpFczAkrZhvE2hcaYYnw9BGa%2BMYB5XP3NNlUqbmPmFPlvVHTBvMMkJMekFxkjqN07zpRF5VFkZMbr5FOolN91ujfxI2YojzMwWVVnwOaQJ6DGSKqnw0D3CerY%2Bs%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/wuganchao.html" style="color: #d43d3d;" target="_blank"><b>乌干超</b></a>
+                                    </span>
+
+                                    <a title="艾斯帕勒斯 VS 人民国防军" href="/live/zuqiu/64016.html" class="c2"><span>艾斯帕勒斯</span> - <span>人民国防军</span></a>
+                                    <a href="/live/zuqiu/64016.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/60163.html" value="/statistic/zhiboclick?d=QDsAwiOPeANFq9lW8QlbXu5N1h%2FLxXcUpWBxYcGKMIxHvKBIMcLGdJhJfKfFkFAa2f2VNk%2FEURhv88kdggQ6f%2FaG5gNzZ4nmxunx13tASc%2FYpUBStjaoW2KIPWiMqwXUyNNRC6RVp%2F2BRlqh05bu4w%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/bulongdichao.html" style="color: #d43d3d;" target="_blank"><b>布隆迪超</b></a>
+                                    </span>
+
+                                    <a title="布马穆鲁 VS 维塔罗" href="/live/zuqiu/60163.html" class="c2"><span>布马穆鲁</span> - <span>维塔罗</span></a>
+                                    <a href="/live/zuqiu/60163.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64027.html" value="/statistic/zhiboclick?d=crpgCeTlfL9x5DYxZnc46eaLMLId2k8tVAzOObBs%2F9I2ljXVMBTTbb6DdxHYU3mga%2FV7K2vL5mn9PU0Ew9fbSx%2F6OcKF42YH3BQa95CD60Dzug1nHZPR5CNRCaatB6riOf%2BSIQYlD1Be7sbXxzXlXQ%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yuedanjia.html" style="color: #d43d3d;" target="_blank"><b>约旦甲</b></a>
+                                    </span>
+
+                                    <a title="马恩 VS 杰拉什俱乐部" href="/live/zuqiu/64027.html" class="c2"><span>马恩</span> - <span>杰拉什俱乐部</span></a>
+                                    <a href="/live/zuqiu/64027.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/69353.html" value="/statistic/zhiboclick?d=czkKYp510Fanq6%2BUpQ3Mur62QAH%2B3mfJ5Sku%2FV1JmPH%2BYV4UWb%2BNXiTAyB9RQM%2FLJHl%2Bl8m1DBXZID3JsPlDYr0zYFj%2FCbcCTe%2FXhQZpxBaVyNieS7NxXCiGTYwOjk4AJ8v06HwAILtGeB%2FOqIcfcg%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/libiyajia.html" style="color: #d43d3d;" target="_blank"><b>利比亚甲</b></a>
+                                    </span>
+
+                                    <a title="巴特南 VS 纳沙班加西" href="/live/zuqiu/69353.html" class="c2"><span>巴特南</span> - <span>纳沙班加西</span></a>
+                                    <a href="/live/zuqiu/69353.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/71605.html" value="/statistic/zhiboclick?d=SHYfRf8fLz9mXDVRN4yR5DJCHKDwZwx0iClppzZk9eYEEeM0Rvz05NgTiBbYVNbR7HlfefBIkzKbIZBv5X7bg6WEcyjttyvZe5IoEnSr%2FREY4tew5x6UCTuVZl95zPppV7JmhSG%2FukH2jgz25bViLg%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/sanggeichao.html" style="color: #d43d3d;" target="_blank"><b>桑给超</b></a>
+                                    </span>
+
+                                    <a title="JKU FC VS 玛芬兹奥" href="/live/zuqiu/71605.html" class="c2"><span>JKU FC</span> - <span>玛芬兹奥</span></a>
+                                    <a href="/live/zuqiu/71605.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/62669.html" value="/statistic/zhiboclick?d=sNwr8sIlhFOYYnGQKV79wLevdi4cWvLL7YHJmYeLPAfHn5zi9MBHC9%2BDmDPqLNpCKRdXjFdHRgXJipdWcioS2WvsrVyN6Z3vWINJwa3wpwn50cYsjYfVt9qfk98hzKD%2Bypu%2BZnWH3e9XCR2e52uSoQ%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/heishanbei.html" style="color: #d43d3d;" target="_blank"><b>黑山杯</b></a>
+                                    </span>
+
+                                    <a title="贝雷尼 VS 耶汀斯特沃BP" href="/live/zuqiu/62669.html" class="c2"><span>贝雷尼</span> - <span>耶汀斯特沃BP</span></a>
+                                    <a href="/live/zuqiu/62669.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/62674.html" value="/statistic/zhiboclick?d=mTTkri7Gmwz8uNcPYGJRXjsNoJfWpEQfQB2gGRQrGOXONgnS7M3woZBg4excYKkdqMweLzgZynLDuaA935mVNwDYrcD42JnMYk6A%2BAP43Fllto8li9sHtPm%2Fnx0js4laq7e9lA9xCdcZr3jUncwxeQ%3D%3D">
+                                    <time>2026-10-15 21:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/heishanbei.html" style="color: #d43d3d;" target="_blank"><b>黑山杯</b></a>
+                                    </span>
+
+                                    <a title="OFK彼德罗瓦茨 VS KOM朴高利卡" href="/live/zuqiu/62674.html" class="c2"><span>OFK彼德罗瓦茨</span> - <span>KOM朴高利卡</span></a>
+                                    <a href="/live/zuqiu/62674.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64988.html" value="/statistic/zhiboclick?d=r7EW3%2BeHs4KLWNsB6VnMJx%2BaoUZcMPpLczKQVj0XqgEcTzjxIClXaCkAsrsHcMa9%2FTrxD7gcs%2BXnhM63vtSb45OYclvk4iCxd78jCTvB0EjxrReQLsinzYH6k8wr7d9Q%2BKYCEAzfXaWqsg%2B1D65Ogw%3D%3D">
+                                    <time>2026-10-15 21:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/nuoweiu19.html" style="color: #d43d3d;" target="_blank"><b>挪威U19</b></a>
+                                    </span>
+
+                                    <a title="利勒斯特罗姆U19 VS 罗森博格U19" href="/live/zuqiu/64988.html" class="c2"><span>利勒斯特罗姆U19</span> - <span>罗森博格U19</span></a>
+                                    <a href="/live/zuqiu/64988.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/66009.html" value="/statistic/zhiboclick?d=U3j7qgA%2BWjjEBRoXezxdvFiRVaI9lhcpCHkTZPkVStrlr6H4075KB9jfI1gHWsYayxWgNGfu1SQZQsbjqHdv%2FlVGBx8xJl5%2B%2FT9BaFi0N4SlowBYzDQsEOAT0Rs2CC5d8Ororb00pqU0TFeccOkYVg%3D%3D">
+                                    <time>2026-10-15 21:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/nanfeijia.html" style="color: #d43d3d;" target="_blank"><b>南非甲</b></a>
+                                    </span>
+
+                                    <a title="希望足球俱乐部 VS 米德兰流浪者FC" href="/live/zuqiu/66009.html" class="c2"><span>希望足球俱乐部</span> - <span>米德兰流浪者FC</span></a>
+                                    <a href="/live/zuqiu/66009.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="0" title="/live/lanqiu/71683.html" value="/statistic/zhiboclick?d=MonaiHEcQ2oAjvt5PqAeU2i287ZYaNEHk0sORxpuayLqlU%2FfQebJYJycQDET5NxcQ03RHfAd674FujFDBeIOrivQ%2FfnXeBtwuCIDQJyZarMtae53L28LT7r03nSTbHlqCFTR9aH%2FPPeXRRDsnWkfsg%3D%3D">
+                                    <time>2026-10-15 21:30</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/alaboguan.html" style="color: #d43d3d;" target="_blank"><b>阿拉伯冠</b></a>
+                                    </span>
+
+                                    <a title="苏莱比哈特 VS 霍普斯" href="/live/lanqiu/71683.html" class="c2"><span>苏莱比哈特</span> - <span>霍普斯</span></a>
+                                    <a href="/live/lanqiu/71683.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64017.html" value="/statistic/zhiboclick?d=D%2FSkylOuiSGCyZGHt8rOytwjBvuWeEstoOZYJSnvi11Cy5NT0HXeCl3VrY9dUteshi0O57fDAqS7xSiI8SFXTfE06dyLhlRKcNvnH5GBaqaAWlyIWD8XIgWO4wFo9xsYsXNRWnt0aJ%2FzqNWyHaO3VmDw2iqWfmdsVEDel3DuXUo%3D">
+                                    <time>2026-10-15 21:40</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/shatelian.html" style="color: #d43d3d;" target="_blank"><b>沙特联</b></a>
+                                    </span>
+
+                                    <a title="费萨里哈曼 VS 拉斯永恒" href="/live/zuqiu/64017.html" class="c2"><span>费萨里哈曼</span> - <span>拉斯永恒</span></a>
+                                    <a href="/live/zuqiu/64017.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64649.html" value="/statistic/zhiboclick?d=VKWY4rDlFqGWbRUfTx%2Fls%2F8%2BDVkecwSD8DYn%2FqMJlfe3qeyYUZST87x8hioozHk6u%2F4Shbo8PcAi49ti52QaFCFVzCkl2jg1OLM1F567DkspIpIE5xIkp58Eu10atz8I9Vb15ntMla%2F9T4n7iLn8Qc1wFEXxaTvR%2FQecuI7ZVXk%3D">
+                                    <time>2026-10-15 22:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/wuzichao.html" style="color: #d43d3d;" target="_blank"><b>乌兹超</b></a>
+                                    </span>
+
+                                    <a title="马沙尔 VS 奥马利克" href="/live/zuqiu/64649.html" class="c2"><span>马沙尔</span> - <span>奥马利克</span></a>
+                                    <a href="/live/zuqiu/64649.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/65258.html" value="/statistic/zhiboclick?d=h5ja5ddspAKPKUP4AIX%2Bm96SuGAxaoFQsqrjBuAe5NmmKQH%2FTnm57KLRJkiKcD1NyPg8C4qR0W6rUIQmHO2nI%2BqHcuK3ot46DN9aQZGLdnv3Pd16HWlMXf7Se3d%2BXsm6s%2FIn2VAtCHUtwetMUBfJHvshgtIBeShVOV0XwFrkLZg%3D">
+                                    <time>2026-10-15 22:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/latuochao.html" style="color: #d43d3d;" target="_blank"><b>拉脱超</b></a>
+                                    </span>
+
+                                    <a title="里加足球学院 VS 超级星" href="/live/zuqiu/65258.html" class="c2"><span>里加足球学院</span> - <span>超级星</span></a>
+                                    <a href="/live/zuqiu/65258.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/70982.html" value="/statistic/zhiboclick?d=Ik7Na%2Fhv5csJRQ0Rk%2FZ%2Bf1CHYGLioE9cNvkz%2B7Xaz%2FNJwBDloWt5%2Fz8rUeALRMjINjLT8xwRHD4PaqZKOvL1G5O8VPHv3g%2FwaITpTBIpLpXxDqxgmzyLWCanaa0%2B4vj71riFZk4R5GBcjBYf32t11g%3D%3D">
+                                    <time>2026-10-15 22:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/heishanu19.html" style="color: #d43d3d;" target="_blank"><b>黑山U19</b></a>
+                                    </span>
+
+                                    <a title="朴高利卡U19 VS 蒂瓦特阿森纳U19" href="/live/zuqiu/70982.html" class="c2"><span>朴高利卡U19</span> - <span>蒂瓦特阿森纳U19</span></a>
+                                    <a href="/live/zuqiu/70982.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="0" title="/live/lanqiu/64018.html" value="/statistic/zhiboclick?d=yo%2Bwt5M8WDkAfckhHDbQTu%2Bm0xy5j00mMwwb7xhKOwyc0KYXYWjPzHW4QkPKF1hkGKElMKHOy5HvXnDWsnPBNLclPpXvWQgahBtL4EyBFMyFf1Gzkdfa9bOr%2BhenR0Xtzk46se%2FIZ5LmboKz5jw%2FI1%2FrIUA5IYxGJULaMSV60lM%3D">
+                                    <time>2026-10-15 22:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/elanchao.html" style="color: #d43d3d;" target="_blank"><b>俄篮超</b></a>
+                                    </span>
+
+                                    <a title="乌格拉大学 VS 列夫达" href="/live/lanqiu/64018.html" class="c2"><span>乌格拉大学</span> - <span>列夫达</span></a>
+                                    <a href="/live/lanqiu/64018.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64019.html" value="/statistic/zhiboclick?d=i5v7vc7fw5Q9Tp7CocXy7SxlLxXJ%2FARTem9JiDJnKpWc%2FJyjxSvjSbTQI8I5aH66c%2FHB7b7WX0CsFhXE48usGgwuDUPfcgZclYX44S0Wj8WvMc16%2FngASm4bBmIrPrX5lKZv1tejZYgzl6n0garlr6I9bn2ohBIKJ3aHh0OqztE%3D">
+                                    <time>2026-10-15 22:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/tujia.html" style="color: #d43d3d;" target="_blank"><b>土甲</b></a>
+                                    </span>
+
+                                    <a title="马兰迪BB VS 卡拉古拉克" href="/live/zuqiu/64019.html" class="c2"><span>马兰迪BB</span> - <span>卡拉古拉克</span></a>
+                                    <a href="/live/zuqiu/64019.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64644.html" value="/statistic/zhiboclick?d=ngo8Pza2GFV5gQIoNeDMdFCJiLTfaC%2B4QRHFHC%2B58lT0JLtbW%2Fg2frtrTndebdGwz2Z9V%2BJZJLfaDvNyK%2BlKcVVX6QcXH9IeaFJayXqTn723GGMMsRppGaZztIxHUCFxmQrTBKnTJB5JTjG7I1eR8cxhIbXb0kpNQ4bN4wKBhV4%3D">
+                                    <time>2026-10-15 22:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/wuzichao.html" style="color: #d43d3d;" target="_blank"><b>乌兹超</b></a>
+                                    </span>
+
+                                    <a title="安集延 VS 克孜勒库姆" href="/live/zuqiu/64644.html" class="c2"><span>安集延</span> - <span>克孜勒库姆</span></a>
+                                    <a href="/live/zuqiu/64644.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/71606.html" value="/statistic/zhiboclick?d=9KrRNxpdAu7GYbyHHhsT8%2FRnkrd8yVgaZlmTTH1PqYOvN5tB8JcfPaKnmha7tIS%2BY9LKzGVDNVENg4ZVoKweDWJTfGSmf7AdDx%2FEOKXG9iy8u0DS%2BN5tAc3FHlEUerwM81WjfDpmFyg20DTt481%2BpQ%3D%3D">
+                                    <time>2026-10-15 22:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/bamanvjia.html" style="color: #d43d3d;" target="_blank"><b>巴马女甲</b></a>
+                                    </span>
+
+                                    <a title="阿马多尔女足 VS 拉科奇里基峰女足" href="/live/zuqiu/71606.html" class="c2"><span>阿马多尔女足</span> - <span>拉科奇里基峰女足</span></a>
+                                    <a href="/live/zuqiu/71606.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/62692.html" value="/statistic/zhiboclick?d=o48zrwZy9Ux8XXRLPLZnX1JQYItAXRod1ws3t%2BlZDCgp9Ge5%2BSa6FtU7XFuetYkIgNvmDM12bsWjpRuSjk0D2JZunjqQzEJfPWgXU9nN58QtmN7wFzkBSWO%2FL%2FZPVXMgii2yEw3MtbkdICYtkgJQ1Q%3D%3D">
+                                    <time>2026-10-15 22:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/aeryi.html" style="color: #d43d3d;" target="_blank"><b>阿尔乙</b></a>
+                                    </span>
+
+                                    <a title="MO比捷亚 VS 贝尼奥尔班" href="/live/zuqiu/62692.html" class="c2"><span>MO比捷亚</span> - <span>贝尼奥尔班</span></a>
+                                    <a href="/live/zuqiu/62692.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/62699.html" value="/statistic/zhiboclick?d=IZqsw4srnsu1%2B1DjFXzQYJhN93nP9yh9Vk%2B0NfHtrkPUiEMyuIUl2BMTF1sIX9wql%2F3pe5d97tWVJCDFutUpgx8%2FOI0hMi9CCc%2FgDx5GPGS%2FWdP%2BhpB1pgtcB%2B5MzROprh9Iw8JHvlMj0aby7%2F0yXQ%3D%3D">
+                                    <time>2026-10-15 22:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/aeryi.html" style="color: #d43d3d;" target="_blank"><b>阿尔乙</b></a>
+                                    </span>
+
+                                    <a title="哈拉彻 VS RC阿尔巴" href="/live/zuqiu/62699.html" class="c2"><span>哈拉彻</span> - <span>RC阿尔巴</span></a>
+                                    <a href="/live/zuqiu/62699.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/71700.html" value="/statistic/zhiboclick?d=R5fDvi%2B0d%2Bn7b%2BHFLDQO9qtnBAFKbDNlb5sfM16huZkXyoBE7WJkePnflkyu5%2F8DEIIB2i53rvdsPfkiEgKu3h1VnbFXhtqv9J5IfhVOWo6wIXnDuntBxRqp2tMgp5553XBuHYmCHwttyTi4%2FNSU5g%3D%3D">
+                                    <time>2026-10-15 22:05</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/ahoubei.html" style="color: #d43d3d;" target="_blank"><b>阿后备</b></a>
+                                    </span>
+
+                                    <a title="乌尔基萨大学后备队 VS 圣马丁布萨科后备队" href="/live/zuqiu/71700.html" class="c2"><span>乌尔基萨大学后备队</span> - <span>圣马丁布萨科后备队</span></a>
+                                    <a href="/live/zuqiu/71700.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/71566.html" value="/statistic/zhiboclick?d=1Qi00eWObkDvpGdKhJTNGoeKq4HpvPM7V5vbf1y9apaKOLT5onq8dqWwxnzpp28ZH%2BUQTlAfzWpigW1zWAVQOxoONo9f3KvBw7e2F8zhfpjCDlsg%2Fg%2BVo%2Bh4KcAPyzXGE0Bp%2F19PzA8IlulqM114hw%3D%3D">
+                                    <time>2026-10-15 22:10</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/ahoubei.html" style="color: #d43d3d;" target="_blank"><b>阿后备</b></a>
+                                    </span>
+
+                                    <a title="皇家皮拉尔后备队 VS 维拉圣卡罗斯后备队" href="/live/zuqiu/71566.html" class="c2"><span>皇家皮拉尔后备队</span> - <span>维拉圣卡罗斯后备队</span></a>
+                                    <a href="/live/zuqiu/71566.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="0" title="/live/lanqiu/64458.html" value="/statistic/zhiboclick?d=Ntfu1hIbh3q0wn5AG0HRvQlNYh0x%2BExc2TohI4%2FTCddqplJS6EXP02ELKSyQ9efYoCelIy%2BejE01aLlJbQPaEL4FGKe71Sj4hZGnYvcKF3W8P%2Bjrh6g2GH9oZM6c14ZAvbwD3ASu%2FSjSxNWzlN3S2w%3D%3D">
+                                    <time>2026-10-15 22:15</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/yahainvlian.html" style="color: #d43d3d;" target="_blank"><b>亚海女联</b></a>
+                                    </span>
+
+                                    <a title="萨格雷布女篮 VS 利斯基女篮" href="/live/lanqiu/64458.html" class="c2"><span>萨格雷布女篮</span> - <span>利斯基女篮</span></a>
+                                    <a href="/live/lanqiu/64458.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/71081.html" value="/statistic/zhiboclick?d=nAv86QYt34pKw5PzzmKPP%2FE9lFxUeLWSIALR%2FOxxkNSBWboMkEX6oiJCtYPEIBkVady75w2J9qG8mIYnA%2FGK7JNZrl4QLDQ%2FfnT3FevBNvfY5jiYkTxT6eMAii1NyNduG95K3REVHzuAsv78Hthxkg%3D%3D">
+                                    <time>2026-10-15 22:20</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/kataeru20.html" style="color: #d43d3d;" target="_blank"><b>卡塔尔U20</b></a>
+                                    </span>
+
+                                    <a title="卡塔尔SCU20 VS 杜哈阿拉伯U20" href="/live/zuqiu/71081.html" class="c2"><span>卡塔尔SCU20</span> - <span>杜哈阿拉伯U20</span></a>
+                                    <a href="/live/zuqiu/71081.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/71080.html" value="/statistic/zhiboclick?d=YNi8HQAePgubiX1HsBpfAMbpPpys6fz%2FEPKvrmJAv6hS1USYPjhRQNkLdO4X6eNSVnSr0lB8JahlSY%2BW7l5G3WSk6lndQuIqjhYsEDujxEsaFXQ9FXAJEx9LGUlGgCfTYrWnq84AEKZcIZ5%2B2httRw%3D%3D">
+                                    <time>2026-10-15 22:20</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/kataeru20.html" style="color: #d43d3d;" target="_blank"><b>卡塔尔U20</b></a>
+                                    </span>
+
+                                    <a title="多哈艾阿里U20 VS 艾梅西美U20" href="/live/zuqiu/71080.html" class="c2"><span>多哈艾阿里U20</span> - <span>艾梅西美U20</span></a>
+                                    <a href="/live/zuqiu/71080.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/61403.html" value="/statistic/zhiboclick?d=8MpYTohd7WaKYZKivYuWbjjTZfILFFU0VFjr4mHDl9Nxx5KV%2BAdRvig4RGadXo61WZRDVOjQmiLdfOgF%2Bd18AstoqlkvsLNAiq6Gw%2BhBWBNTvgaa%2FTIaG1esfM%2BmnIhAcoG8QYnDB17B%2FU0EWN7kzw%3D%3D">
+                                    <time>2026-10-15 22:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/libiyajia.html" style="color: #d43d3d;" target="_blank"><b>利比亚甲</b></a>
+                                    </span>
+
+                                    <a title="阿斯卡里 VS 阿尔贾迪达" href="/live/zuqiu/61403.html" class="c2"><span>阿斯卡里</span> - <span>阿尔贾迪达</span></a>
+                                    <a href="/live/zuqiu/61403.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="0" title="/live/lanqiu/71684.html" value="/statistic/zhiboclick?d=qoHXNcdrs5iVnN06l7nQeyHnnW44RQX8AYeufdvF6fKS0gpfHTCLE3kQyEjYx6R7A5A7ZB%2BNm4LRriuFMqZodQnoaX2Pmh9of8%2BOVLFiB8t1W%2FMC8ojo58cc9NI6UUDXTc627KRIUYekRFchWov4iQ%3D%3D">
+                                    <time>2026-10-15 22:30</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/youyisai.html" style="color: #d43d3d;" target="_blank"><b>友谊赛</b></a>
+                                    </span>
+
+                                    <a title="库兰 VS 安托万" href="/live/lanqiu/71684.html" class="c2"><span>库兰</span> - <span>安托万</span></a>
+                                    <a href="/live/lanqiu/71684.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64305.html" value="/statistic/zhiboclick?d=H0iG%2BA6m7N6lza6oK04cA02lF0alJE%2BY3vkL68TRd8dz1AMKBiSfTxbGw3BOQIZ1NQzJTsmlqr0cy5z%2BevOfdCVvnwYVUgdoZLdb2bK903OwskIOZmt3ObFnFO85ZTyz93GApkCC4mL8GwvN8Am5DWdsR06igSwXqTFxZuAVYrE%3D">
+                                    <time>2026-10-15 22:30</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/katayi.html" style="color: #d43d3d;" target="_blank"><b>卡塔乙</b></a>
+                                    </span>
+
+                                    <a title="艾雷恩B队 VS 阿尔科尔" href="/live/zuqiu/64305.html" class="c2"><span>艾雷恩B队</span> - <span>阿尔科尔</span></a>
+                                    <a href="/live/zuqiu/64305.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/71082.html" value="/statistic/zhiboclick?d=FMeVyOCjwDRBLDJJ3N6wshhZiHG1yGWj4tSgck7szqFWyhs0HfRD3aoECxTOu7zwCb%2FB85YFJV%2B3BqgzQr1oHJYMPT8A3CcMFEF36pnmizax7zCB%2FPrpMQqbMv5hUPuRWjRCOzjV76WUH3SXzTrUQw%3D%3D">
+                                    <time>2026-10-15 22:50</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/shanvbei.html" style="color: #d43d3d;" target="_blank"><b>沙女杯</b></a>
+                                    </span>
+
+                                    <a title="阿尔塔拉吉女足 VS 东方火焰女足" href="/live/zuqiu/71082.html" class="c2"><span>阿尔塔拉吉女足</span> - <span>东方火焰女足</span></a>
+                                    <a href="/live/zuqiu/71082.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64020.html" value="/statistic/zhiboclick?d=g92fplYmxtVnXHHi6cKtVKG3C48qUUHXtr4jjcU6AFywP3KSFY3kgc6bci0%2F6XMI509bH3Qm7V%2B%2F6u%2BLu%2FqW8%2FNEXTaVwzDcBuQrmjns1JqGAb%2Fx4LOkm8ANicHq%2Bsce%2BL5GyHQKDx9RMkDNFrvJDrXIdbL8RCg8LVQqEAmIEbI%3D">
+                                    <time>2026-10-15 22:50</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/shatelian.html" style="color: #d43d3d;" target="_blank"><b>沙特联</b></a>
+                                    </span>
+
+                                    <a title="塞哈特海湾 VS 费哈" href="/live/zuqiu/64020.html" class="c2"><span>塞哈特海湾</span> - <span>费哈</span></a>
+                                    <a href="/live/zuqiu/64020.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64028.html" value="/statistic/zhiboclick?d=2Q%2FkmjM2%2B5b1D5USvttdn%2BjFmf4NdnHkZv%2ByOOWwH%2F%2FXGApC7MJiYGdrejMbvTe%2FJQ3DDVwWMrhLW%2FQm1eFd%2FsFHSQYsXPnjcesxDHtfeHpmhHz8Tqo7luPuds791bxoGHkLgKqz30H6wG9ONIBKnw%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yuedanjia.html" style="color: #d43d3d;" target="_blank"><b>约旦甲</b></a>
+                                    </span>
+
+                                    <a title="萨赫勒霍兰 VS 伊哈连姆沙" href="/live/zuqiu/64028.html" class="c2"><span>萨赫勒霍兰</span> - <span>伊哈连姆沙</span></a>
+                                    <a href="/live/zuqiu/64028.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/65259.html" value="/statistic/zhiboclick?d=y%2BswJ6qnLxFox2KR8AfrLQCzxMvsiwgnQEGTUq54MJvrkRQPGxug4phYOGj4NnGmFsos9sAhl%2FFhQC5EHdFtWU7K1XoL42hfv0P6AUrRMyseW5Jy0AhGoGq%2FeLg1jBeXSSK8IfwpT%2FOLXpxCPQWnHA%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/feiqingbeiwai.html" style="color: #d43d3d;" target="_blank"><b>非青杯外</b></a>
+                                    </span>
+
+                                    <a title="刚果共和国U20 VS 加蓬U20" href="/live/zuqiu/65259.html" class="c2"><span>刚果共和国U20</span> - <span>加蓬U20</span></a>
+                                    <a href="/live/zuqiu/65259.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="0" title="/live/lanqiu/71607.html" value="/statistic/zhiboclick?d=Z2wecFoRAvII%2BSXAMyrXDwNltoonf73LiRN%2Fqf%2F9ifZa2zKzCcJGcbIK5U8yQLmosTJI4RRouWwFk0TyyiY6gLc2tslvPk3K8gmBg6bvBZjRqhpG3gXuvT0M9uVWv%2B7zjhwt6REJzCyB8duxyRmwWA%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/tunvlian.html" style="color: #d43d3d;" target="_blank"><b>突女联</b></a>
+                                    </span>
+
+                                    <a title="AFDF女篮 VS 突尼斯加泽莱克女篮" href="/live/lanqiu/71607.html" class="c2"><span>AFDF女篮</span> - <span>突尼斯加泽莱克女篮</span></a>
+                                    <a href="/live/lanqiu/71607.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="0" title="/live/lanqiu/63876.html" value="/statistic/zhiboclick?d=Uex2RmP1Pmrgdyp2gsEievcmQfh%2FtzljFrivgkMhf4gauM9%2BlHThuJcJquw%2BsytQvPPifTUzWPpQH4y8%2FuZz09UZP10og3GoWI5sA2BjONxHqkA3aXZAQYk9BvDnS6aehb7RJIfewnTzwsYVRsjUSQ%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/katalian.html" style="color: #d43d3d;" target="_blank"><b>卡塔联</b></a>
+                                    </span>
+
+                                    <a title="卡塔尔俱乐部 VS 阿尔艾利多哈" href="/live/lanqiu/63876.html" class="c2"><span>卡塔尔俱乐部</span> - <span>阿尔艾利多哈</span></a>
+                                    <a href="/live/lanqiu/63876.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64029.html" value="/statistic/zhiboclick?d=WwRyKLODAcP71olES6Qwb3BBmKv9wr%2FGSg19rMO8hiVU%2BIuGFkNSYxDvwMXY%2BPx0Miix3P6NXkPFRDr9mi8PjjE6frYSqTAallgBJzy644hBklqyhO5GF3eogsbvxdQ7P8XJFcDOe1zciIzDs5Hzzg%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yuechaolian.html" style="color: #d43d3d;" target="_blank"><b>约超联</b></a>
+                                    </span>
+
+                                    <a title="阿拉毕 VS 阿洛顿" href="/live/zuqiu/64029.html" class="c2"><span>阿拉毕</span> - <span>阿洛顿</span></a>
+                                    <a href="/live/zuqiu/64029.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64015.html" value="/statistic/zhiboclick?d=ieRZ6QTgo44aaz1p3uRICKchUajbo4f3yMG9%2Bb77L7nRyIlu6Q1P02YqPUPTqc%2FD0laIDyrMmm61Vj8rKbam3hOs%2FfUnFALBnbEBpsjIsf4bTwqeTxSH9GGQVJAqaxmmXmUFGuzNeG%2FzCXGCuz7VEw%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/ouqingu17.html" style="color: #d43d3d;" target="_blank"><b>欧青U17</b></a>
+                                    </span>
+
+                                    <a title="瑞士U17 VS 列支敦士登U17" href="/live/zuqiu/64015.html" class="c2"><span>瑞士U17</span> - <span>列支敦士登U17</span></a>
+                                    <a href="/live/zuqiu/64015.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="0" title="/live/lanqiu/64021.html" value="/statistic/zhiboclick?d=83QzhxWrylXL7gA3mdN15lLF2viGlXkRxqgbVNiu4KobviaHzWwGrJfe1N7rM4CGVTWq4FkyMYuA4JXOOU8igzyC%2Bofktqh%2B2fd6TCAJJuTZLybIc8GksFGXuXT4npSWlppfJRNu8uaYlwL7%2FVpII3UwaXRaDkO7dNgVGhbyCM0%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/elanchao.html" style="color: #d43d3d;" target="_blank"><b>俄篮超</b></a>
+                                    </span>
+
+                                    <a title="伊泽夫斯克 VS 麦特鲁格" href="/live/lanqiu/64021.html" class="c2"><span>伊泽夫斯克</span> - <span>麦特鲁格</span></a>
+                                    <a href="/live/lanqiu/64021.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64023.html" value="/statistic/zhiboclick?d=eqmSIJsX4Gs5HPvU9Ylrfj3xji6Rau43BVf7aHa8PvDdhA30KmheMR%2F3zFbqqSNVwFbdpKkKOyXvmLWYeyj%2B8rh8fDGu3FO6Pkesk79UPFT8bohrr0v4VvR7Jo0RyebfCpT1rcay6rfQLAAFt1SAhA%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/aishayi.html" style="color: #d43d3d;" target="_blank"><b>爱沙乙</b></a>
+                                    </span>
+
+                                    <a title="科罗拉二队 VS 诺梅联合U21" href="/live/zuqiu/64023.html" class="c2"><span>科罗拉二队</span> - <span>诺梅联合U21</span></a>
+                                    <a href="/live/zuqiu/64023.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64025.html" value="/statistic/zhiboclick?d=CUWDkmoHTVqfO3KesFiYkoejpZlXOni%2BVO%2B3uUhWV45qq04Ntfliax%2BdP2IkpwMrglOj1dQWXlIhgRPurH1c%2FFvDdhX9iQhpJN41EE%2By9UuDRzgqmpsn51aBrjLFpLVHyYf6U8gswwL%2F%2BRornuH50g%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/aishabing.html" style="color: #d43d3d;" target="_blank"><b>爱沙丙</b></a>
+                                    </span>
+
+                                    <a title="祖维火车头 VS 潭美卡B队" href="/live/zuqiu/64025.html" class="c2"><span>祖维火车头</span> - <span>潭美卡B队</span></a>
+                                    <a href="/live/zuqiu/64025.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="1" data-Competitionid="0" title="/live/zuqiu/64026.html" value="/statistic/zhiboclick?d=tW2zRZRBKi%2Bt30tG3g9iLiMD28pdyx4B1%2FkET3lhRH9awEKNMqwgnzyEgfvtRfBEJlerx2Z9597Du4zx%2BPzBzQ7CRFELOzXgXVG6CmIpXSy%2F2L7eD7eWofAlQ3iIsF2XG3%2F%2FWGnVlQrAO9k%2Fq1Ya5g%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/zuqiuliansai/yuedanjia.html" style="color: #d43d3d;" target="_blank"><b>约旦甲</b></a>
+                                    </span>
+
+                                    <a title="哈舒梅亚 VS 阿喀巴" href="/live/zuqiu/64026.html" class="c2"><span>哈舒梅亚</span> - <span>阿喀巴</span></a>
+                                    <a href="/live/zuqiu/64026.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="0" title="/live/lanqiu/64459.html" value="/statistic/zhiboclick?d=%2F%2BRNwqSyIL4rPlYjky0JOMFGaoRn%2FWQEL5SbiBBPhb6uCfGlplj9wZN29cUYINoW6CWw7QeACcBrwRTxESL5amBgnxnRhIiGgtCYo7MMS18Fe%2FOrQsSIruiXcAiVi%2BdeHWZVQt30szv4bweoVgDtYQ%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/litaojia.html" style="color: #d43d3d;" target="_blank"><b>立陶甲</b></a>
+                                    </span>
+
+                                    <a title="阿利托斯爱国者 VS 维提斯" href="/live/lanqiu/64459.html" class="c2"><span>阿利托斯爱国者</span> - <span>维提斯</span></a>
+                                    <a href="/live/lanqiu/64459.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="0" title="/live/lanqiu/64460.html" value="/statistic/zhiboclick?d=UmE8UzRo7iH891qpxexI299C5SHEMUaSJocNR0GUUh1OaYCs189Hphc%2BrUv0bItwDmatVd%2FYptAiu2C5LJmvCLRYCycVdQgOSBQPJ%2FImtE88C5K%2FLqXFy%2BoEEKvwgJSWRulHuVim7nVK9pj5Edry0Q%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/litaojia.html" style="color: #d43d3d;" target="_blank"><b>立陶甲</b></a>
+                                    </span>
+
+                                    <a title="克莱佩达的海王星 VS 泰尔希艾" href="/live/lanqiu/64460.html" class="c2"><span>克莱佩达的海王星</span> - <span>泰尔希艾</span></a>
+                                    <a href="/live/lanqiu/64460.html" class="context start">直播中</a>
+                                </li>
+                                                            <li class="match_item liver_open_url" data-type="2" data-Competitionid="0" title="/live/lanqiu/64461.html" value="/statistic/zhiboclick?d=dSfryiIPgbY4fU85tT2k7nlJYXh4v3Pm%2FYBw61%2BbhM9Gx%2F4jc90eXaakqLiQ%2BZXQ0S6aoPI9LB0MLnA3%2Bytv90FbNVJ0gowUo6QG%2B3LF4cp2s0vKKf77fBg%2BP2Z5QLqkK2uN09Pu6JwlXi8FIkcYFQ%3D%3D">
+                                    <time>2026-10-15 23:00</time>
+                                    <span class="category next">
+                                        <a href="/lanqiuliansai/litaojia.html" style="color: #d43d3d;" target="_blank"><b>立陶甲</b></a>
+                                    </span>
+
+                                    <a title="欧米茄金牛座 VS 维尼亚斯斯特卡斯" href="/live/lanqiu/64461.html" class="c2"><span>欧米茄金牛座</span> - <span>维尼亚斯斯特卡斯</span></a>
+                                    <a href="/live/lanqiu/64461.html" class="context start">直播中</a>
+                                </li>
+                                                    </ol>
+                    </div>
+                </div>
+
+                <div class="col-sm-4" id="right">
+
+                    <div class="panel">
+                        <div class="panel-heading">
+                            <div class="panel-title">最新资讯</div>
+                        </div>
+                        <ul class="panel-body list-group" id="vlist_1">
+                                                            <li><a href="/news/zuqiu/112663.html" title="意天空：劳塔罗将伤缺至下一次国际比赛日">意天空：劳塔罗将伤缺至下一次国际比赛日 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112678.html" title="洛蒂托：我出门都带着两把枪，每天接到5000个威胁电话">洛蒂托：我出门都带着两把枪，每天接到5000个威胁电话 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112797.html" title="邮报：利物浦球迷在林茨主场捡啤酒杯赚250镑，够看球路费">邮报：利物浦球迷在林茨主场捡啤酒杯赚250镑，够看球路费 - 2026-10-15</a></li>
+                                                            <li><a href="/news/lanqiu/112770.html" title="字母哥谈波蒂斯：对手必须放空他 两瓶毒药只能选一个">字母哥谈波蒂斯：对手必须放空他 两瓶毒药只能选一个 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112831.html" title="和马丁内斯同期加盟曼联的5人，如今都去哪了">和马丁内斯同期加盟曼联的5人，如今都去哪了 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112822.html" title="马丁内斯炮轰曼联引援不力：言论虽惹争议，但句句戳中球队痛点">马丁内斯炮轰曼联引援不力：言论虽惹争议，但句句戳中球队痛点 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112834.html" title="电讯报：部分富勒姆球员质疑阿韦洛亚战术，后者面临信任危机">电讯报：部分富勒姆球员质疑阿韦洛亚战术，后者面临信任危机 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112671.html" title="阿森纳被曝将金玟哉列入1月引援名单，因卡皮耶伤病成部分原因">阿森纳被曝将金玟哉列入1月引援名单，因卡皮耶伤病成部分原因 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112673.html" title="比利亚雷亚尔3比1那不勒斯，我在陶瓷球场看懂了西甲">比利亚雷亚尔3比1那不勒斯，我在陶瓷球场看懂了西甲 - 2026-10-15</a></li>
+                                                            <li><a href="/news/lanqiu/112742.html" title="11天季前赛过后！西部实力重分：争冠级4队、季后赛级2队！">11天季前赛过后！西部实力重分：争冠级4队、季后赛级2队！ - 2026-10-15</a></li>
+                                                            <li><a href="/news/lanqiu/112767.html" title="马祖拉：特意在比赛中试验双塔 这样才有录像可以分析">马祖拉：特意在比赛中试验双塔 这样才有录像可以分析 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112681.html" title="信使报：卡塔尔财团有意入股国米，已接触橡树资本">信使报：卡塔尔财团有意入股国米，已接触橡树资本 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112792.html" title="曼晚：利马明夏合同到期，炮轰高层像为离队精心策划的第一步">曼晚：利马明夏合同到期，炮轰高层像为离队精心策划的第一步 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112801.html" title="8到10周：阿森纳核心伤停，开局5场只赢1场的困局更难了">8到10周：阿森纳核心伤停，开局5场只赢1场的困局更难了 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112659.html" title="皇马有意，那不勒斯却笃定他要续约：麦克托米奈会走吗">皇马有意，那不勒斯却笃定他要续约：麦克托米奈会走吗 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112816.html" title="图片报：穆西亚拉恢复训练，他无缘出战莱比锡和阿森纳">图片报：穆西亚拉恢复训练，他无缘出战莱比锡和阿森纳 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112685.html" title="皮耶罗的老大哥，在尤文扬名立万，却成了堪比巴蒂的佛罗伦萨忠臣">皮耶罗的老大哥，在尤文扬名立万，却成了堪比巴蒂的佛罗伦萨忠臣 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112683.html" title="经纪人：米兰本赛季或成搅局者；对曼奇尼执教国家队保持乐观">经纪人：米兰本赛季或成搅局者；对曼奇尼执教国家队保持乐观 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112688.html" title="意媒：德布劳内不满情绪再次爆发，似乎仍未完全融入那不勒斯">意媒：德布劳内不满情绪再次爆发，似乎仍未完全融入那不勒斯 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112786.html" title="曼联五场不胜，马丁内斯赛后公开批评足球总监">曼联五场不胜，马丁内斯赛后公开批评足球总监 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112810.html" title="葡乙球队欧联首胜后，桑德兰客场要闯的却是一座空场">葡乙球队欧联首胜后，桑德兰客场要闯的却是一座空场 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112826.html" title="葡乙球队欧联首胜后，桑德兰客场要闯法鲁">葡乙球队欧联首胜后，桑德兰客场要闯法鲁 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112669.html" title="希望哪名球员为尤文效力？略伦特：拉菲尼亚">希望哪名球员为尤文效力？略伦特：拉菲尼亚 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112836.html" title="记者：萨利巴缺席阿森纳全家福是因为俱乐部忘通知他了">记者：萨利巴缺席阿森纳全家福是因为俱乐部忘通知他了 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112665.html" title="欧联杯前瞻丨萨尔茨堡红牛VSAC米兰：红黑军团还有动力吗？">欧联杯前瞻丨萨尔茨堡红牛VSAC米兰：红黑军团还有动力吗？ - 2026-10-15</a></li>
+                                                            <li><a href="/news/lanqiu/112747.html" title="帕金斯直播向哈利伯顿道歉：我曾说他是被高估的球员">帕金斯直播向哈利伯顿道歉：我曾说他是被高估的球员 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112841.html" title="波切蒂诺儿子毛里奇奥将迎欧协联首秀，此前他效力于半职业联赛">波切蒂诺儿子毛里奇奥将迎欧协联首秀，此前他效力于半职业联赛 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112788.html" title="登贝莱：度假回来之后踢球真是享受，想向恩里克再请几天假">登贝莱：度假回来之后踢球真是享受，想向恩里克再请几天假 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112806.html" title="图片报：穆西亚拉将伤缺莱比锡，欧冠对阵阿森纳也难复出">图片报：穆西亚拉将伤缺莱比锡，欧冠对阵阿森纳也难复出 - 2026-10-15</a></li>
+                                                            <li><a href="/news/zuqiu/112838.html" title="每体：巴尔德考虑1月冬窗离队，已和门德斯沟通未来">每体：巴尔德考虑1月冬窗离队，已和门德斯沟通未来 - 2026-10-15</a></li>
+                                                    </ul>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-heading">
+                            <div class="panel-title">录像推荐</div>
+                        </div>
+                        <ul class="panel-body list-group" id="vlist_1">
+                                                            <li><a href="/luxiang/lanqiu/4769.html" title="上咪咕 看CBA！贺希宁阿不都叫你来看球">上咪咕 看CBA！贺希宁阿不都叫你来看球录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4773.html" title="CBA季前赛20佳球！陈盈骏绝杀 徐杰蝴蝶穿花">CBA季前赛20佳球！陈盈骏绝杀 徐杰蝴蝶穿花录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4774.html" title="匡鲁彬：五位前辈开拓新中国篮球国际征程">匡鲁彬：五位前辈开拓新中国篮球国际征程录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4771.html" title="弗格喊话广东球迷：我会用表现赢得你们的尊重">弗格喊话广东球迷：我会用表现赢得你们的尊重录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4775.html" title="龙珠名场面！上海晒定妆花絮 麦基拉塞尔齐登场">龙珠名场面！上海晒定妆花絮 麦基拉塞尔齐登场录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4777.html" title="回归进行时！高诗岩更新训练视频 投篮手感火热">回归进行时！高诗岩更新训练视频 投篮手感火热录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4770.html" title="赵继伟：身体在逐渐恢复  希望年轻人快适应强度">赵继伟：身体在逐渐恢复  希望年轻人快适应强度录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4776.html" title="欢乐拉满！广州龙狮官拍日花絮 球队氛围轻松融洽">欢乐拉满！广州龙狮官拍日花絮 球队氛围轻松融洽录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4772.html" title="【前瞻分析】揭幕战谁将取胜？上海真的稳了吗">【前瞻分析】揭幕战谁将取胜？上海真的稳了吗录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4719.html" title="国产库里养成记！外教指导张宇辰提升三分稳定性">国产库里养成记！外教指导张宇辰提升三分稳定性录像回放</a></li>
+                                                            <li><a href="/luxiang/zuqiu/4734.html" title="【派大星进球啦】欧冠有的球队这是在___？">【派大星进球啦】欧冠有的球队这是在___？录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4740.html" title="原帅：感谢俱乐部与球迷十二年来的相伴与支持">原帅：感谢俱乐部与球迷十二年来的相伴与支持录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4720.html" title="反哺故乡！吉林新主帅李昂：愿为家乡篮球贡献力量">反哺故乡！吉林新主帅李昂：愿为家乡篮球贡献力量录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4738.html" title="广东男篮官宣！凯尔-弗格与阿祖布克加盟球队">广东男篮官宣！凯尔-弗格与阿祖布克加盟球队录像回放</a></li>
+                                                            <li><a href="/luxiang/zuqiu/4766.html" title="巴萨欧冠又赢了！今年谁能阻止他们赢球？">巴萨欧冠又赢了！今年谁能阻止他们赢球？录像回放</a></li>
+                                                            <li><a href="/luxiang/zuqiu/4737.html" title="8轮狂轰34球！弗式巴萨能打破MSN的116球纪录吗">8轮狂轰34球！弗式巴萨能打破MSN的116球纪录吗录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4742.html" title="山西主帅：感谢俱乐部与球迷的信任和支持">山西主帅：感谢俱乐部与球迷的信任和支持录像回放</a></li>
+                                                            <li><a href="/luxiang/zuqiu/4721.html" title="欧冠-豪取十连胜！巴萨客场4-1加拉塔萨雷">欧冠-豪取十连胜！巴萨客场4-1加拉塔萨雷录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4741.html" title="迪亚洛：山西已是我的家 新赛季望更进一步">迪亚洛：山西已是我的家 新赛季望更进一步录像回放</a></li>
+                                                            <li><a href="/luxiang/zuqiu/4733.html" title="【王楚淇】赛后情书：巴萨比赛已经爽过一切">【王楚淇】赛后情书：巴萨比赛已经爽过一切录像回放</a></li>
+                                                            <li><a href="/luxiang/zuqiu/4735.html" title="【解说员张昊泽】创造队史！巴萨各项赛事十连胜！">【解说员张昊泽】创造队史！巴萨各项赛事十连胜！录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4768.html" title="揭幕战话题流量拉满！杜锋杨鸣担任解说嘉宾">揭幕战话题流量拉满！杜锋杨鸣担任解说嘉宾录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4739.html" title="回忆杀！CBA经典时刻+语录 哪个最令你印象深刻">回忆杀！CBA经典时刻+语录 哪个最令你印象深刻录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4718.html" title="庞峥麟：自评状态接近9分 有信心带队冲击季后赛">庞峥麟：自评状态接近9分 有信心带队冲击季后赛录像回放</a></li>
+                                                            <li><a href="/luxiang/zuqiu/4736.html" title="状态不再火热？马伦红牌未必是坏事">状态不再火热？马伦红牌未必是坏事录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4708.html" title="追梦新征程！李群寄语张宇辰 期待赴美持续成长">追梦新征程！李群寄语张宇辰 期待赴美持续成长录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4706.html" title="刘维伟：队伍联赛最年轻一档 充满活力潜力十足">刘维伟：队伍联赛最年轻一档 充满活力潜力十足录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4705.html" title="胡明轩：队长=责任 困难时需挺身而出凝聚全队">胡明轩：队长=责任 困难时需挺身而出凝聚全队录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4703.html" title="蓄势待发！江苏男篮出征仪式 庞峥麟蒋浩然舞战旗">蓄势待发！江苏男篮出征仪式 庞峥麟蒋浩然舞战旗录像回放</a></li>
+                                                            <li><a href="/luxiang/lanqiu/4707.html" title="广州男篮为摩西-布朗庆生！愿在龙狮健康涨球">广州男篮为摩西-布朗庆生！愿在龙狮健康涨球录像回放</a></li>
+                                                    </ul>
+                    </div>
+
+                    <div class="panel bgwhite">
+      <div class="panel-heading">
+             <div class="panel-title">赛事标签</div>
+      </div>
+      <div class="column_bd tabs-box mt20" style="display: grid;grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));grid-auto-rows: minmax(20px, auto);gap: 16px;justify-content: space-evenly; text-align: center;">
+                                    <a target="_blank" href="/search/126.html">
+                        澳昆女超                    </a>
+                                    <a target="_blank" href="/search/34.html">
+                        罗马尼亚U18                    </a>
+                                    <a target="_blank" href="/search/151.html">
+                        曼彻斯特城U21                    </a>
+                                    <a target="_blank" href="/search/110.html">
+                        蔚山市民                    </a>
+                                    <a target="_blank" href="/search/93.html">
+                        帕西格市                    </a>
+                                    <a target="_blank" href="/search/25.html">
+                        檀国大学                    </a>
+                                    <a target="_blank" href="/search/191.html">
+                        尼兰西澳洲大学女足                    </a>
+                                    <a target="_blank" href="/search/181.html">
+                        东固大学                    </a>
+                                    <a target="_blank" href="/search/11.html">
+                        马斯科瓦多斯                    </a>
+                                    <a target="_blank" href="/search/120.html">
+                        光州FC                    </a>
+                                    <a target="_blank" href="/search/33.html">
+                        欧锦U18 B                    </a>
+                                    <a target="_blank" href="/search/30.html">
+                        朴迪莫伦斯                    </a>
+                                    <a target="_blank" href="/search/155.html">
+                        MC阿尔及尔                    </a>
+                                    <a target="_blank" href="/search/87.html">
+                        基德波尔                    </a>
+                                    <a target="_blank" href="/search/81.html">
+                        加尔联                    </a>
+                                    <a target="_blank" href="/search/40.html">
+                        南部足球中心女足后备队                    </a>
+                                    <a target="_blank" href="/search/32.html">
+                        波尔图B队                    </a>
+                                    <a target="_blank" href="/search/134.html">
+                        波兰U18                    </a>
+                                    <a target="_blank" href="/search/173.html">
+                        中乙                    </a>
+                                    <a target="_blank" href="/search/167.html">
+                        特瑞内                    </a>
+                                    <a target="_blank" href="/search/188.html">
+                        兰州陇原竞技                    </a>
+                                    <a target="_blank" href="/search/174.html">
+                        北京理工                    </a>
+                                    <a target="_blank" href="/search/142.html">
+                        友谊赛                    </a>
+                                    <a target="_blank" href="/search/190.html">
+                        澳西女超                    </a>
+                                    <a target="_blank" href="/search/96.html">
+                        忠南牙山                    </a>
+                                    <a target="_blank" href="/search/125.html">
+                        昆士兰大学                    </a>
+                                    <a target="_blank" href="/search/101.html">
+                        纽卡斯尔奥林女足                    </a>
+                                    <a target="_blank" href="/search/122.html">
+                        大阪樱花                    </a>
+                                    <a target="_blank" href="/search/158.html">
+                        拉克塔斯                    </a>
+                                    <a target="_blank" href="/search/70.html">
+                        北松                    </a>
+                      </div>
+</div>
+
+                    <div class="panel">
+                        <div class="panel-heading">
+                            <div class="panel-title">热门联赛</div>
+                        </div>
+                        <div class="vdcat">
+                            <a href="/zuqiuliansai/shijiebei.html" title="世界杯">世界杯</a>
+                            <a href="/zuqiuliansai/ouguanbei.html" title="欧冠杯">欧冠杯</a>
+                            <a href="/zuqiuliansai/shijubei.html" title="世俱杯">世俱杯</a>
+                            <a href="/lanqiuliansai/nba.html" title="NBA">NBA</a>
+                            <a href="/lanqiuliansai/cba.html" title="CBA">CBA</a>
+                            <a href="/zuqiuliansai/yingchao.html" title="英超">英超</a>
+                            <a href="/zuqiuliansai/yijia.html" title="意甲">意甲</a>
+                            <a href="/zuqiuliansai/xijia.html" title="西甲">西甲</a>
+                            <a href="/zuqiuliansai/dejia.html" title="德甲">德甲</a>
+                            <a href="/zuqiuliansai/fajia.html" title="法甲">法甲</a>
+                            <a href="/zuqiuliansai/zhongchao.html" title="中超">中超</a>
+                            <a href="/zuqiuliansai/rizhilian.html" title="日职联">日职联</a>
+                            <a href="/zuqiuliansai/hanklian.html" title="韩K联">韩K联</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="structureB">
+  <div id="contentToMove">
+  </div>
+</div>
+    <footer id="feet">
+    <div class="container">
+        <div class="clearfix"></div>
+        <div class="panel" style="background-color: inherit;">
+            <div class="panel-heading">
+                <div class="panel-title">友情链接</div>
+            </div>
+            <div class="vdcat" style="display: flex; justify-content: center; align-items: center; margin: 5px 0;">
+                            </div>
+        </div>
+        <div>意甲直播_意甲高清视频直播无插件_意甲在线直播免费观看-24直播网 <br />欢迎来到24直播网-您的专属意甲直播平台！我们精心打造高清画质、免费在线观看的意甲直播服务，包括意甲在线高清直播、意甲直播免费观看、意甲直播视频观看无插件、意甲联赛直播，无需任何插件，即可轻松畅享每一场意甲赛事的激情对决。无论您身在何处，只要有网络连接，就能随时掌握意甲联赛的最新动态，不错过任何一场精彩的意甲比赛，让您沉浸在足球的狂欢之中！</div>
+        <p>24直播网所有赛事直播信号均由用户收集或从搜索引擎搜索整理获得，所有内容均来自互联网，我们自身不提供任何直播信号和视频内容，如有侵犯您的权益请联系我们，我们会第一时间处理。</p>
+        <p><a href="/sitemap.xml" target="_blank">网站地图</a> </p>
+    </div>
+</footer>
+<div class="zc_right_fixed">
+    <a href="/#logo" target="_self" class="top">回到顶部</a>
+</div>
+<script>
+    // 生成随机字符串的函数
+    function generateRandomString(length) {
+        const characters = 'abcdefghijklmnopqrstuvwxyz0123456789';
+        let result = '';
+        for (let i = 0; i < length; i++) {
+            result += characters.charAt(Math.floor(Math.random() * characters.length));
+        }
+        return result;
+    }
+    // 为所有 div 元素添加随机字符串
+    document.querySelectorAll('div').forEach(div => {
+        const randomString = generateRandomString(3); // 生成3个字符的随机字符串
+        div.classList.add(randomString);
+    });
+</script>
+<script>
+function ECMSSetCookie(name, value, options = {}) {
+	let cookieString = encodeURIComponent(name) + "=" + encodeURIComponent(value);
+	if (options.days || options.hours || options.minutes) {
+		const expires = new Date();
+		if (options.days) expires.setDate(expires.getDate() + options.days);
+		if (options.hours) expires.setHours(expires.getHours() + options.hours);
+		if (options.minutes) expires.setMinutes(expires.getMinutes() + options.minutes);
+		cookieString += "; expires=" + expires.toUTCString();
+	}
+	if (options.path) cookieString += "; path="+options.path;
+	if (options.domain) cookieString += "; domain="+options.domain;
+	if (options.secure) cookieString += '; secure';
+	if (options.sameSite) cookieString += "; samesite="+options.sameSite;
+	document.cookie = cookieString;
+}
+
+function page_access(e, j=0) {
+    if (e.preventDefault) {
+        e.preventDefault();
+    } else {
+        e.returnValue = false; // 兼容IE
+    }
+    if (e.stopPropagation) {
+        e.stopPropagation();
+    } else {
+        e.cancelBubble = true; // 兼容IE
+    }
+	if (j===1) {
+		var xhr = new XMLHttpRequest();
+		xhr.open('GET', '/statistic/zhiboclick', true);
+		xhr.responseType = 'json';
+		xhr.send();
+	}
+    // 获取元素
+    const element = e.currentTarget || e.target;
+    // 获取URL并跳转
+    const url = element.getAttribute('page-data');
+    if (url) {
+        window.location.href = url;
+    }
+    return false;
+}
+
+document.querySelectorAll('.liver_open_url').forEach(item => {
+    item.addEventListener('click', function(e) {
+	    // e.preventDefault();
+		// e.stopPropagation();
+        const url = this.getAttribute('title');
+		ECMSSetCookie('vlu', url);
+		const CTM = Math.floor(new Date().getTime()/1000);  
+		const API_HOST = window.location.host;
+		const API_PATH = url;
+		const REFERRER = window.location.href;
+		const UA = navigator.userAgent;
+		
+        if (url) {
+			if(url.indexOf('statistic/zhiboclick?d=')>0) {
+				var xhr = new XMLHttpRequest();
+				xhr.open('GET', '/statistic/zhiboclick', true);
+				xhr.responseType = 'json';
+				xhr.send();
+			}
+            //window.open(url, '_self'); 
+			window.open(url, '_blank'); 
+        }
+    });
+});
+</script><script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?138fb35429630b47de987797be2148e3";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="text/javascript" src="/static/js/jquery.lazyload.js"></script>
+
+    <script>
+        $(function() {
+            $('#match_filter span.tab_d').on('click', function() {
+                $(this).addClass('current').siblings().removeClass('current');
+                var datatype = $(this).data('type');
+                if (datatype == "0") {
+                    $('#match_wrapper li.match_item').css("display", "block");
+                } else if (datatype == 3) {
+                    $('#match_wrapper li.match_item').hide();
+                    $("#match_wrapper li.match_item[data-Competitionid='1']").css("display", "block");
+                } else {
+                    $('#match_wrapper li.match_item').hide();
+                    $('#match_wrapper li.match_item[data-type="' + datatype + '"]').css("display", "block");
+                }
+            })
+        })
+    </script>
+
+</body>
+
+</html>

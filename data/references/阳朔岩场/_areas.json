@@ -1,0 +1,98 @@
+[
+ {
+  "cn": "遇龙河地区",
+  "en": "YuLong River",
+  "id": "3215903541",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/3215903541",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "cn": "白沙地区",
+  "en": "BaiSha",
+  "id": "9030642591",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/9030642591",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "cn": "瑞士墙-酒瓶山地区",
+  "en": "Corridor Entrance",
+  "id": "3215911299",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/3215911299",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "cn": "大榕树-同门山地区",
+  "en": "JinBao Confluence",
+  "id": "3215938428",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/3215938428",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "cn": "高田镇（月亮山-雷劈山）",
+  "en": "GaoTian",
+  "id": "3215943306",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/3215943306",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "cn": "太空站地区",
+  "en": "Space Buttress Crags",
+  "id": "3215950074",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/3215950074",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "cn": "田家河",
+  "en": "TianJia River",
+  "id": "3215956269",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/3215956269",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "cn": "白山地区",
+  "en": "White Mountain Crags",
+  "id": "3215962353",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/3215962353",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "cn": "思龙地区",
+  "en": "SiLong Crags",
+  "id": "3215967837",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/3215967837",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "cn": "福利镇",
+  "en": "FuLi",
+  "id": "607082343",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/607082343",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "cn": "葡萄镇",
+  "en": "PuTao",
+  "id": "3215973288",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/3215973288",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "cn": "兴坪镇",
+  "en": "XingPing",
+  "id": "2203163067",
+  "url": "https://www.thecrag.com/zh_hans/climbing/china/yangshuo/area/2203163067",
+  "ok": false,
+  "err": "HTTPError: HTTP Error 403: Forbidden"
+ }
+]

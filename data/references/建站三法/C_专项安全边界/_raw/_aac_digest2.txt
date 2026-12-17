@@ -1,0 +1,263 @@
+### 13195701301 | Washington, Mt. Rainier National Park (1)
+  climb= pub=1957 hits={}
+
+### 13195802502 | Washington—Mt. Daniel—Salmon La Sac Area
+  climb= pub=1958 hits={"abrasion": 2}
+
+### 13196002101 | Montana, Delmo Lake, Granite Batholith
+  climb= pub=1960 hits={"abrasion": 2}
+
+### 13196201601 | Idaho, Sawtooth Range, Mt. Heyburn
+  climb= pub=1962 hits={"saw": 3, "abrasion": 2}
+  STRONG=saw
+
+### 13197802804 | Fall on Rock, Snakes – New York, Shawangunks
+  climb= pub=1978 hits={"saw": 2}
+  STRONG=saw
+
+### 13198300802 | Falling Rock, Fall on Rock — Alberta, Rock Mountains, Cascade Mountain
+  climb= pub=1983 hits={"abrasion": 2}
+
+### 13198403702 | Falls on Rock, Inadequate Protection Placements, Failure of Nuts, Belay Failure, Colorado, Boulder and Eldorado Springs Canyons
+  climb= pub=1984 hits={"abrasion": 2}
+
+### 13198404702 | Fall on Rock, Failure of Nut and Piton, Washington, Mount Garfield
+  climb= pub=1984 hits={"top-rope": 1, "saw": 10}
+  STRONG=saw
+
+### 13198503400 | Inadequate Equipment, Fall on Snow, Acute Mountain Sickness —&#160;Alaska, Mount McKinley
+  climb= pub=1985 hits={}
+
+### 13198506803 | Fall into Crevasse — Washington, Mount Rainier
+  climb= pub=1985 hits={"abrasion": 3}
+
+### 13198603902 | Loss of Control—Voluntary Glissade, Inexperience, Inadequate Equipment, Colorado, Rocky Mountain National Park
+  climb= pub=1986 hits={}
+
+### 13198708000 | Fall on Rock, Top-Rope Anchor Pulled Out, Wyoming, Blacktail Butte
+  climb= pub=1987 hits={"top-rope": 4, "top-rope anchor": 4}
+  STRONG=top-rope anchor
+    > AAC Publications - Fall on Rock, Top-Rope Anchor Pulled Out, Wyoming, Blacktail Butte Home The AAJ Accidents Buy the Books Support Us Login Donate Sharp End Podcast Check out the monthly Sharp End podcast, based on Accidents in North American Climbing and hosted by Ashley Saupe Fall on Rock, Top-Rope Anchor Pulled Out, Wyoming, Blacktail Butte Publication Year: 1987.
+    > FALL ON ROCK, TOP-ROPE ANCHOR PULLED OUT Wyoming, Blacktail Butte On July 5, 1986, Chuck Blackwell (27) was attempting a 5.11 move on Blacktail Butte when he fell about a meter.
+    > (Source: Joel Ellis, Ranger, Grand Teton National Park) Analysis I investigated the top-rope anchor that failed on July 5, 1986, at Blacktail Butte that resulted in the injury of Chuck Blackwell.
+
+### 13198708200 | Fall on Ice, Placed Inadequate Protection, Wyoming, Tetons
+  climb= pub=1987 hits={}
+
+### 13198800702 | Loss of Control—Voluntary Glissade, Alberta, Rocky Mountains, Mount Lefroy
+  climb= pub=1988 hits={"abrasion": 3}
+
+### 13198806801 | Fall on Rock, Inadequate Equipment, Inexperience, Wyoming, Tetons
+  climb= pub=1988 hits={"abrasion": 2}
+
+### 13198907800 | Fall into Crevasse—Proceeded by Other Incidents, Washington, Glacier Peak
+  climb= pub=1989 hits={}
+
+### 13199002800 | Weather, Inadequate Protection—Tent vs. Snow Cave, and Clothing, Alaska, Mount McKinley
+  climb= pub=1990 hits={}
+
+### 13199003002 | Falling Rock, "Sled Ride" Down Snow, Climbing Alone, Distraction, California, Mount Shasta
+  climb= pub=1990 hits={}
+
+### 13199807100 | Fall on Rock, Climbing Unroped, Inadequate Equipment — Hiking Boots — and No Hard Hat, West Virginia, River Rocks
+  climb= pub=1998 hits={"abrasion": 2}
+
+### 13200101900 | Falling Rock, Handhold Failed, Quebec, Mont Gros Bras
+  climb= pub=2001 hits={}
+
+### 13200106101 | Fall on Rock, Inadequate Anchor on Top Rope Set Up
+  climb=N/A pub=2001 hits={"top rope": 2}
+
+### 13200208102 | Fall on Rock, Washington, Snowqualmie Pass, Chair Peak
+  climb= pub=2002 hits={"saw": 3}
+  STRONG=saw
+
+### 13200605700 | Rappel Error—Failure to Check Anchor, Inadequate Protection, North Carolina, Shiprock, Hindu Kush
+  climb= pub=2006 hits={"saw": 1, "lowering": 1}
+  STRONG=saw
+
+### 13200706000 | Fall on Rock, Protection Unclipped, Inadequate Protection
+  climb=2006 pub=2007 hits={"quickdraw": 5, "locking carabiner": 2, "unclipped": 3}
+
+### 13201108200 | Belay and Tie-In Error, Fall on Rock, No Hard Hat, Utah, Big Cottonwood Canyon, Dogwood Crag
+  climb= pub=2011 hits={"locking carabiner": 2, "lowering": 1}
+
+### 13201203600 | Falling Rock — Pulled Flake Off, Fall on Rock, Off-Route, Haste, California, Yosemite Valley, Half Dome
+  climb= pub=2012 hits={"saw": 3}
+  STRONG=saw
+
+### 13201212427 | Know the Ropes: Lowering
+  climb=N/A pub=2013 hits={"top-rope": 2, "master point": 3, "clove hitch": 1, "quickdraw": 3, "locking carabiner": 12, "lowering": 41}
+  STRONG=master point,clove hitch
+    > In some terrain this requires extending the anchor’s master point.
+    > In this situation I like to be tied directly into the climbing rope and use a clove hitch to attach myself to a bottom anchor.
+    > A) Belay/rappel device with locking carabiner clipped to master point.
+    > A) Belay/rappel device with locking carabiner clipped to master point.
+
+### 13201213050 | Fall on Rock, Carabiner Unclipped From Bolt
+  climb=2013 pub=2014 hits={"top-rope": 1, "quickdraw": 8, "locking carabiner": 2, "cross-load": 1, "unclipped": 7}
+  STRONG=cross-load
+    > It can be challenging to predict fall lines when going over roofs, and having lockers on the bolts helps prevent odd cross-loading or unclipping incidents.” ) Share this article Media Gallery Caption The lower carabiner on this quickdraw is oriented correctly, gate facing away from the direction of travel.
+
+### 13201213374 | Fall on Rock – Inadequate Protection, Top-Roping Error
+  climb=2014 pub=2015 hits={"top-rope": 4, "quickdraw": 4, "directional": 6}
+
+### 13201213403 | Inadequate Belay
+  climb=2014 pub=2015 hits={"quickdraw": 1, "locking carabiner": 1, "cross-load": 4, "lowering": 1}
+  STRONG=cross-load
+    > The William is a sturdy screw-gate biner with a nice wide gate, but it sometimes slips into a cross-loaded position, which is what happened this time.
+    > On my way home I stopped at REI and bought a BD Gridlock biner, which won’t easily slip into a cross-loaded position.
+    > However, neither of these techniques will prevent cross-loading, which can direct the forces of a fall onto the weakest parts of the carabiner.
+    > Several models of locking belay carabiners are designed specifically to prevent cross-loading.
+
+### 13201213455 | Know The Ropes: Protection
+  climb=2014 pub=2015 hits={"quickdraw": 38, "abrasion": 2, "locking carabiner": 2, "unclipped": 3, "directional": 1}
+
+### 13201213756 | Rockfall – Anchor Chopped
+  climb=2015 pub=2016 hits={"master point": 5, "clove-hitched": 1}
+  STRONG=master point,clove-hitched
+    > Dec and Smallen were both attached to the anchor with the rope, clove-hitched to the master point of an 8mm Dyneema sling that was clipped to the two-bolt anchor and extension-limited with an overhand knot.
+    > Dec looked up to see that the rockfall had completely severed one leg of the anchor sling, and both climbers were now hanging from the master point with the intact leg of the sling clipped to the other anchor bolt.
+    > ANALYSIS Anchor construction and connection is often debated, but in this scenario there is no question that clipping the master point of a redundant anchor, which would not extend, saved two lives.
+    > Building a master point with independent, extension- limited arms of the sling likely saved the climbers’ lives.
+    > Building a master point with independent, extension- limited arms of the sling likely saved the climbers’ lives.
+
+### 13201214007 | Fall on Rock – Anchor Knot Failure
+  climb=2015 pub=2016 hits={"top-rope": 1, "master point": 5, "locking carabiner": 1}
+  STRONG=master point
+    > At this point, the climber stated, he felt the knot at the master point slip, hold for a second, and then he started to fall.
+    > The evidence shows that the climber attempted to tie a BHK (Big Honking Knot) for a master point.
+    > Tied correctly, this overhand knot creates two bights of webbing or rope to provide redundant material at the master point.
+    > (Source: Karsten Delap, Fox Mountain Guides.) Share this article Media Gallery Caption Correctly tied BHK, with extra “ear” of webbing (lower loop in photo) clipped to the master point for safekeeping.
+    > Karsten Delap Previous Next Caption Correctly tied BHK, with extra “ear” of webbing (lower loop in photo) clipped to the master point for safekeeping.
+
+### 13201214178 | Know the Ropes: Belaying
+  climb=N/A pub=2016 hits={"top-rope": 9, "cross-load": 1, "lowering": 4}
+  STRONG=cross-load
+    > When the climber moves quickly and proficiently, a strict adherence to this technique often causes the belay setup to collapse, which could allow the belay carabiner to cross-load.
+
+### 13201214349 | Dropped Haul Bag Breaks Climber's Arm
+  climb=2016 pub=2017 hits={"master point": 1, "masterpoint": 4, "locking carabiner": 8, "opposed": 1, "unclipped": 4}
+  STRONG=master point,masterpoint
+    > These were each clipped separately to a locking carabiner (the masterpoint) that was holding his rappel device.
+    > To carry the haul bag, Jeff had clipped another locking carabiner to the master point, clipped a sling to this, and clipped the sling to the haul bag.
+    > He clipped a second sling from the haul bag directly to the same locker that was clipped to the masterpoint.
+    > When the bag released from the ledge, it somehow unclipped from the masterpoint and dropped.
+    > This would mean the failure point was at the locking carabiner clipped into the masterpoint.
+
+### 13201214369 | Fatal Falls on Unusually Icy Peak
+  climb=2016 pub=2017 hits={"saw": 1}
+  STRONG=saw
+
+### 13201215179 | Fall On Rock – Huge Loose Block
+  climb=2018 pub=2019 hits={"top-rope": 1}
+
+### 13201215188 | Near Miss – Unclipped from Anchor
+  climb=2018 pub=2019 hits={"master point": 2, "clove-hitched": 1, "unclipped": 2}
+  STRONG=master point,clove-hitched
+    > The leader arrived at the bolted rappel station, clove-hitched himself to the ring anchors using the half ropes and two carabiners, and built a master point by tying an overhand onto the two strands of rope.
+    > (Source: Anonymous report from the leader.) ANALYSIS The leader’s analysis of the incident: “This happened because I deviated from my usual pattern of climbing and untied out of habit&hellip;not noticing that the rope was acting as my personal anchor.” Another member of the party noted that, for himself, “even when he builds the master point with the rope, he prefers to not anchor himself with the rope, because making sure you don’t unanchor yourself is one more thing to worry about when you’re setting up rappels and lowers.” Good habits are important, and it can be helpful to rely on the same proven and well-understood anchoring system.
+
+### 13201215646 | Ground Fall – Failed to Clip Second Bolt
+  climb=2019 pub=2020 hits={"quickdraw": 2, "lowering": 1}
+
+### 13201215662 | Loose Rock, Ledge Fall – Failure to Test Holds
+  climb=2019 pub=2020 hits={"abrasion": 2}
+
+### 13201215667 | Rappel Error – Uneven Ropes, Haste, No Stopper Knots
+  climb=2019 pub=2020 hits={"top-rope": 3, "master point": 2, "saw": 1, "abrasion": 1, "unclipped": 1}
+  STRONG=master point,saw
+    > I clipped a bight into the master point and tossed off the rope.
+    > ANALYSIS The most obvious way to prevent this accident would have been making sure the rope was placed into the anchor's master point exactly at the middle.
+
+### 13201215676 | Top-Rope Solo System Failure
+  climb=2019 pub=2020 hits={"top-rope": 4, "saw": 1, "unclipped": 1}
+  STRONG=saw
+
+### 13201215859 | Multiple Avalanches — Poor Position, Rope Cut, Anchor Tether Failure
+  climb=2020 pub=2021 hits={"masterpoint": 4, "saw": 4, "locking carabiner": 6, "unclipped": 1}
+  STRONG=masterpoint,saw
+    > He bounce-tested the anchor and then set up their brand-new 7.8mm ropes for a rappel, with the pink rope threaded through the masterpoint and tied to the green rope with a single offset overhand and a single overhand "backup." Fallon pre-rigged her device on the rappel ropes but did not install a friction-hitch backup.
+    > Fallon remained clipped to the cord masterpoint with a locking carabiner as Simon began to rappel, using an Edelrid Giga Jul.
+    > The nut was firmly locked in place, with that leg of the anchor cord and the masterpoint still in good condition; the cord that I had tied off on the piton had been cut.
+    > The only conclusion we can draw is that the screw-gate locker with which Fallon clipped her tether to the masterpoint must have jiggled to the unlocked position during the first avalanche.
+
+### 13201216241 | Top-Rope Soloing Fall — Device Unclipped from Rope
+  climb=2021 pub=2022 hits={"top-rope": 6, "locking carabiner": 1, "cross-load": 1, "unclipped": 2, "directional": 1}
+  STRONG=cross-load
+    > For a self-belay, he switched to a Petzl Shunt attached to his harness' belay loop with a locking, anti-cross-loading carabiner.
+
+### 13201216247 | Fatal Rockfall — Possible Wildlife Origin
+  climb=2021 pub=2022 hits={"saw": 3}
+  STRONG=saw
+
+### 13201216275 | Fall on Rock — Inexperience
+  climb=2021 pub=2022 hits={"saw": 1}
+  STRONG=saw
+
+### 13201216286 | Top-Rope Soloing — Device Unclipped from Rope
+  climb=2021 pub=2022 hits={"top-rope": 2, "unclipped": 2}
+
+### 13201216604 | RAPPEL FATALITY—Top-Rope Soloing
+  climb=2022 pub=2023 hits={"top-rope": 9, "locking carabiner": 2}
+
+### 13201216657 | FALL ON MIXED TERRAIN — Severed Rope
+  climb=2022 pub=2023 hits={"saw": 3}
+  STRONG=saw
+
+### 13201216666 | FALL ON ROCK — Crowding, Inadequate Belay
+  climb=2022 pub=2023 hits={"master point": 2, "quickdraw": 1, "lowering": 1}
+  STRONG=master point
+    > "The leader of the party of five arrived [at my belay] immediately after my wife and built his master point over the top of my anchor.
+    > As the other party had their anchor set up over top of ours it was a bit challenging to stay connected to the anchor while rigging the rappel and removing our master point.
+
+### 13201216968 | Essentials — Mussy Hooks: Be a Pro, Keep it Low
+  climb=2023 pub=2024 hits={"top-rope": 2, "masterpoint": 2}
+  STRONG=masterpoint
+    > For those using mussy hooks in a top-rope setting, the recommended practice is to establish an anchor with a masterpoint below the plane of the hooks.
+    > If the climber cannot unweight the rope from the temporary anchor, a PAS (personal anchor system) can be attached to the masterpoint of that anchor to hold the weight of the climber while they transfer the rope to the hooks.
+
+### 13201216975 | Leader Fall — Inadequate Protection
+  climb=2023 pub=2024 hits={"saw": 3, "abrasion": 1}
+  STRONG=saw
+
+### 13201216980 | Top-Rope Solor Fall — Device Jammed by Sling
+  climb=2023 pub=2024 hits={"top-rope": 4, "clove-hitched": 1}
+  STRONG=clove-hitched
+
+### 13201216981 | Fall on Rock — Communication Error, Taken Off Belay
+  climb=2023 pub=2024 hits={"top-rope": 4, "two bolts": 1, "lowering": 3}
+    > The anchor was a quad sling on two bolts.
+
+### 13201216995 | Unroped Fall — Loose Rock
+  climb=2023 pub=2024 hits={"saw": 4}
+  STRONG=saw
+
+### 13201217001 | Fall on Rock — Quickdraw Unclipped from Bolt Hanger
+  climb=2023 pub=2024 hits={"quickdraw": 8, "unclipped": 2}
+
+### 13201217004 | Fall on Rock — Probably Cross-Loaded Carabiner
+  climb=2023 pub=2024 hits={"quickdraw": 5, "cross-load": 2}
+  STRONG=cross-load
+    > AAC Publications - Fall on Rock — Probably Cross-Loaded Carabiner Home The AAJ Accidents Buy the Books Support Us Login Donate Sharp End Podcast Check out the monthly Sharp End podcast, based on Accidents in North American Climbing and hosted by Ashley Saupe Fall on Rock — Probably Cross-Loaded Carabiner Kentucky, Red River Gorge, Bald Rock Recreational Preserve Author: Climber 1.
+
+### 13201217092 | Fall on Rock — Quickdraw Unclipped From Bolt Hanger
+  climb=2023 pub=2024 hits={"quickdraw": 10, "locking carabiner": 1, "unclipped": 5}
+
+### 13201217271 | Rappel Failure — Munter Hitch Unscrewed a Locking Carabiner
+  climb=2024 pub=2025 hits={"saw": 1, "locking carabiner": 7, "unclipped": 2}
+  STRONG=saw
+
+### 13201217276 | Short Fall to Ground — Rope Severed by Rock Edge
+  climb=2024 pub=2025 hits={"saw": 5, "abrasion": 1}
+  STRONG=saw
+
+### 13201217349 | Stranded — Unable to Climb Out of Canyon
+  climb=2024 pub=2025 hits={"top-rope": 5, "lowering": 1}
+
+### 13201217354 | Exposure Fatalities
+  climb=2024 pub=2025 hits={"saw": 3}
+  STRONG=saw
+
+### 13201217656 | Zipper Fall — Broken Carabiner, Ground Fall
+  climb=2025 pub=2026 hits={"locking carabiner": 2, "unclipped": 4}

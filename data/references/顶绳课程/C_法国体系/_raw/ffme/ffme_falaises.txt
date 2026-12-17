@@ -1,0 +1,350 @@
+SOURCE_URL: https://www.ffme.fr/escalade/site-naturel/les-falaises-et-sites-naturels/
+FINAL_URL: https://www.ffme.fr/escalade/site-naturel/les-falaises-et-sites-naturels/
+HTTP_STATUS: 200
+FETCHED: 2026-10-14
+=====
+Sites naturels d'escalade - FFME
+Escalade
+Ski-alpinisme
+Montagne/canyon
+Loisir et stages
+FFME
+Emploi / Formation
+Partenaires
+Médias
+Mes Espaces
+Menu
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation compétitions escalade
+Equipe de France d’escalade
+Roc aventure programme
+Sites naturels
+Sites naturels d’escalade
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+Assistance à Maîtrise d’Ouvrage
+P’tits grimpeurs
+Stages
+Fiches techniques
+Ski-alpinisme
+Montagne / Canyon
+Loisir et stages
+FFME
+Fédération
+Présentation
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Santé
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Contact
+Formation
+Organisation
+Présentation de l’organisme de formation de la FFME
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires emploi
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Partenaires
+Médias
+FFME.SHOP
+Le Centre de Formation par Apprentissage (CFA)
+Présentation
+Se développer
+Compétitions et haut niveau
+Escalade
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Ski-Alpinisme
+Accueil
+Présentation
+Compétition
+Calendrier national
+Résultats
+Coupe de France
+Organiser
+Officiels
+Les équipes jeunes
+Textes et règlements
+Equipe de France
+Stages
+Fiches techniques
+Montagne/Canyon
+Accueil
+Alpinisme
+Equipes nationales
+Expéditions
+Stages
+Fiches techniques
+Canyon
+Pratiquer
+Canyon attitude
+CCI
+Stages
+Sites de pratique
+Fiches techniques et normes
+La Commission nationale canyonisme
+Randonnée montagne
+Raquette à neige
+Ski de randonnée
+FFME
+La fédération
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Fiches médicales
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations / Prestation de service
+FFME.SHOP
+Mes Espaces
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Formation
+Organisation
+Présentation de l’organisme de formation
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Médias
+Presse
+Chiffres clefs
+Photos
+Loisir et stages
+Présentation
+Promouvoir les activités
+Agenda loisir
+Stages montagne et escalade
+Sites naturels d’escalade
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Se licencier
+FFME.SHOP Pratiquer
+Sites Naturels d'Escalade
+La FFME est impliquée depuis sa création dans le développement de l’escalade outdoor. Cette volonté politique s’articule autour de trois grands axes pilotés par la Direction Technique Nationale et mis en œuvre sur le terrain par les comités territoriaux :
+La promotion et le développement de l’escalade en sites naturels
+L’entretien des sites
+La formation
+La promotion et le développement de l'escalade en sites naturels
+Cette volonté politique s’appuie sur l’expertise des différents Comités Territoriaux de la FFME et sur une équipe de cadres au sein de la Direction Technique Nationale.
+L’annuaire des sites
+C’est une une base de données référençant tous (ou quasi ! ) les Sites Naturels d’Escalade de France. On y trouve le classement du site, les informations pratiques (localisation, style, niveau des voies, lien vers un éventuel topo-guide…) ainsi que les éventuelles recommandations ou restrictions d’usage.
+Accéder à l’annuaire des sites
+L’accès aux sites et les procédures contractuelles
+Il s’agit d’œuvrer pour un accès libre et gratuit aux Sites Naturels d’Escalade, pour l’ensemble des grimpeurs, en favorisant un partage des responsabilités liées à la pratique de l’escalade en sites naturels.
+Pendant 30 ans, la FFME a permis l’accès à certains sites majeurs en passant des conventions d’usages avec les propriétaires de falaises. Ainsi, plus de 800 conventions ont été signées. Un tel niveau de conventionnement par une fédération est unique dans le paysage des sports de nature.
+L’évolution de notre contexte juridique a pourtant amené ce système à ses limites. L’apparition de la notion de « responsabilité sans faute » dans les jugements a effectivement reporté sur la FFME de nombreuses responsabilités et un risque assurantiel qu’elle ne peut plus assumer seule…
+Soucieuse de trouver une alternative viable, la FFME encourage désormais le partage des responsabilités : les collectivités assurent la garde et l’ouverture du site au public, les grimpeurs assument les conséquences de leurs actes, et la FFME peut apporter son expertise pour l’aménagement d’un site, voir assurer le suivi de ce dernier.
+L'entretien des sites
+L’enjeu est pour la FFME que les sites les plus intéressants soient le mieux entretenus possible : avec des équipements et un suivi de qualité.
+Les réseaux d’alerte
+Toute personne rencontrant un problème sur un site d’escalade (défaut d’équipement, bloc instable…) a la possibilité d’alerter le gestionnaire du site.
+Ce signalement permettra au gestionnaire de prendre connaissance du problème et d’y remédier dans les meilleurs délais.
+Pour émettre une alerte, 2 entrées :
+via le site du ministère des sports « suricate ».
+via l’annuaire des sites , en se rendant sur la page du site concerné.
+Les documents de référence
+Norme de classement des voies et des sites naturels d’escalade
+Norme d’équipement des voies et des sites naturels d’escalade
+La charte de l’équipeur
+Le Manuel technique « équipement des SNE »
+Le Guide pour le contrôle et l’entretien d’un site naturel d’escalade (actuellement en réédition)
+Le nom des voies, pas du goût des autres !
+La « bourse SNE »
+La « bourse SNE » est une enveloppe destinée à soutenir les Comités dans leur effort de remise aux normes des Sites Sportifs.
+Plus d’information ici
+La formation
+Qu’il s’agisse de pratique sportive ou d’entretien des sites, la formation de l’encadrement, des intervenants ou des pratiquants est une garantie pour un développement sain de l’activité : tant du point de vue qualitatif que sécuritaire :
+La formation du pratiquant
+Les Fiches Techniques de sécurité
+Les passeports
+Les brevets fédéraux
+Les Qualifications professionnelles
+Accompagnement des comités territoriaux sur la gestion des SNE
+Les référents nationaux
+Pour accompagner au mieux les comités dans la gestion des Sites Naturels d’Escalade, un référent de la Direction Technique Nationale est identifié pour chaque Ligue, et se tient à la disposition des Comités de cette zone géographique.
+Afin d’accompagner au mieux les comités territoriaux dans le transfert de la garde des SNE encore sous convention FFME, la fédération réorganise le département SNE et renforce jusqu’en décembre 2022 son staff de conseillers techniques.
+Le périmètre SNE intègre le département Activités et s’organise maintenant ainsi :
+Nicolas Bonnet
+Accompagnement des CT
+Bourgogne Franche Comté, Grand-Est, Bretagne et Provence-Alpes-Côte-d’Azur (et de façon provisoire : Haut de France, Normandie et Corse).
+Cédric Cruaud
+Accompagnement des CT
+Auvergne-Rhône-Alpes (et de façon provisoire : Occitanie et départements d’Ourte-mer).
+Pierre-Adrien Calbo
+Accompagnement des CT
+Nouvelle-Aquitaine, Pays de la Loire, Centre-Val-de-Loire et Île-de-France.
+Contacter le service Sites naturels d’escalade
+SNE
+Nom et prénom
+E-mail
+Sujet
+Destinataire
+Nicolas Bonnet Cédric Cruaud Pierre-Adrien Calbo
+Message
+Téléversement de fichier
+Déposer un fichier ici ou cliquer pour télécharger
+Choisir un fichier
+Taille de fichier maximale : 2.1MB
+Consentement
+En soumettant ce formulaire, j’accepte que mes données soient utilisées dans le but d’être recontacté.
+Voir notre Politique de confidentialité
+Envoyer
+If you are human, leave this field blank.
+Fiches
+Page
+sécurité
+Fiches
+techniques
+Fiches
+santé
+Actus
+08/10/2026
+Bourse SNE
+Bourse SNE 2026 – Candidature jusqu’au 10 novembre 2026
+05/10/2026
+Coupe d'Europe de vitesse jeunes et sénior
+Festival français à Leipzig ce week-end !
+02/10/2026
+Actualités
+Retour vidéo sur le premier rassemblement des équipeurs Occitans
+02/10/2026
+Coupe d'Europe vitesse
+Place à la coupe d’Europe de vitesse à Leipzig
+02/10/2026
+Actualités
+Séminaire des officiels à Valence
+Voir + d'actus
+Grande voix
+Réseaux sociaux
+Vidéos
+Voir + de vidéos
+www.ffme.fr est un site de la fédération française de la montagne et de l'escalade
+© 2019 - FFME 2019 - reproduction interdite - Mentions légales - Crédits - Politique de confidentialité - Nous contacter

@@ -1,0 +1,146 @@
+﻿CAT_OK https://www.petzl.com/fr/fr/sport/conseils-techniques/escalade-en-salle-et-en-falaise links=181
+CAT_OK https://www.petzl.com/fr/fr/sport/conseils-techniques/escalade-en-salle-et-en-falaise/les-basiques links=179
+CAT_OK https://www.petzl.com/fr/fr/sport/conseils-techniques/escalade-en-salle-et-en-falaise/techniques-dexperts links=155
+CAT_OK https://www.petzl.com/fr/fr/sport/conseils-techniques/escalade-en-salle-et-en-falaise/choix-materiel links=173
+CAT_OK https://www.petzl.com/fr/fr/sport/conseils-techniques/escalade-en-salle-et-en-falaise/performance-et-information-produits links=179
+CAT_OK https://www.petzl.com/fr/fr/sport/conseils-techniques/escalade-en-grande-voie links=181
+CAT_OK https://www.petzl.com/fr/fr/sport/conseils-techniques/escalade-en-grande-voie/les-basiques links=182
+CAT_OK https://www.petzl.com/fr/fr/sport/conseils-techniques/escalade-en-grande-voie/techniques-dexperts links=180
+CAT_OK https://www.petzl.com/fr/fr/sport/conseils-techniques/escalade-en-grande-voie/choix-materiel links=176
+CAT_OK https://www.petzl.com/fr/fr/sport/conseils-techniques/escalade-en-grande-voie/secours links=149
+CAT_OK https://www.petzl.com/fr/fr/sport/conseils-techniques/alpinisme/les-basiques links=183
+CAT_OK https://www.petzl.com/fr/fr/sport/activites/escalade/escalade-falaise links=139
+CAT_OK https://www.petzl.com/fr/fr/sport/activites/escalade/escalade-grande-voie links=136
+=========== UNIQUE ARTICLE LINKS ===========
+/fr/fr/sport/conseils-techniques/alpinisme
+/fr/fr/sport/conseils-techniques/alpinisme/choix-materiel
+/fr/fr/sport/conseils-techniques/alpinisme/les-basiques
+/fr/fr/sport/conseils-techniques/alpinisme/performance-et-information-produits
+/fr/fr/sport/conseils-techniques/alpinisme/secours
+/fr/fr/sport/conseils-techniques/canyoning
+/fr/fr/sport/conseils-techniques/canyoning/choix-materiel
+/fr/fr/sport/conseils-techniques/canyoning/les-basiques
+/fr/fr/sport/conseils-techniques/chasse-et-peche
+/fr/fr/sport/conseils-techniques/chasse-et-peche/choix-materiel
+/fr/fr/sport/conseils-techniques/chasse-et-peche/les-basiques
+/fr/fr/sport/conseils-techniques/chasse-et-peche/performance-et-information-produits
+/fr/fr/sport/conseils-techniques/choix-materiel/choix-de-mousqueton-pour-bout-de-longe-descalade-ou-de-via-ferrata/mousquetonsV2-pe08-bout-Longe-Progression_SPO_a77w0000000GmvcAAC.html
+/fr/fr/sport/conseils-techniques/choix-materiel/choix-de-mousqueton-pour-connecter-un-grigri-ou-neox-au-harnais/mousquetonsV2-pe05-connection-GRIGRI_SPO_a77w0000000GmvNAAS.html
+/fr/fr/sport/conseils-techniques/choix-materiel/choix-de-mousquetons-pour-connecter-au-harnais-huit-rack.../mousquetonsV2-pe16-HUIT-RACK_SPO_a77w0000000GmwGAAS.html
+/fr/fr/sport/conseils-techniques/choix-materiel/choix-de-mousquetons-pour-connecter-verso-reverso-au-harnais/mousquetonsV2-pe06-connection-VERSO-REVERSO_SPO_a77w0000000GmvSAAS.html
+/fr/fr/sport/conseils-techniques/choix-materiel/choix-de-mousquetons-pour-connexion-de-corde-a-lancrage/mousquetonsV2-pe11-connexions-ancrages-relais_SPO_a77w0000000GmvrAAC.html
+/fr/fr/sport/conseils-techniques/choix-materiel/choix-de-mousquetons-pour-mouflages-et-connexion-de-poulies/mousquetonsV2-pe13-mouflages_SPO_a77w0000000Gmw1AAC.html
+/fr/fr/sport/conseils-techniques/choix-materiel/connexion-dune-corde-au-harnais/mousquetonsV2-pe19-connexion-corde-harnais_SPO_a77w0000000062FAAQ.html
+/fr/fr/sport/conseils-techniques/choix-materiel/exemples-de-sollicitations-dangereuses-des-mousquetons./mousquetonsV2-pe20-mauvais-Positionnements_SPO_a77w0000000GmwQAAS.html
+/fr/fr/sport/conseils-techniques/choix-materiel/les-differentes-formes-de-mousquetons/mousquetonsV2-pe03-formes-mousquetons_SPO_a77w0000000GmvDAAS.html
+/fr/fr/sport/conseils-techniques/choix-materiel/lessentiel-a-propos-des-mousquetons/mousquetonsV2-pe01-intro_SPO_a77w0000000GmutAAC.html
+/fr/fr/sport/conseils-techniques/choix-materiel/les-systemes-de-verrouillage-de-mousquetons/mousquetonsV2-pe02-systemes-verrouillage_SPO_a77w0000000GmuoAAC.html
+/fr/fr/sport/conseils-techniques/choix-materiel/quel-systeme-dassurage-utiliser-pour-lassurage-du-leader-sur-le-relais-en-grande-voie--/Demi-cabestan-ou-Reverso-au-relais_SPO_a77Tx000000JWtpIAG.html
+/fr/fr/sport/conseils-techniques/choix-materiel/test-de-compatibilite-des-mousquetons/mousquetonsV2-pe18-testcompatibilite_SPO_a77w0000000GmwLAAS.html
+/fr/fr/sport/conseils-techniques/escalade-en-grande-voie
+/fr/fr/sport/conseils-techniques/escalade-en-grande-voie/choix-materiel
+/fr/fr/sport/conseils-techniques/escalade-en-grande-voie/les-basiques
+/fr/fr/sport/conseils-techniques/escalade-en-grande-voie/performance-et-information-produits
+/fr/fr/sport/conseils-techniques/escalade-en-grande-voie/secours
+/fr/fr/sport/conseils-techniques/escalade-en-grande-voie/techniques-dexperts
+/fr/fr/sport/conseils-techniques/escalade-en-salle-et-en-falaise
+/fr/fr/sport/conseils-techniques/escalade-en-salle-et-en-falaise/choix-materiel
+/fr/fr/sport/conseils-techniques/escalade-en-salle-et-en-falaise/les-basiques
+/fr/fr/sport/conseils-techniques/escalade-en-salle-et-en-falaise/performance-et-information-produits
+/fr/fr/sport/conseils-techniques/escalade-en-salle-et-en-falaise/techniques-dexperts
+/fr/fr/sport/conseils-techniques/glace
+/fr/fr/sport/conseils-techniques/glace/choix-materiel
+/fr/fr/sport/conseils-techniques/glace/les-basiques
+/fr/fr/sport/conseils-techniques/glace/performance-et-information-produits
+/fr/fr/sport/conseils-techniques/les-basiques/anneau-dassurage-et-points-dencordement-ou-placer-ma-longe-mon-appareil-dassurage-et-ma-corde--/Harnais---Anneau-d-assurage-et-points-d-encordemen_SPO_a7768000000CaWCAA0.html
+/fr/fr/sport/conseils-techniques/les-basiques/approche-glaciaire-encordee-a-deux/alpinisme-approche-glaciaire_SPO_a77w0000000KynNAAS.html
+/fr/fr/sport/conseils-techniques/les-basiques/arreter-une-chute-en-escalade/Escalade-arreter-une-chute_SPO_a77w0000000GnayAAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/assurer-dynamique-au-grigri/GRIGRI---Assurer-dynamique-au-GRIGRI_SPO_a77w0000000KyxSAAS.html
+/fr/fr/sport/conseils-techniques/les-basiques/assurer-en-grande-voie-sur-corde-a-simple-avec-un-grigri/Assurer-en-grande-voie-sur-corde-a-simple-avec-un-_SPO_a775I0000004HblQAE.html
+/fr/fr/sport/conseils-techniques/les-basiques/bonnes-pratiques-pour-assurer-un-grimpeur-en-tete/Escalade---bonnes-pratiques-pour-assurer-en-tete_SPO_a77w0000000GnbNAAS.html
+/fr/fr/sport/conseils-techniques/les-basiques/bruit-normal-du-neox-lorsquon-ravale-le-mou/Bruit-normal-du-Neox_SPO_a77Tx00000002MnIAI.html
+/fr/fr/sport/conseils-techniques/les-basiques/comment-assurer-avec-neox/Neox-video-How-to_SPO_a77Tx0000003XsHIAU.html
+/fr/fr/sport/conseils-techniques/les-basiques/comment-installer-une-moulinette%E2%80%89-/Escalade-falaise-Comment-installer-une-moulinette_SPO_a77w0000000Kyn3AAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/comment-plier-sa-corde--/CORDES-pliage_SPO_a77w0000000KyweAAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/comment-regler-ses-crampons-leopard-llf-et-irvis-hybrid--/CRAMPONS-pe02-Astuce-reglage-LEOPARD-LLF-et-IRVIS-_SPO_a77w0000000062AAAQ.html
+/fr/fr/sport/conseils-techniques/les-basiques/consequences-dune-mauvaise-gestion-du-tirage-sur-une-chute/CORDES-chute-tirage_SPO_a77w0000000KywZAAS.html
+/fr/fr/sport/conseils-techniques/les-basiques/construction-du-relais-et-assurage-en-grande-voie-equipee/Relais-grande-voie_SPO_a77Tx000000E3MEIA0.html
+/fr/fr/sport/conseils-techniques/les-basiques/corde-trop-courte-attention-danger--/CORDES-Corde-trop-courte---attention-danger--_SPO_a77w0000000PCKGAA4.html
+/fr/fr/sport/conseils-techniques/les-basiques/descendre-en-grande-voie-sur-corde-a-simple/Descendre-en-grande-voie-sur-corde-a-simple_SPO_a775I000000L1ZfQAK.html
+/fr/fr/sport/conseils-techniques/les-basiques/descendre-en-rappel/escalade-grde-voie-rappel_SPO_a77w0000000KypxAAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/descente-en-rappel-sur-cordelette-rad-line/RADsystem-pe05-descente-rappel-JIVE_SPO_a77w0000000PC6hAAG.html
+/fr/fr/sport/conseils-techniques/les-basiques/force-de-choc-et-facteur-de-chute---theorie/CORDES-chute-theorie_SPO_a77w0000000KywUAAS.html
+/fr/fr/sport/conseils-techniques/les-basiques/franchir-une-rimaye-pendant-une-course-de-neige/Franchir-une-rimaye-pendant-une-course-de-neige_SPO_a77w0000000PB9OAAW.html
+/fr/fr/sport/conseils-techniques/les-basiques/gestuelle-dassurage-avaler-le-mou/Escalade---Gestuelle-d-assurage-donner-du-mou_SPO_a771r000000XcTXAA0.html
+/fr/fr/sport/conseils-techniques/les-basiques/gestuelle-universelle-pour-bien-utiliser-un-appareil-dassurage/Escalade-Assurage-gestuelle-universelle_SPO_a77w0000000GnbSAAS.html
+/fr/fr/sport/conseils-techniques/les-basiques/grimper-en-reversible/escalade-grde-voie-grimpe-reversible_SPO_a77w0000000KypsAAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/lencordement-avec-un-noeud-en-huit/Escalade--Noeud-en-huit_SPO_a77w0000000CcBIAA0.html
+/fr/fr/sport/conseils-techniques/les-basiques/noeud-de-jonction-pour-brins-de-corde-de-rappel/Noeud-de-jonction_SPO_a7768000000CaWHAA0.html
+/fr/fr/sport/conseils-techniques/les-basiques/noeuds/Noeuds_SPO_a77w0000000GnbmAAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/noeuds-autobloquants/Noeuds-autobloquants_SPO_a77w0000000GnbrAAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/parer-et-assurer-en-debut-de-voie/Escalade-parer-en-debut-de-voie_SPO_a77w0000000GnbDAAS.html
+/fr/fr/sport/conseils-techniques/les-basiques/partner-check/PARTNER-CHECK_SPO_a77w0000000PBmDAAW.html
+/fr/fr/sport/conseils-techniques/les-basiques/position-mains-libres-avec-grigri-grigri-et-neox/GRIGRI---Cle-de-blocage-du-GRIGRI-pour-arret-mains_SPO_a77w0000000KyxcAAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/positionnement-de-la-degaine-et-clippage-de-la-corde/Escalade-falaise-Positionnement-de-la-de%CC%81gaine-et-_SPO_a77w0000000Kyn8AAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/positionnement-de-la-degaine-et-clippage-de-la-corde/Escalade-falaise-Positionnement-de-la-degaine-et-C_SPO_a77w0000000Kyn8AAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/principaux-dangers-lors-de-lutilisation-dune-corde/CORDES-dangers_SPO_a77w0000000KywAAAS.html
+/fr/fr/sport/conseils-techniques/les-basiques/progression-a-corde-tendue-avec-un-tibloc/TIBLOC---Progression-a-corde-tendue-avec-un-TIBLOC_SPO_a77w0000000KytuAAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/rappel-rapide-lors-dune-course-darete/Rappel-rapide-lors-d-une-course-d-arrete_SPO_a77w0000000PB9JAAW.html
+/fr/fr/sport/conseils-techniques/les-basiques/recuperer-les-degaines-dans-un-devers-a-la-descente/recuperation-degaine-dans-un-devers_SPO_a77w0000000PB9TAAW.html
+/fr/fr/sport/conseils-techniques/les-basiques/trois-types-dencordement-avec-ou-sans-anneaux-de-buste/alpinisme-encordement_SPO_a77w0000000KynSAAS.html
+/fr/fr/sport/conseils-techniques/les-basiques/video---assurer-avec-le-reverso/Escalade-falaise-VIDEO-Assurer-avec-le-REVERSO_SPO_a77w0000000KymtAAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/video---comment-faire-un-anneau-de-prusik-pour-le-rappel--/tips---faire-un-prussik_SPO_a7768000000CabWAAS.html
+/fr/fr/sport/conseils-techniques/les-basiques/video---comment-gerer-sa-corde-au-relais--/tips---gerer-sa-corde-au-relais_SPO_a7768000000CabbAAC.html
+/fr/fr/sport/conseils-techniques/les-basiques/video---le-plus-mauvais-assureur-du-monde/Escalade-falaise-VIDEO-Le-plus-mauvais-assureur-du_SPO_a77w0000000KymeAAC.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/a-quoi-correspond-la-force-de-choc-dune-corde--/CORDES-force-choc-tableau_SPO_a77w0000000Kyw0AAC.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/auto-assurage-non-autorise-avec-grigri-grigri-et-neox/GRIGRI---Auto-assurage-non-autorise_SPO_a77w0000000KyxXAAS.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/comment-retirer-les-aimants-des-boucles-aimantees-de-la-jugulaire-de-votre-casque--/boucles-casque-retirer-aimants_SPO_a771r000000TPzTAAW.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/comparaison-chutes-avec-masse-rigide-humain/CORDES-chute-masse-rigide_SPO_a77w0000000KywKAAS.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/comportement-des-cordes-neuves/cordes---Comportement-des-cordes-neuves_SPO_a77w0000000TOuSAAW.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/efforts-en-jeu-lors-dune-chute/CORDES-chute-efforts_SPO_a77w0000000KywPAAS.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/elongation/CORDES-elongations_SPO_a77w0000000Kyw5AAC.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/force-de-choc---normes/CORDES-force-choc_SPO_a77w0000000KyvlAAC.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/influence-de-lappareil-dassurage/CORDES-chute-influence-appareil_SPO_a77w0000000KywFAAS.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/longueur-de-ma-corde-neuve-et-milieu-de-corde/CORDES-Longueur-de-ma-corde-neuve-et-milieu-de-cor_SPO_a77w0000000PCKQAA4.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/risques-lies-au-changement-de-corde-des-longes-reglables-adjust/CONNECT-ADJUST--changement-corde_SPO_a77w0000000PCWCAA4.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/string-montage-et-precautions/STRING_SPO_a77w0000000Kyu4AAC.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/utilisation-des-poulies-avec-des-cordes-ou-cordelettes-de-petit-diametre/Poulies-cordelettes_SPO_a7768000000CaY8AAK.html
+/fr/fr/sport/conseils-techniques/performance-et-information-produits/video---comment-nettoyer-et-entretenir-mon-neox/Video---Comment-nettoyer-et-entretenir-mon-NEOX_SPO_a77Tx000000HvTJIA0.html
+/fr/fr/sport/conseils-techniques/randonnee-et-trekking
+/fr/fr/sport/conseils-techniques/randonnee-et-trekking/choix-materiel
+/fr/fr/sport/conseils-techniques/randonnee-et-trekking/les-basiques
+/fr/fr/sport/conseils-techniques/randonnee-et-trekking/performance-et-information-produits
+/fr/fr/sport/conseils-techniques/running
+/fr/fr/sport/conseils-techniques/running/choix-materiel
+/fr/fr/sport/conseils-techniques/running/les-basiques
+/fr/fr/sport/conseils-techniques/running/performance-et-information-produits
+/fr/fr/sport/conseils-techniques/secours/chute-en-crevasse-mouflage-sur-une-corde-avec-noeuds/alpinisme-mouflage-noeuds-crevasse_SPO_a77w0000000Kyo1AAC.html
+/fr/fr/sport/conseils-techniques/secours/second-grimpeur-bloque-mouflage-sur-corde-tendue/Mouflage-sur-corde-tendue_SPO_a77w0000000PBmcAAG.html
+/fr/fr/sport/conseils-techniques/secours/secours-crevasse-n-1-transfert-du-poids-de-la-victime-sur-un-ancrage/MICRO-TRAXION---sport-2---Secours-crevasse-n-1--_SPO_a77w0000000KyrPAAS.html
+/fr/fr/sport/conseils-techniques/secours/secours-crevasse-n-2-acces-au-bord-de-la-crevasse-pour-evaluer-la-situation/MICRO-TRAXION---sport3---Secours-crevasse-n-2_SPO_a77w0000000KyrUAAS.html
+/fr/fr/sport/conseils-techniques/secours/secours-crevasse-n-3-mouflages-pour-le-secours-en-crevasse/MICRO-TRAXION---sport-4---Secours-crevasse-n-3---M_SPO_a77w0000000Kys3AAC.html
+/fr/fr/sport/conseils-techniques/ski-de-randonnee
+/fr/fr/sport/conseils-techniques/ski-de-randonnee/les-basiques
+/fr/fr/sport/conseils-techniques/ski-de-randonnee/performance-et-information-produits
+/fr/fr/sport/conseils-techniques/ski-de-randonnee/secours
+/fr/fr/sport/conseils-techniques/speleologie
+/fr/fr/sport/conseils-techniques/speleologie/choix-materiel
+/fr/fr/sport/conseils-techniques/speleologie/les-basiques
+/fr/fr/sport/conseils-techniques/speleologie/secours
+/fr/fr/sport/conseils-techniques/speleologie/techniques-dexperts
+/fr/fr/sport/conseils-techniques/techniques-dexperts/assurer-un-second-depuis-le-haut-avec-grigri-grigri-et-neox/Neox---Assurer-un-second-depuis-le-haut_SPO_a77Tx00000000MbIAI.html
+/fr/fr/sport/conseils-techniques/techniques-dexperts/auto-assurage-escalade-en-solo-le-long-dune-ou-deux-cordes-fixes/auto-assurage-2023_SPO_a77Tx00000000KzIAI.html
+/fr/fr/sport/conseils-techniques/techniques-dexperts/auto-secours-remontee-sur-corde-lors-dun-rappel-en-grande-voie/Auto-secours---Remontee-sur-corde-lors-d-un-rappel_SPO_a77Tx000000GtdFIAS.html
+/fr/fr/sport/conseils-techniques/techniques-dexperts/descente-dune-charge-avec-la-gachette-desactivee/MICRO-TRAXION---sport-6---Descente-d-une-charge-av_SPO_a77w0000000KysNAAS.html
+/fr/fr/sport/conseils-techniques/techniques-dexperts/descente-en-rappel-avec-grigri-et-neox/Grigri---descente-en-rappel_SPO_a7768000000CaY3AAK.html
+/fr/fr/sport/conseils-techniques/techniques-dexperts/descente-en-rappel-installation-dun-reverso-sur-une-longe-simple-reglable-connect-adjust/Descente-en-rappel---Installation-d-un-REVERSO-sur_SPO_a77Tx000000Ib17IAC.html
+/fr/fr/sport/conseils-techniques/techniques-dexperts/neox-specialiste-de-lassurage-en-tete/NEOX-specialiste-de-l-assurage-en-tete_SPO_a77Tx00000000ODIAY.html
+/fr/fr/sport/conseils-techniques/techniques-dexperts/remontee-sur-corde-avec-grigri-grigri-et-neox/Neox-remontee-sur-corde_SPO_a77Tx0000006qK5IAI.html
+/fr/fr/sport/conseils-techniques/techniques-dexperts/video---aide-au-second-en-grande-voie/Video---Aide-au-second-en-grande-voie_SPO_a77bK000007VCVVQA4.html
+/fr/fr/sport/conseils-techniques/techniques-dexperts/video---astuce-pour-assurer-au-reverso-en-grande-voie/Video---Astuce-pour-assurer-au-REVERSO-en-grande-v_SPO_a77bK000007VJ2LQAW.html
+/fr/fr/sport/conseils-techniques/techniques-dexperts/video---comment-realiser-et-utiliser-une-degaine-a-rallonge--/Tips---degaine-a-rallonge_SPO_a7768000000CabgAAC.html
+/fr/fr/sport/conseils-techniques/via-ferrata
+/fr/fr/sport/conseils-techniques/via-ferrata/choix-materiel
+/fr/fr/sport/conseils-techniques/via-ferrata/les-basiques
+/fr/fr/sport/conseils-techniques/via-ferrata/techniques-dexperts
+TOTAL=131

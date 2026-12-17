@@ -1,0 +1,1359 @@
+﻿=================================================================
+URL: https://www.thebmc.co.uk/en/the-basics-building-a-belay
+HTTP: 404   BYTES: 186659
+--- FETCH FAILED (no content captured) ---
+=================================================================
+URL: https://www.instagram.com/
+HTTP: curl: (28) Failed to connect to www.instagram.com:443 after 21284 ms: Could not connect to server 000   BYTES: 0
+--- FETCH FAILED (no content captured) ---
+=================================================================
+URL: https://americanalpineclub.org/news/tag/Accidents+in+North+American+Climbing
+HTTP: curl: (28) Operation timed out after 60011 milliseconds with 4490 bytes received 200   BYTES: 29099
+--- PLAIN TEXT (chars: 79) ---
+Accidents in North American Climbing — News — American Alpine Club 
+Static = wi
+=================================================================
+URL: https://americanalpineclub.org/news/2026/8/13/the-prescription-fall-from-anchor-rams-horn
+HTTP: curl: (28) Connection timed out after 60003 milliseconds 000   BYTES: 0
+--- FETCH FAILED (no content captured) ---
+=================================================================
+URL: https://americanalpineclub.org/news/2026/7/16/the-prescription-fall-from-anchor
+HTTP: 200   BYTES: 223963
+--- PLAIN TEXT (chars: 6248) ---
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Katie McGowan 
+July 16, 2026 
+Educate 
+The Prescription—Fall From Anchor 
+Katie McGowan 
+July 16, 2026 
+Educate 
+It’s July, and we’re in high summer, with long days out in the vertical enjoying the season. Recently, we had a request via Instagram to visually demonstrate the mechanics behind a fatal lowering accident that took place in 2024 and was documented in the 2025 Accidents in North American Climbing . Details came to us through a third-party report sent via our online report form . The correspondent did not want to be identified, but they provided the location, date, name of fallen climber, name of belayer, cause of accident, and other details. As they summarized: “Inexperienced climber (Claire Amiel) may have been cleaning an anchor which was beyond her skill level (and) tied in with a non-traditional knot [identified as an alpine butterfly], which became confusing when clipping mussy hooks.” The published report and analysis appear below. The lessons here are to stick with simple tools and techniques, and practice skills—like cleaning and lowering—while still on the ground. If you’re the expert in the group, take extra-good care of your partner/s. They are looking to you for guidance and safety. 
+Jason Antin demonstrating one misstep from this month’s accident. See the full breakdown in July’s video analysis . 
+Fall From Anchor | Unfamiliar Knot Queen Creek, The Pond On January 30, Claire Amiel (34) fell while cleaning an anchor on a sport route at The Pond area in Queen Creek, Arizona. The fall resulted in her death. According to a source who wishes to remain anonymous, Amiel was the less experienced of two climbers in her group. The anonymous source wrote ANAC: “Claire fell from the top of a route while cleaning the anchor. It's rumored she was tied into an alpine butterfly knot. After clipping the mussy hooks, she weighted the wrong side of the butterfly knot.” 
+The alpine butterfly is useful for glacier travel, but is not a standard rock-climbing knot. StromBer | Wikimedia 
+Video Analysis 
+Pete Takeda and Jason Antin are back to explain an accident involving cleaning a top-rope anchor with mussy hooks. The catch? The climber was using an alpine butterfly tied to the middle of a full-length rope and clipped into the anchors with the wrong side of the rope. Tragically, the fall was fatal. This climber was less experienced than their partner and trusted that this was best practice in climbing.  When it comes to cleaning anchors, keep it simple, check your systems, and practice a lot before taking it 100 feet off the ground Video Credits: Pete Takeda, Editor of Accidents in North American Climbing; IFMGA/AMGA Guide Jason Antin; Producers: Shane Johnson and Sierra McGivney; Videographer: Foster Denney; Editor: Sierra McGivney; Location: Accessibility Crag, Clear Creek Canyon, CO 
+Explore prescription videos
+Watch video on Youtube
+Analysis For most rock climbing, the choice of an alpine butterfly is unusual. John Godino at Alpinesavvy.com wrote ANAC , “The butterfly is generally not a standard beginner climbing knot. It is almost always used for glacier travel to tie in the middle climber to the middle of a rope. Rock climbers almost always tie into the end of the rope, especially when top-roping in a sport area.” Had Amiel been using a mid-rope alpine butterfly knot, it would have created two lengths of slack rope extending from both ends of the knot. Though both sides would have appeared nearly identical, only one would have been belayed. Amiel may have top-roped up to the anchor, clipped the unbelayed strand into the mussy hooks, and then fallen to the ground.  In general, climbers of limited experience or those transitioning from the gym to the outdoors are especially vulnerable when cleaning anchors. The use of unusual or unfamiliar knots, gear, or systems in critical situations like lowering/cleaning is very dangerous.   Godino adds, “I would love to see ground-level anchor stations near beginner areas or on the approach trail. This would provide beginner climbers a place to practice clipping and cleaning, before they get on the rock.” (Sources: Anonymous, John Godino, and the Editors.) Editor’s Note: We published this report in 2025. A good point has been made that any knot—like a figure 8 on a bight—might lead to the same result if used as a mid-rope tie-in/clip-in point. The butterfly knot is less a culprit than the location where it was tied. ) 
+The Prescription is Supported By: 
+  
+  
+More Prescription Stories 
+September 17, 2026 
+The Prescription—Groundfall
+September 17, 2026 
+Read more → 
+September 17, 2026 
+August 11, 2026 
+The Prescription—Fall from Ram's Horn Anchor
+August 11, 2026 
+Read more → 
+August 11, 2026 
+July 28, 2026 
+New Ways of Thinking Through Climbing Accidents 
+July 28, 2026 
+Read more → 
+July 28, 2026 
+Sign Up for AAC Emails 
+Tagged: Accidents in North American Climbing , The Prescription 
+Newer Post The Line—First Female Ascent of Spirit Quest (5.14d), Squamish Older Post All About Bolts: From Federal Policy, to a Day of Local Rebolting with Ryan Kuehn 
+  
+  
+Back to Top 
+About 
+Our Mission 
+Governance 
+Awards 
+Lifetime Members 
+FAQ 
+Privacy Policy 
+Contact 
+Jobs 
+Jobs 
+Our Partners 
+Brand Partners 
+Organizational Partners 
+American Alpine Club, 710 10th Street Suite 100, Golden, CO, 80401 303-384-0110 [email protected] 
+No results found
+=================================================================
+URL: https://americanalpineclub.org/news/2025/6/25/the-prescriptionrappel-fatalities
+HTTP: 200   BYTES: 216380
+--- PLAIN TEXT (chars: 10408) ---
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Lucy Hooper 
+June 26, 2025 
+Educate 
+The Prescription—Rappel Fatalities 
+Lucy Hooper 
+June 26, 2025 
+Educate 
+This month, we recall a tragic accident from 2023 ANAC . While recalling this accident is disturbing, it’s important to understand that there were 14 published rappel accidents that year, eight of which resulted in fatalities. The trend shows no sign of abating. In the upcoming 2025 ANAC , our data tables record a total of 15 reported rappel incidents that involved 23 climbers and ended with five fatalities. It’s not all bad news. In the 2025 ANAC, we also feature an article with tips for improved rappel safety from John Godino of Alpinesavvy.com.   
+The west face of Tahquitz Rock was the scene of a tragic rappel accident in 2023 when two climbers fell to their deaths after an apparently solid rappel sling broke. Photo: Benjamin Crowell—Wikimedia. 
+Rappel Fatalities | Broken Anchor Sling Tahquitz Rock, Riverside County, California On Wednesday, September 28, 2022, Chelsea Walsh (33), a documentary filmmaker, and Gavin Escobar (31), an ex–Dallas Cowboys football player, died in a fall at Tahquitz Rock (Lily Rock). The Riverside Mountain Rescue Unit (RMRU) responded to the accident and later provided an in-depth analysis. They concluded that a degraded rappel sling caused the fatal fall of several hundred feet. This was one of two fatal accidents in 2022 due to a broken rappel-anchor sling. RMRU reported that, around 8 a.m., Escobar and Walsh told another climbing party that they intended to climb Dave’s Deviation (3 pitches, 5.9). The weather appeared good, with only a few puffy clouds. At 10:30 a.m., a team on a route to the left, Super Pooper (5.10b), saw Escobar and Walsh near the top of their route. The weather was still good. Fifteen to thirty minutes later, it began to rain. The team on Super Pooper began talking about retreating. By noon, the weather had gotten even worse. A team on Left Ski Track (5.6) had topped out and took shelter under a rock near the top of The Trough , a four-pitch 5.4. According to the RMRU report, by this time, “(the) weather has significantly deteriorated, with thunder and heavy rain and small hail. Members of both climbing parties were surprised at how quickly the storm intensified. Water was running down rock faces and soaked all climbing gear.” Between noon and 12:15 p.m., the team on Super Pooper began to retreat. They heard a noise from the direction of Walsh and Escobar’s route and saw two falling climbers and a very large rock falling with them. The four climbers near the top of The Trough heard the same. No one heard rockfall before the sight and sounds of the fall. When RMRU arrived, they found Walsh and Escobar at the base of a gully below The Trough . The location of the bodies aligned with the fall line below a tree that was above the finish of Dave’s Deviation . Later investigation and video taken by Walsh confirmed the pair chose the tree—with an in situ rappel sling—as a bail point. The video also showed Escobar initiating the rappel and both climbers clipped into the single webbing loop. Both climbers appeared in good spirits and unhurried in making their rappel arrangements. 
+Above, we see the broken sling. At the time of the accident, this sun-bleached sling appeared darker/newer because it was wet from the rain storm that caused the climbers to rappel from this spot. Photo: James Eckhardt/RMRU. 
+The RMRU reported that the pair were found “wearing helmets, harnesses, and climbing shoes. Chelsea had a PAS girth-hitched through her harness with a locked screwgate at the far end, an unlocked screwgate clipped to an ATC, and an unlocked screwgate clipped to a hollow block. Chelsea was not connected to the rope or any anchor material. Gavin had a single-length sling girth-hitched to his harness’ tie-in points with an unlocked carabiner clipped to the sling and the belay loop. Additionally, an ATC was attached to his belay loop with a locked screwgate and both strands of the rope running through the ATC and through the screwgate. There was a four-to-five-foot loop of rope extending from the top of the ATC with two opposite and opposed wire-gate carabiners clipped to the rope. These carabiners were not connected to anything else. The rope had some sheath damage to the area around the ATC and significant sheath damage a few feet below the ATC, but there were no breaks present. Each end of the rope had a single figure 8 tied into it, one loose and one hand tight.” The RMRU report summarizes, “As the storm moved in, the party reached the pine tree close to the first pitch of Upper Royal’s Arch and, given the conditions, decided to rappel. By the time they reached the pine tree, the webbing [around the tree] was wet, and as such, it would have been more difficult to ascertain the quality of the webbing without closely inspecting the knot and seeing the original color. They likely clipped into the webbing with their personal anchor systems. As the terrain below the pine tree is sloping, with only small areas to stand, it is likely they would have both been weighting the webbing. They then tied stopper knots into their rope, clipped it through the two wire-gates opposite and opposed, and dropped the ends. Gavin was first on rappel and descended a few feet before the webbing broke. As it was a single strand with no redundancy, both climbers fell. There was no evidence of rockfall hitting the tree or surrounding rock, and the webbing could not have been cut by a rock. 
+Video Analysis—Rappel Anchors In this video, Jason Antin, IFMGA/AMGA Guide, gives some tips to avoid mistakes at the anchor: Avoid rappelling from a single sling. Avoid rappelling from an anchor made of old webbing. White or gray nylon webbing is a red flag and needs closer inspection. Beware of blotchy or faded webbing. Inspect the knot to try to spot an alternate (original) color inside. Try turning a sling over to look at its “under” side, against a tree or chockstone. Carry a knotted sling or cordelette to back up anchors and a knife to cut away bad webbing and carry it out. Credits: Pete Takeda, Editor of Accidents in North American Climbing , Jason Antin, IFMGA/AMGA guide; Producer: Shane Johnson and Sierra McGivney; Videographer: Foster Denney; Editor: Sierra McGivney; Location: Little Twin Owls, Lumpy Ridge, CO. 
+Watch the video 
+ANALYSIS Rappelling from a single sling is not advisable. Nor is rappelling from an anchor comprised of old webbing. That said, most experienced climbers (the editors included) have at one time or another done both. Walsh and Escobar were very experienced and, based on their video, they felt in control of the situation. While the weather played a factor in their decision to retreat, it also indirectly played a role in the team’s decision to use the questionable rappel sling. The rain had made the sling appear in much better condition than it was. The RMRU report states, “The webbing felt old and stiff when dry, but when wetted, it felt significantly better and looked much less faded. It was gray/white…however, upon retrieval and closer inspection, it had originally been fluorescent green and was now fully faded from prolonged sun UV exposure.” The RMRU report added that, “The unfaded color was visible in the knot, however it was very difficult to see without close inspection.” Any white or gray nylon webbing at an anchor is a red flag: Such webbing is sold, but it’s uncommon, and it suggests closer inspection. The same goes for any blotchiness (from fading) in the webbing. Inspecting the knot for soundness is a good step, for obvious reasons, but possibly spotting an alternate color inside the knot is also good reason to inspect it. Also, try turning a sling over to look at its “under” side, against a tree or chockstone. These days, sewn aramid-fiber slings are the norm. It is expensive to leave behind long looped runners as rappel anchors. To get around this problem, consider carrying a long knotted sling or cordelette that is better suited for backing up suspect anchors; a knife will be handy to cut the sling to length. This solution is inexpensive and reasonably light weight. (Sources: James Eckhardt, RMRU, and the Editors.) 
+These are images of the failed webbing rappel anchor from Tahquitz Rock. (A) Webbing as it was found on tree, with arrows indicating the two broken ends. (B) Image showing the full length of webbing retrieved with break and (C) close-up image of break. (D) Test 1: webbing broke at 2.54kN. (E) Test 2: webbing broke at knot at 3.56kN. Image also shows the original color (neon green) of the webbing. (F) Test 3: webbing broke at 3.2kN. Photos: RMRU. 
+Only a Few Days Left—Get the Shirt Accidents in North American Climbing is one of climbing’s most historic and treasured publications. Get it with your American Alpine Club Membership! For the month of June only, also get the limited edition T-shirt! Already a member? Donate $30 or renew in the month of June! Use promo code: DIRTBAG 
+Get the shirt
+Powered by: 
+  
+  
+Tagged: The Prescription , Accidents in North American Climbing 
+Newer Post Suffer Well: A Climbing (and Life) Philosophy, with Kelly Cordes Older Post The Line: Coveted Chinese Wall Finally Climbed 
+  
+  
+Back to Top 
+About 
+Our Mission 
+Governance 
+Awards 
+Lifetime Members 
+FAQ 
+Privacy Policy 
+Contact 
+Jobs 
+Jobs 
+Our Partners 
+Brand Partners 
+Organizational Partners 
+American Alpine Club, 710 10th Street Suite 100, Golden, CO, 80401 303-384-0110 [email protected] 
+No results found
+=================================================================
+URL: https://americanalpineclub.org/news/2022/4/6/ground-fall-rappel-failure
+HTTP: 200   BYTES: 180926
+--- PLAIN TEXT (chars: 8933) ---
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Dougald MacDonald 
+April 6, 2022 
+Educate 
+The Prescription — April 2022 
+Dougald MacDonald 
+April 6, 2022 
+Educate 
+Ground Fall | Rappel Failure The Apron, Squamish, British Columbia On the afternoon of September 3, 2021, Dany Dalpe (29) suffered a 200-foot ground fall from several pitches up on The Apron in Squamish. At the time, Dalpe was a climber with five years of experience. Though he consistently climbed 5.13 sport routes, his multi-pitch experience was limited to two years, mainly on bolted routes around Squamish. His partner (female, 29) was a beginner climber using borrowed gear. This was her first multi-pitch outing. Around 12:30 p.m. the pair started up Born Again, a link-up combining sections of established routes with new pitches to create “the best protected 5.10 on the Apron.” Its copious protection, bolted belays, and generally forgiving angle made it a fine choice given the team’s limited experience. 
+View fullsize 
+Red line shows the first two pitches of Born Again. Instead of continuing up this route (red arrow), the climbers traversed left and climbed the second pitch of Dream On (yellow line). When their attempt to rappel (yellow arrow) failed, the leader tumbled to the ground. Photo by Kris Wild 
+To avoid a party climbing above, Dalpe decided to traverse left near the end of the second pitch. After joining Dream On, he found the climbing changed character. The next pitch was less forgiving and had only one protection bolt. At the top of his third lead, Dalpe recalls thinking, “This was not the day I had in mind.” The climbing above appeared even more demanding. “I looked up the next pitch and decided it was not worth it.” At 1:30 p.m., his climbing partner arrived at the belay, and Dalpe told her they would be descending from there. The partner carried a traditional belay/rappel device, though she was not experienced enough to rappel. Dalpe planned to use his Grigri to lower her and then make a single-line rappel, using her weight at the opposite end of the rope as a counterweight anchor. He untied his partner, threaded the rope end through the rappel rings, retied her, and then used his Grigri to lower her to a prominent ledge. Once there, she traversed to a tree anchor and connected to it with a personal anchor system (PAS). Before lowering her, Dalpe said to his partner, “Go to the tree anchor, clip in, and do nothing.” Dalpe set his Grigri up to rappel and started down the single strand. Halfway to the tree anchor, the rope became suddenly unweighted and Dalpe fell. He recalls, “I was tumbling and everything went black. Then I hit something…and went black. I hit something again…black. I hit another thing…black. I was probably screaming for five seconds.” While falling, the rope through Dalpe’s Grigri went slack and, “I saw the rope swirling orange and I kept asking, ‘When am I gonna stop?’ ” Dalpe hit the ground, rolled a distance, and came to rest at a tree. Climbers approaching the cliff rushed up to help. One called for an ambulance at 1:45 p.m. Another team that was on Born Again rappelled to Dalpe’s partner and lowered her to the ground. At 3:45 p.m., Dalpe was transported by ambulance to the hospital. He escaped with relatively minor injuries considering his 200-foot tumble (He was not wearing a helmet.) He suffered a broken sternum, two broken bones in the right foot, plus multiple abrasions to his scapula and back of his head.  He spent one month on a couch, and four months later he was climbing 5.13 again. ( Sources: Interview with Dany Dalpe and report from British Columbia Emergency Health Services.) Analysis It appears the rappel failed when Dalpe’s partner somehow managed to untie her knot as he rappelled the single strand. Later, her half-tied figure-8 was discovered to be cinched tight; her end of the rope with the half-tied knot had pulled through the rappel rings—no doubt slowing Dalpe as he tumbled toward the ground. It seems likely she began to untie as soon as she clipped into the anchor, and that some element of the system temporarily held Dalpe’s weight until he had already committed to the rappel. 
+View fullsize 
+Dany Dalpe, on the road to recovery. 
+Counterweight systems—simul-rappelling, counter-ascending, or the descent method chosen by Dalpe in this incident—are for experts only. (In fact, accidents involving such systems have claimed even very experienced climbers .) The entire team needs to understand the necessity and process of maintaining a closed system until both parties are on the ground or securely anchored. Given his partner’s limited experience, Dalpe could have made better choices involving the route, equipment, and rappel method. The transition from single-pitch sport to multi-pitch—even on a mostly bolted climb with solid chain anchors—presents many challenges. First was equipment. This pair was equipped with a single rope and only one belay/rappel device, which necessitated a complex counterweighted rappel when they decided to bail. Another issue was experience. Dalpe’s partner, through no fault of her own, was clearly in over her head . Dalpe’s physical climbing ability might have contributed indirectly to the accident. Climbing 5.13 after only a few years is an empowering—and often misleading—experience. In a multi-pitch or trad environment, a metric like a sport climbing grade is an inadequate substitute for proper tools, training, and experience. To his credit, Dalpe chose to descend when he recognized they were over their head on this long route. It takes years of practice to develop the skills and judgment to safely lead an inexperienced partner up a multi-pitch climb. ( Source: The Editors .) 
+Flying Cams Ancient Art, Fisher Towers, Utah 
+View fullsize 
+Jeff Weinberg on top of Ancient Art. Photo by AAC staffer Robert Hakim 
+Mo Leuthauser, a climber from Colorado, was starting the last pitch of the Stolen Chimney route on Ancient Art, the spiraling sandstone formation in the Fisher Towers of Utah, when she noticed a soft spot on one of her harness gear loops. She mentioned it to her partner but kept climbing. As she was being lowered from the top of the tower, “ I heard a pop and saw my cams and nuts fly off the left side of my harness and hurl hundreds of feet down the tower, toward hikers below. I screamed ‘rock’ as loud as I possibly could, and luckily the hikers were able to get out of the way in time.  No one was hit or injured.” Leuthauser was using an all-around harness that was about four years old. Although harnesses generally are safe to use for considerably longer (depending on the amount and style of climbing you do), this is a good reminder to inspect all the components of critical gear regularly for wear or damage. Dropping cams this way not only creates a hazard for anyone below, it also could be very expensive!  
+The Sharp End: Episode 75 
+The Sharp End · Bad Fall, Broken Face (Ep. 75) 
+It’s the diamond jubilee of Ashley Saupe’s Sharp End podcast, which the AAC helped launch back in 2016, after Ashley approached the club about transforming stories in Accidents in North American Climbing into an interview format. In this month’s show, Ashley interviews climber Joe Lovin about a nasty tumble he took while leaving a Colorado crag, just after sending his first 5.12! As always, it’s an educational and entertaining look at the type of accident that could happen to any of us. 
+The monthly Prescription newsletter is supported by the members of the American Alpine Club. Questions? Suggestions? Write to us at [email protected] .   
+Tagged: The Prescription , Accidents in North American Climbing 
+Newer Post PROTECT: Joshua Tree Climbing Management Plan Older Post The AAC Offers Insights into the proposed Joshua Tree NP Climbing Management Plan 
+  
+  
+Back to Top 
+About 
+Our Mission 
+Governance 
+Awards 
+Lifetime Members 
+FAQ 
+Privacy Policy 
+Contact 
+Jobs 
+Jobs 
+Our Partners 
+Brand Partners 
+Organizational Partners 
+American Alpine Club, 710 10th Street Suite 100, Golden, CO, 80401 303-384-0110 [email protected] 
+No results found
+=================================================================
+URL: https://americanalpineclub.org/news/2016/6/27/the-masterpoint-the-shelf-the-components-anchor-anatomy-in-action
+HTTP: 200   BYTES: 267080
+--- PLAIN TEXT (chars: 10582) ---
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Guest User 
+June 28, 2016 
+Educate 
+The Masterpoint, The Shelf, The Components: Anchor Anatomy in Action 
+Guest User 
+June 28, 2016 
+Educate 
+The Masterpoint The masterpoint of an anchor is aptly named. It is designed to be the working focal point for anchoring, belaying, and a number of auxiliary tasks that might happen while rock climbing. Much like the Master Bedroom of a house, the masterpoint is where the residents of the anchor want to be. The Masterpoint offers the most capacious, the most secure, and the most versatile operational/organizational platform available. Recognizing and utilizing a masterpoint is often so routine for practiced climbers, it is hard to imagine connecting to an anchor in any other way. However, alternative connection options (like the anchor shelf or components) often bewilder and confuse newer climbers.  Without clear direction one way or the other, it is easy to imagine an uninformed anchor resident choosing to reside in the broom closet rather than the master bedroom. In these sections and illustrations, we will explore why the master point is the MASTER point, variations on what a masterpoint can look like, and why and how the anchor shelf and components can be valuable connections too. Lastly, we'll examine some special cases anchors which may lack a shelf, or in some cases the actual location of the shelf might be confusing. What is the Masterpoint? The masterpoint is the connection point of an anchor where all the values of the anchor are optimized and consolidated. We know that the core principles in all anchor constructions have been consistently applied in climbing applications.  Those values are: Strength, Redundancy, Load Distribution, Simplicity, and Limited Extension. So, the masterpoint is the connection point where all those values are optimized and consolidated, where they all come together. Let’s look at some examples: 
+The Ponytail Anchor is common.  Using a 4’ Nylon sling it creates all the values climbers have come to expect from an anchor.  It is redundant, it distributes load evenly to the components, it is strong, and it is easy to build and take apart. The Masterpoint is where all those values come together. 
+Similarly, a simple ponytail anchor with a cordellette provides a masterpoint with the effective strength of four strands of 7mm nylon cord. 
+The three piece anchor that is so common in trad climbing also provides a working masterpoint.  Here, a 7mm nylon cord effectively produces a 21mm masterpoint and combines all the values needed for an effective anchor: strength, redundancy, load distribution, and simplicity. 
+An 11mm static rope can be used to combine components in the terrain that may be far apart from each other.  
+Once tied off, the anchor builder has to select a knot that combines the strength of the components, and retains all the values of an effective anchor.  Here, a BHK is an ideal choice.  It creates a redundant masterpoint. 
+The quad is a self-adjusting anchor system, and it is commonly applied to anchors where the direction of load changes direction. The effective masterpoint uses three of the four strands in the nadir of anchors arc.  The fourth strand captures any carabiners or connections if one of the components were to fail. 
+Similar to the quad, a 4’ nylon sling is also commonly used to create a self-adjusting anchor. Here the masterpoint is inside the Magic X connection point, combining the effective strength of two isolated strands of the nylon sling.  The masterpoint is both strong and redundant, but the two overhand knots can be difficult to untie after heavy loads are applied to the anchor. 
+What is the Shelf? The shelf is an auxiliary attachment point that has almost the same values as the Masterpoint.  Imagine it as a finished attic, relative to a Master Bedroom.  A finished attic has many of the amenities of the Master Bedroom, but it would be weird to move in to the attic and leave the Master Bedroom empty.  It would also be weird to sleep in the Master Bedroom, but dress in the attic.  In other words, the shelf is a good place to put something that might not otherwise be functional in the masterpoint.  For argument’s sake, the shelf should also present an attachment point that has redundancy, strength, and distributes load to the components.  As a result, some anchors don’t even have a shelf.  Let’s looks at some examples: 
+The shelf of the anchor has the same essential properties as the masterpoint. For the ponytail anchor with 4’ nylon sling, the shelf clips both legs of anchor above the Masterpoint 
+For the cordellette ponytail anchor, there are four strands of 7mm nylon in the masterpoint.  To create that same kind of connection point, the shelf must clip both legs of the anchor above the masterpoint.  That means that two stands of each leg effectively creates the anchor’s shelf. 
+With three of four piece anchors, the shelf clips into each leg, loading three strands, just like the masterpoint. 
+What are the components on an anchor? The components are the things that connect the anchor to the rock, snow, or ice.  Components can be something as simple as a tree or large vegetation. It could be a piece of removable protection, like a cam or a nut. Or, it could be a fixed anchor, like a bolt. Usually an anchor combines the strength of its components to create a masterpoint, and therefore no single component every really duplicates the values that are found at the masterpoint. A component is like a cabinet or closet, relative to the master bedroom. It would be weird to do anything more than storage in a space like that. In some cases, especially in climbing, it might be dangerous to do anything important on a single component.  Let’s watch the masterpoint, the shelf, and the components at work. Look at how the master bedroom, the attic, and the closet are used to categorize the importance of the space according to things the climbing team places there. 
+The belayer is anchored to the masterpoint because the masterpoint is the master bedroom. 
+There is no need to use the shelf because the masterpoint can hold both anchored belayer and accommodate the belay device.  But, when the belayer starts storing things that are less vital, the shelf starts to present itself as a valuable auxiliary attachment point. 
+If the climbing teams needs an auxiliary attachment point that has the same values as the masterpoint, the shelf is always available.  The backpack, for example, is not a primary resident of the anchor, but it might be heavy and have vital equipment inside. 
+Finally, if there is an object that just needs to be stored somewhere for a moment, something non-vital where the load-bearing properties and the security of the attachment are irrelevant, a single component acts like cabinet or a closet.  It stores something small, temporarily. 
+Tricks, Traps, and Conundrums with Masterpoints and Shelves Many anchors don’t have a shelf and it takes a clear headed understanding about what a masterpoint and shelf are, and what they are for, to sort out which anchors have a shelf and which do not. Let’s have a look at a few examples. 
+Many Toprope anchors that are built with a static rope effectively do not have a shelf. 
+Looking closer, it is clear that clipping above the BHK on this anchor does not have the same material redundancy as the BHK itself. 
+Similarly, when the cordellette is untied and the anchor is configured by working the cordellette from end to end, the shelf cannot have the same qualities as the masterpoint. 
+This anchor effectively has no shelf. 
+A monolithic anchor easily deceives the eye when a climber tries to clip the shelf in the same manner as they may be accustomed to while using three piece anchors. 
+The climber accustomed to simply grabbing two strands may not be clipping the shelf.  It might be a false shelf. 
+In profile, it becomes clear that the false shelf is only connecting to one of the two strands. 
+The actual shelf on a monolithic anchor looks like this. 
+Self Adjusting anchors like the Magic X with Load Limiting Knots or the Quad, don’t really have a shelf.  The Magic X only offers one point that boasts material redundancy and loads the components equally through a range of motion. 
+The Quad, by comparison, offers four strands of material that hang between the load-limiting knots.  Which means that there are few options to designate a masterpoint. Using three strands as the effective masterpoint offers optimal strength (loading three strand of cordellette at all times) and the remaining strand creates redundancy behind the load limiting knots.  But, clipping three strands effectively negates the opportunity to use an anchor shelf.  There is no other point on the anchor that has the same self-adjustment and load-bearing strength as those three strands of cordellette. 
+Instead, clipping two stands of the Quad offers two connection points that have identical strength, self-adjustment, and redundancy properties. 
+A sport climbing anchor, commonly just a pairing of quickdraws, also has a masterpoint that is difficult to identify. 
+Clipping into both carabiners right alongside the rope is effectively the masterpoint of a sport anchor.  Luckily, sport climbing rarely necessitates the use of a masterpoint. 
+Join the Club
+Newer Post Ueli Steck Speaker Tour is Coming to City Near You! Older Post Forest Service Eases Access for Groups 
+  
+  
+Back to Top 
+About 
+Our Mission 
+Governance 
+Awards 
+Lifetime Members 
+FAQ 
+Privacy Policy 
+Contact 
+Jobs 
+Jobs 
+Our Partners 
+Brand Partners 
+Organizational Partners 
+American Alpine Club, 710 10th Street Suite 100, Golden, CO, 80401 303-384-0110 [email protected] 
+No results found
+=================================================================
+URL: https://americanalpineclub.org/news/2017/7/31/anchors
+HTTP: 200   BYTES: 305612
+--- PLAIN TEXT (chars: 22760) ---
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+June 30, 2023 
+ Educate 
+ Guest User 
+ Anchors 
+Guest User 
+June 30, 2023 
+Educate 
+Anchors 
+Guest User 
+June 30, 2023 
+Educate 
+Anchoring is a subject that is often debated and analyzed, and yet much of what is being proselytized or disparaged does not adhere to fundamental principles of physics, human factors psychology, or a working understanding of rock quality and material science. It is not entirely mysterious how American climbers have gotten to this point, but it is certainly mysterious that so many of us insist upon remaining in a scientific and practical abyss. Anchoring has evolved. It continues to evolve. If we want to continue that evolution, it’s valuable to explore the relationship between the past, the present, and the future. Today, anchoring is considered to be a precise, quantifiable art, but the science many climbers use to evaluate and quantify an anchor is dubious. Trusted and lauded concepts like equalization and no extension can be proven to be over-valued and/or inconsistently applied, which leaves us on uncertain footing. If what we know about anchoring is questionable, what can we rely on? What does it mean when we say that anchors should be strong, secure, and simple?  HISTORY OF ANCHORING The earliest written instructions for anchoring all emphasized the value of finding a reliable and unquestionable protection point. Rock horns, well-placed ironmongery, threaded holes and chockstones, and substantial vegetation all served to give a belayer enough security that his or her body belay would not be displaced by sudden dynamic loads. Importantly, climbers did not spend much time trying to quantify or calculate the properties of an anchor because the anchor was just one part of a system that depended largely on a gigantic human component: the belayer. Anchoring, as a skill set, was inextricable from the belay that relied on it. 
+This image, taken from The Climber's Bible by Robin Shaw circa 1983, typifies the instruction of anchoring in a previous era.  The belayer uses his stance to guard the anchor. 
+Modern belay anchoring is much different. A belayer is not guarding the anchor with her own body weight or using the anchor simply to augment her stance. Instead, the anchor is expected to support a falling, resting, or lowering climber entirely, based on its own integrity and load-bearing capabilities. As a result, the anchor and its focal masterpoint have become the foundation of most technical systems for climbing rock and ice. For example, when top-roping, the anchor is usually asked to hold the belayer and the climber in a counterweight arrangement. In direct belays, the anchor and its masterpoint are asked to sustain the weight of the seconding climber and any loads created to assist the seconding climber. In multi-pitch climbing, the anchor is asked to belay the second and then sustain the upward pull of the leader. 
+A modern belayer does not just use an anchor as a backup.  As we can see, this belayer is fully committed to the load-bearing properties of the anchor.  It holds his bodyweight, and the bodyweight of his second. 
+Whether we’re top-roping or multi-pitch climbing, whether we’re in the gym or at the crag, whether we’re building anchors with bolts or trad gear, we are increasingly dependent completely on anchors. And building them has become a foundational skill in technical climbing. 
+Belaying one or two seconds directly off the anchor is called a Direct Belay.  If an anchor is reliable, direct belays are more versatile and more manageable than alternative configurations. 
+Modern anchors are configured to secure belayers no matter who they are belaying.  They might be belaying a second; they might be belaying a leader. 
+ANCHORING PRINCIPLES AND ACRONYMS A key aspect of modern anchors has been the development of acronyms used to teach and evaluate them. These acronyms are not without merit. They helped a generation of climbers inaugurate a new era in anchoring. Anchor builders used such mnemonics like a checklist of key principles, and the anchors they created served climb after climb reliably and predictably. Here’s how a typical anchoring scenario might unfold: The anchor builder, armed with a fundamental principle like SERENE, arrives at a pair of bolts. She begins to work through her acronym. She assesses the bolts and feels they are both strong. Knowing she’ll need to build a redundant and equalized anchor, she selects a 7mm nylon cordelette as her attachment material. She doubles up the cord, clips one side to each bolt, targets the anticipated load, and then ties an overhand knot in such manner that creates two isolated legs and a masterpoint. She clips into the master- point with a locking carabiner and her clove-hitched climbing rope. Before calling “off belay” she reviews her handiwork: Good bolts. 25kN each, combining to 50kN at the masterpoint. Solid: Check.  One cordellette, one knot, 30 seconds to build. Efficient: Check. If any single part of this anchor up to the masterpoint were to fail, there are backups. Redundant: Check. When weighted, both legs of the anchor are tight. Equalized: Check. If anything were to break, the masterpoint wouldn’t extend. No Extension: Check. She’s built a SERENE anchor. 
+Anchoring acronyms help us ask basic questions about an anchor's qualities, but an absolute loyalty to concepts like redundancy and equalization can be misleading. 
+Millions of anchors have been constructed in approximately this fashion without incident or mishap, so it would be hasty to suggest that anchoring acronyms do not have value. However, climbers who also happen to be engineers, physicists, or just generally scientific-minded are quick to point out a fact that continues to elude a large number of climbers, climbing instructors, and authors of climbing books: Some of the qualities espoused in these beloved acronyms are not actually achieved in nature, neither practically, mathematically, nor experimentally. Modern climbers have largely shifted from relying on the belayer’s weight as a key part of the system to relying wholly on the qualities of an anchor, and yet many of the qualities we aspire to achieve are based on nuanced falsehoods. As anchoring situations grow more complex, a climber attempting to tick every box on such an anchor checklist can waste significant time trying to reach unattainable goals. Worse, the climber may be lulled into a false sense of security. The time has come, as a climbing culture, that we confront the modern science to ensure that it aligns with modern anchors. That might mean that many of our beloved acronyms are best suited to teaching novices, instead of remaining our only checklist as we grow in the sport. But it also might allow our understanding to evolve as rapidly as our sport does.  
+Anchoring acronyms still have value when climbers are first learning to build anchors. 
+THE MYTH OF EQUALIZATION Anchors never really equalize. That is to say, they never manage to equally distribute the total load of the climbing team equally to all the components in the anchor, unless there is only one component. Yet, much false confidence and unnecessary time is contributed to achieving the elusive goal of equalization. In experiment after experiment, the most carefully constructed anchor, with the most meticulous care taken to “equalize” all the components, will demonstrate that part of the anchor is holding most of the weight, most of the time. This is especially true if: • The direction of the load alters in any way • Any knots in the system tighten • Any component fails • The anchor builder intentionally ignores equalization in order to distribute more load to large components and less to small components  
+Even the theoretical load distribution of many anchors is not "equal."  This anchor builder intentionally rigged to distribute more load to big pieces and less load to small pieces. 
+As a result, anchors that funnel into a masterpoint do not succeed, as intended, in aggregating the strength of the things they are attached to. A strong anchor thus is only as strong as the component that is holding most of the weight most of the time. With an appreciation for this reality, many climbers gravitate toward “self-equalizing” anchoring systems. Magic X and quad configurations have become popular, but their ability to self-adjust to variable load direction is not perfect. The climber imagines that the shifting and sliding masterpoint allows equalization to happen, but in truth it only sort of happens...eventually...if the material doesn’t create too much friction. In the meantime, as the masterpoint slides along, the bulk of the load spikes from one component to the next. 
+What’s more, self-adjusting anchors all create opportunities for extension, despite the familiar anchoring acronyms’ insistence upon no extension. Anchor builders are forced to qualify that rule, applying load-limiting knots that limit or minimize extension. 
+For years, we’ve been loyal to principles that are scientifically inaccurate, encourage us to miscalculate the strength of our anchor, and force us to make convenient exceptions to principles like “no extension.” And while these acronyms enabled a generation of anchor builders to solve basic anchoring problems, in more complex scenarios these principles can easily become a liability. WHY DO ANCHORS FAIL? Indisputably, anchors fail because the load exceeds the force that the anchor can withstand. Theoretically, that should never happen because falling or lowering climbers create relatively small forces, given the capabilities of our equipment. So how does the load ever exceed the force an anchor can withstand? It happens in a few predictable and observable ways: We use our equipment incorrectly.  It doesn’t matter if the manufactured strength of a cam exceeds any load we could ever apply to it if we place the cam incorrectly. Similarly, a rope’s strength is irrelevant if we tie knots incorrectly. Our equipment has been damaged. Chemicals or heat or trauma can cause imperceptible weaknesses in our equipment. We have to take good care of our gear. The rock is not as good as we think it is. Evaluation of rock, ice, vegetation, and other anchoring media is a critical skill, on a micro and macro level. If there are hidden weaknesses, an anchor will expose them. We just make mistakes sometimes. We can all appreciate that fatigue, haste, distraction, and peer pressure lead us to do uncharacteristic and dangerous things. It’s part of being human. Acts of nature happen. There is such a thing as a no-win scenario in anchoring. We could do everything right and the mountain we’re climbing could collapse around us. That’s a bad day. All this causality is actually good news. The list above is ordered according to factors that we have the most power and knowledge to prevent. We can learn to use our equipment correctly. We can take good care of our gear. We can evaluate the rock more carefully and more skeptically. We can learn to prevent most anchor failures by being careful and knowledgeable. Such knowledge and care are part of what is keeping us safe out there, and if there are gaps in our knowledge, addressing the gap is vital. Instead of clinging to ideas like equalization and no extension, we can anticipate lurking dangers in our knowledge deficit. FAILURE SCENARIOS The following scenarios could be caused by a simplistic or inaccurate understanding of anchoring. Small-component anchors. A devout loyalty to simple acronyms can have dangerous consequences when all the components in an anchor are smaller and weaker. If, for ex- ample, an anchor builder takes three small cams with 6kN of holding power each and imagines that an equalized masterpoint offers 18kN of combined strength, all the requirements of a SRENE anchor could be met. However, since equalization never really occurs, one of those pieces will be holding most of the weight most of the time. In that case, a single load that exceeds 6kN could sequentially rip every piece out of the rock, resulting in a catastrophic failure. Lesson Learned: Avoid building anchors where no single component is strong enough to hold any potential load the climbing team could create. 
+Anchor builders start to imagine that they can aggregate the load-bearing properties of each component, which might not be true at all.  One tiny piece is probably holding most of the weight most of the time, with only other tiny pieces as backups. 
+Adjustable anchors. Anchors that self-adjust, like quad and sliding X configurations, do not eliminate extension. Mathematical data suggest the potential shock loads created by extension (even limited and minimized extensions) can be severe. If an anchor is constructed with only two pieces of equipment, like two 10kN cams, all the requirements of a SRENE anchor could be met. Yet a load large enough to make a single piece fail could catastrophically shock-load the second piece as well. Lesson Learned: If you’re using self-adjusting systems, make sure ALL the components can survive the expected loads AND potential shock loads. Bomber pieces are required.  
+Don't forget, adjustable systems do not necessarily create a perfect load distribution.  Add a human factor or a large load and the resulting shock-loads can be more consequential than anchor-builders realize. 
+Stacked quads or Xs. Just as the self-adjusting properties of a single sliding X or quad configuration are imperfect, stacking these configurations multiplies those imperfections. The failure of a single piece proceeds to shock-load all the remaining pieces. Lesson Learned: When stacking adjustable systems, make sure the components can handle expected loads AND potential shock loads. 
+All these potential extensions are also potential shock-loads.  Can all the placements handle all those potential loads? 
+MORE COMPLEX ANCHORS SERENE and EARNEST anchors are usually effective for simple top-rope anchors, but there are circumstances where an inability to escape that thinking could prove problematic. More complex anchors require more complex thinking and problem solving. These scenarios don’t occur that often, but, as climbers’ experience grows, most of us eventually will run into one or more of them: The direction of load applied to an anchor changes. The belayer could lean on an anchor in one direction, the belay might tug the anchor in a different direction, and two climbers at an anchor might fidget and tug and lean in lots of directions. Belay transitions on multi-pitch climbs can offer dramatic direction of load changes too. Typically, the anchor is rigged to belay a second climber, and then the same anchor is used for the lead belayer. The two loads could be completely different. 
+All these different changes in the direction of load will shift the entire load onto a single component.   
+  The components available for anchoring might be vastly dissimilar. Some cams are rated to hold over 14kN, while the smallest cams may be rated to hold less than 6kN. Even if equalization were achievable in an anchor, why would anyone expect these two cams to do equal work? They are not equally valuable components. When anchoring components have vastly dissimilar load-bearing properties, the rigging will have to be more complicated. 
+The concept of equalization presumes that each component is equally valuable.  But, even perfect placements in perfect rock do not alway have equal load bearing properties, as pictured here.  Anchor builders might instead make gestures to prioritize the strongest pieces, to equitably distribute load, rather than equalize. 
+  A climber often has to construct an anchor with limited resources. The values and principles of anchoring do not change, but building a fundamentally sound anchor with limited resources is very challenging. It often requires some innovative and artistic problem-solving, hence the complexity. 
+How often has this happened to you?  You've got to build an anchor with the gear you have left.  It can get complicated when the resources are limited. 
+It should also be mentioned that the circumstances mentioned above might coincide and overlap. Since direct belays rely on fundamentally sound anchors, they may not be an option in some of these extreme scenarios.  Belayers may need to insert their own bodies into the system, using stance to supplement the anchor, relying on the anchor as a backup only. Moreover, there is such a thing as a no-win scenario in climbing and in anchoring, when the available resources, the working skill set, or various dire circumstances will not allow an appropriate anchor to be built. When faced with this scenario, a tactical retreat, a call for assistance, or the aid of another climber is preferable to settling for anchors that may well result in catastrophic failure. THE TRIPLE S: FUNDAMENTALS OF COMPLEX ANCHORS When anchoring becomes more complicated, a more sophisticated approach positions the anchor builder to answer three basic questions: Is the anchor strong enough? Is the anchor secure enough? Is the anchor as simple as it can be? This is a broader, more inclusive way to think about anchors than the SERENE-style mnemonic. Call it the Triple S approach. Triple S anchors do not strive to equalize or to eliminate extensions; they strive to distribute load intelligently, minimize extensions, and avoid edge-case failure scenarios. Triple S anchors do not attempt to aggregate strength; they rely on unquestionably strong component parts and anticipate a human factor in that calculation. Triple S anchors do not muddle into unnecessary complexity; they solve the anchoring problem as efficiently as possible. Strength. An anchor must be adequately strong to sustain all potential loads applied to it. Then, an anchor’s strength must be padded with a margin of error that could account for any number of mistakes that all humans are wont to make. Let’s be conservative and provide ourselves with a 100 percent margin of error. That would mean that any anchor should be strong enough to sustain all potential loads applied to it multiplied by two. Security. This means that if anything unexpected happens—components fail, the direction of load changes—the anchor must survive those unexpected changes. An anchor that is secure has backups. It has systemic redundancy all the way to the masterpoint. If any single point in the anchor were to fail, other points would provide adequate backups. We make a few exceptions for anchors that are so titanic in nature (large, stable trees and boulders) that we might rely upon these single features alone, but even these features could be rigged in a redundant fashion.  Simplicity. A climber needs to appreciate that any anchor can quickly become convoluted and overly complex if it is rigged to solve phantom hazards or improb- able contingencies, or if it slavishly adheres to anchoring principles that are unachievable. For any given anchor, simplicity refers to the overall amount of time to construct and deconstruct an anchor. Simplicity refers to the overall amount of equipment needed, including rope, slings, carabiners, and any amount of padding or edge protection. All this should be minimized. Simplicity also refers to the number of knots being tied and untied, the number of steps needed to construct the anchor, and the distance the components are separated. All these should be minimized too. When time, equipment, and number of steps are all minimized, and an anchor still demonstrates adequate strength and security, an anchor will have achieved the best end result our current knowledge and technology can offer.  
+More Like This 
+September 17, 2026 
+The Prescription—Groundfall
+September 17, 2026 
+Read more → 
+September 17, 2026 
+September 15, 2026 
+American Alpine Club Launches New Mentorship Program in Grand Teton National Park
+September 15, 2026 
+Read more → 
+September 15, 2026 
+August 11, 2026 
+The Prescription—Fall from Ram's Horn Anchor
+August 11, 2026 
+Read more → 
+August 11, 2026 
+July 16, 2026 
+The Prescription—Fall From Anchor
+July 16, 2026 
+Read more → 
+July 16, 2026 
+May 13, 2026 
+The Prescription—Leader Fall on Rock 
+May 13, 2026 
+Read more → 
+May 13, 2026 
+March 18, 2026 
+An Interview with ANAC Editor Pete Takeda 
+March 18, 2026 
+Read more → 
+March 18, 2026 
+February 24, 2026 
+Elsewhere: The Problem of Human Waste Management in the Wilderness
+February 24, 2026 
+Read more → 
+February 24, 2026 
+February 12, 2026 
+The Prescription—Ground Fall
+February 12, 2026 
+Read more → 
+February 12, 2026 
+January 22, 2026 
+The Prescription—The Stacked Rappel 
+January 22, 2026 
+Read more → 
+January 22, 2026 
+December 15, 2025 
+Know Before You Go—Calling for a Rescue 
+December 15, 2025 
+Read more → 
+December 15, 2025 
+December 11, 2025 
+The Prescription—Crevasse Fall
+December 11, 2025 
+Read more → 
+December 11, 2025 
+November 12, 2025 
+The Prescription—Anchor Failure 
+November 12, 2025 
+Read more → 
+November 12, 2025 
+October 16, 2025 
+The Prescription—Ground Fall 
+October 16, 2025 
+Read more → 
+October 16, 2025 
+September 17, 2025 
+The Prescription—Off Route Rappel 
+September 17, 2025 
+Read more → 
+September 17, 2025 
+August 12, 2025 
+The Prescription—Free Solo Fall
+August 12, 2025 
+Read more → 
+August 12, 2025 
+June 26, 2025 
+The Prescription—Rappel Fatalities
+June 26, 2025 
+Read more → 
+June 26, 2025 
+May 15, 2025 
+The Prescription—Fatal Rockfall
+May 15, 2025 
+Read more → 
+May 15, 2025 
+Tagged: Education 
+Newer Post EDUCATE: New Trends in Climbing Accidents—Summer 2023 Edition Older Post Gym to Crag 
+  
+  
+Back to Top 
+About 
+Our Mission 
+Governance 
+Awards 
+Lifetime Members 
+FAQ 
+Privacy Policy 
+Contact 
+Jobs 
+Jobs 
+Our Partners 
+Brand Partners 
+Organizational Partners 
+American Alpine Club, 710 10th Street Suite 100, Golden, CO, 80401 303-384-0110 [email protected] 
+No results found
+=================================================================
+URL: https://americanalpineclub.org/news/2018/2/14/rappelling
+HTTP: 200   BYTES: 316068
+--- PLAIN TEXT (chars: 18929) ---
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Guest User 
+June 20, 2023 
+Educate 
+Rappelling 
+Guest User 
+June 20, 2023 
+Educate 
+Rappelling was once considered a prerequisite skill for any climber navigating 5th class terrain. It was a mainstay of introductory texts, climbing classes, and novice climbers were often taught to rappel before they ever climbed their first pitch.  Much of that has changed, and large numbers of climbers enjoy all kinds of outings where rappelling is both unnecessary and perhaps unwise. Many toprope venues do not require rappelling during setup, many sport climbing venues are equipped to quickly clean anchors by lowering, bouldering usually does not require any form of technical ropework (much less rappelling), and most modern climbing gyms flatly disallow rappelling. As a result, rappelling is something that many climbers understand conceptually (having lowered each other) but fewer have actually experienced. As a result, when rappelling accidents happen to beginners we often discover that the contexts of rappelling were not perfectly understood, the fundamental physics of rappelling were confused, and the variability of the rigging was understated or oversimplified by mentors and instructional materials.  
+A generation ago, every climber learned to rappel. Early rappel techniques, like the Dulfersitz, helped climbers learn the relationship between the body and rope friction. These techniques still work, but they don't provide many options for backups or added security. 
+By comparison, experienced climbers have often rappelled hundreds or thousands of times, but an unfortunate number of us also seem to be randomly involved in rappelling accidents. In these cases, preventative practices like knotted rope ends, using backups, and a system of careful double-checks were often overlooked or ignored, even though the value of these techniques is undisputed.  In this article, we hope to create a resource for novice climbers to understand what rappelling is, the contexts in which it happens most commonly, and a set of principles that should govern the rigging. We also hope to address any reader that may be well into their rappelling career. Perhaps some will find reasons to adopt practices that they have historically ignored, or revise the practices they are currently committed to using regularly. In some cases, this article may simply validate what a reader is already doing, but in that case we hope it might also give them a vernacular for communicating with their friends, students, and mentees.  What is rappelling? To put it most simply, rappelling is just lowering your own mass down a climbing rope. In belaying, the belayer remains stationary and the rope moves. In rappelling, the rope remains stationary, there is no belayer, and the rappeller is the thing that is moving. Once a climber has rappelled a few times, these distinctions seem painfully obvious. But, as thousands of climbing instructors will attest, until a person has experienced the fundamental difference between being lowered and rappelling, it’s not obvious at all. A rappeller has independence, agency, and control in a way that a person being lowered does not. That can be advantageous, but it also means that rappellers sometimes lose the advantages and redundancy of team work. There are two main variations to rappelling mechanics: fixed-line rappelling and counterweight  rappelling. In fixed line rappelling, a climbing rope is connected to an anchor, the rope remains stationary, and the rappeller can rappel all the way down to the other end of the rope. In counterweight rappelling, a climbing rope is not fixed.  Instead the rope runs freely through a rappel station, set of carabiners, or around an object. In this arrangement, a rappeller must capture both strands of rope within the rappel in order to counterweight around the rappel anchor point, and the rope can be retrieved from below. 
+In counterweight rappelling, a rope runs freely through a rappel fixture.  As a result, a rappel device must capture both strands of the rappel rope. The rappeller effectively counterweights themselves.  
+In fixed line rappelling, the rappel rope is affixed to an anchor, so the rappeller does not need to effect a counterweight. The rappeller can rappel a single strand of rope. 
+When do climbers rappel? Climbers rappel for two main reasons, in two primary contexts: single pitch rappelling and multistage rappelling. Both options are slightly different, and a climber learns to adapt the rigging, the device selection, and the anchoring accordingly. Multistage rappelling happens when climbers ascend a multipitch climb and descend the feature through a sequence of rappels. They climb a big wall, up up up, in sections, and then they rappel, down down down, in sections.  Single pitch rappelling . Climbers also occasionally rappel when they clean anchors in a single pitch setting. Sometimes, local custom or policy require climbers to rappel when they clean. Sometimes, lowering is not an option. Sometimes, rappelling is needed in emergencies.  
+“ The first step in avoiding any climbing incidents is good prior planning.  Get all the information you can from the guidebooks.  It is also a good idea to take a copy of a route topo—even if you have done the route before.  And consider looking at blogs and talking with friends or acquaintances for information. Equipment inspection before each season—and before each climb—is always important. Is it time to retire your ropes, slings, or harness? Look closely at all the gear to see if there are any obvious wear and tear issues and consult the manufacturers for recommendations. Double-check any critical system carefully before committing to it.  Look through and inspect all critical links, carabiners, the rope’s integrity, the harness’ key points (buckles, belay loops, and connection points).  It’s always helpful to have a partner nearby so that climbers can double check each other. Decide how the climbing team will communicate before the need for communication arises, minimize the amount of words needed to relay information unambiguously, and focus on communications that initiate action. ” 
+— Rob Hess, UIAGM/IFMGA. From Accidents in North American Mountaineering 2012. 
+Fundamental Principles of Rappelling You should be secure during the setup because rappels are often rigged in proximity to cliff’s edges and precipices, and even careful and experienced climbers are endangered by that kind of exposure.  You should use appropriate backups because a variety of factors make it likely that a rappeller will lose control of the rappel.   You should manage the ends of the rope because we often rappel in the dark, when tired, with unfamiliar ropes and in unfamiliar terrain, and since we often rappel rapidly, the ends of the rope can present a unique hazard.  Avoid Entanglements.  Rappelling involves a lot of rope that must be carefully managed and rappel devices that notoriously entrap hair, hoody-strings, straps, and clothing, the last principle asks us to manage the rope and manage ourselves to avoid entanglements. Security During Setups There are lots of ways to be secure during setup. Generally, the options fork into two initial categories: technical and non-technical. Non-technical security does not involve anchors or tethers or carabiners. It’s simply staying away from a cliff’s edge or staying seated when setups are awkwardly close to a cliff’s edge. Technical security uses some sort of tether, sling, PAS, or the climbing rope to connect the climber to an anchor during setup. The context of the rappelling usually inspires a wide range of variations among the tethering methods.  
+With their back turned towards a precipitous cliff's edge and their attention focused on setup tasks, these climbers are using technical security (a tether and locking carabiner) to stay secured during setup.  
+“ Notes on appropriate set up: Be sure that the rope actually passes through the rappel device properly, that a bight includes the carabiner and that the carabiner / extension is properly attached to harness. If pre-rigging – all partners get eyes on each other’s systems. ” 
+— Rob Hess, UIAGM/IFMGA. Accidents in North American Mountaineering 2012. 
+Appropriate Backups A rappel backup effectively provides a backup for the rappeller’s brake hand. If the rappeller were to release their grip of the brake strand for any reason (losing control, rockfall, medical emergency) the backup would effectively hold the rope instead of the rappeller’s brake hand. There are three common variations: a friction hitch backup, a firefighter’s belay, or the use of an Assisted Braking Device. Friction Hitch Backup A Friction Hitch Backup can be quickly paired with any tube style rappel device, but the setup has to be precisely configured. If a backup doesn't work when you need it to, it constitutes little more than wasted time, material, and effort. Common examples include friction hitch backups that are poorly dressed, iced or frozen, or they don’t assert enough friction to grip the brake strands with adequate braking power. Also, if a friction hitch backup is too long, it will push up against a rappel device, pushing the hitch along instead of allowing it to grip the brake strands.  It’s important to get the lengths just right so that the backup engages. On steeper rappels, an inverted rappeller can easily bring the friction hitch into dangerous proximity to the rappel device.  
+Precise rigging is vital to an effective rappel backup. It's not enough to apply a friction hitch; the distances and positions of all the pieces have to be just right. 
+When we don't pay attention to the details, when the rigging is imprecise, our backups are ineffective. This climber has wasted a lot of time and energy rigging a backup that won't work. 
+Since the rigging of friction hitch backups has to be so precise, many rappellers prefer to extend their rappel devices away from their harnesses. In this configuration, the friction hitch backup can be connected directly to the belay loop. In general, extensions allow for a greater margin of error in the rigging of rappels and their backups, which is advantageous. 
+An extension built with a double length nylon sling positions a rappel device far enough from a belay loop that almost any friction hitch backup will be effective. 
+An autoblock friction hitch is a great option when tying a rappel backup.  A small loop of 5mm nylon can be quickly deployed for the task. 
+The auto block is tied by enwrapping the brake strand(s) of the rappel, as many times as the material length allows... 
+...and the autoblock is completed by rejoining the nylon loop with the locking carabiner. 
+There are eternal debates about the type and style of extension used to separate a rappel device from the harness. Suffice it to say, there are many adequate options. As long as the option is adequately strong and secure, without compromising overall efficiency, it's probably a good one. Some of the most common alternatives include a Personal Anchoring System (PAS) or quickdraw with locking carabiners. For multipitch rappelling, an extension that has a modular leg can be used to both extend the rappel and clip into anchors during rappel transitions. 
+A locker draw extension. 
+A PAS extension. 
+An offset extension is great for multistage descents. 
+Firefighter’s Belay Firefighter’s Belays are effective backups too, but they have to be executed correctly.  To provide a firefighter’s belay, the belayer should be attentive, with eyes on the rappeller and hands on the brake strand(s) of the rope. If the rappeller were to lose control of the rappel, the attentive belayer would pull down assertively on the brake strand(s) in order to effect enough braking force to halt the rappeller’s descent. Much like a poorly rigged friction hitch backup, a firefighter’s belay that is inattentive, loose, or off the fall line will likely be ineffective. 
+When this climber offers a firefighter's belay, she means it.  She's attentive and ready to halt the rappeller at any moment. 
+When rappellers lose control it happens quickly and unexpectedly, but a quick and firm tug on the brake strands will bring the rappeller to a halt. 
+Managing The Ends of the Rope Managing the ends of the climbing rope is often a vital technique to keep rappellers from rapping off the end of the rope. Commonly, the ends of the rope are either conjoined or bulky stopper knots are tied, such that the knot that would ram into a friction hitch or rappel device, reliably arresting the rappel. 
+A pair of bulky stopper knots are among the easiest ways to manage the ends of the rope. 
+Conjoining the rope ends and carrying them to the ground has the added advantage of managing the ends of the rope while also avoiding tossing ropes down the cliff. 
+Avoid Entanglements It’s important to keep anything from getting snagged in a rappel tool, and it’s also important to keep one’s ropes organized and moving fluidly. Entanglements of hair, clothing, or the rope can create serious problems while rappelling, especially in adverse conditions. Tossing Ropes It is rarely necessary or expedient to throw ropes down a cliff. Often, the tails of rope can be gently lowered to the ground, or a bight of rope can be lowered and the tails carried to the ground by the rappeller. It’s also likely that tossed ropes will land on other climbers, in places that are difficult to retrieve (trees or cracks), or places that are awkwardly gross (mud, poop, carrion, etc). A rappeller can avoid entanglements by avoiding tossing ropes. Conclusion It is a worthwhile thought experiment to imagine how climbers create margins of error, how we use backups, and how/when we selectively (and hopefully carefully) disregard those techniques. Typically, a climber navigating 5th class terrain uses a rope system to mitigate the risk of ground or ledge impact, but sometimes we intentionally neglect to place enough protection to effectuate the rope system we’re tied to. Those are enormously risky behaviors, but we tend to engage in them quite readily when we perceive there to be a low probability of incident, like when the climbing is easy or unremarkable. Similarly, a small portion of climbers free-solo in 5th class terrain, and their calculation is identical: they perceive there to be a low probability of incident, and they therefore eschew a rope system altogether. The indisputable reality is that good climbers fall off of easy terrain every year.  Experienced rappellers lose control, rap off the ends of rope, or incorrectly rig their rappels. As a species, humans don’t always reconcile their rational/analytical response to risk with their intuitive/emotional response. As a result, best practices like using backups, managing the ropes ends, staying secure during setups, and careful double checks are often characterized as overly conservative, burdensome, and slow. Similarly, eschewing these practices altogether, which is actually tantamount to free-soloing in a demonstrable ways, can be characterized as a matter of preference, style, or status. Instead, take the time to appreciate that each rappel is merely similar to all previous rappels. In quantifiable ways, every rappel is also dissimilar to all previous rappels.  If that is true, the way we rappel is also merely similar to the way we rappelled on every previous occasion. The solutions we use to descend our next rappel will be unique in appreciable ways. So, the fundamental principles of rappelling can be used as a unique questionnaire for every rappel.  A rappeller should have compelling and accurate responses to each of these questions before rappelling: Am I secure while I setup the rappel? Am I using appropriate backups? Am I managing the ends of the rope? Am I avoiding entanglements?  Know the Ropes: How to Rappel   
+More Like This 
+September 17, 2026 
+The Prescription—Groundfall
+September 17, 2026 
+Read more → 
+September 17, 2026 
+September 15, 2026 
+American Alpine Club Launches New Mentorship Program in Grand Teton National Park
+September 15, 2026 
+Read more → 
+September 15, 2026 
+August 11, 2026 
+The Prescription—Fall from Ram's Horn Anchor
+August 11, 2026 
+Read more → 
+August 11, 2026 
+July 16, 2026 
+The Prescription—Fall From Anchor
+July 16, 2026 
+Read more → 
+July 16, 2026 
+May 13, 2026 
+The Prescription—Leader Fall on Rock 
+May 13, 2026 
+Read more → 
+May 13, 2026 
+March 18, 2026 
+An Interview with ANAC Editor Pete Takeda 
+March 18, 2026 
+Read more → 
+March 18, 2026 
+February 24, 2026 
+Elsewhere: The Problem of Human Waste Management in the Wilderness
+February 24, 2026 
+Read more → 
+February 24, 2026 
+February 12, 2026 
+The Prescription—Ground Fall
+February 12, 2026 
+Read more → 
+February 12, 2026 
+January 22, 2026 
+The Prescription—The Stacked Rappel 
+January 22, 2026 
+Read more → 
+January 22, 2026 
+December 15, 2025 
+Know Before You Go—Calling for a Rescue 
+December 15, 2025 
+Read more → 
+December 15, 2025 
+December 11, 2025 
+The Prescription—Crevasse Fall
+December 11, 2025 
+Read more → 
+December 11, 2025 
+November 12, 2025 
+The Prescription—Anchor Failure 
+November 12, 2025 
+Read more → 
+November 12, 2025 
+October 16, 2025 
+The Prescription—Ground Fall 
+October 16, 2025 
+Read more → 
+October 16, 2025 
+September 17, 2025 
+The Prescription—Off Route Rappel 
+September 17, 2025 
+Read more → 
+September 17, 2025 
+August 12, 2025 
+The Prescription—Free Solo Fall
+August 12, 2025 
+Read more → 
+August 12, 2025 
+June 26, 2025 
+The Prescription—Rappel Fatalities
+June 26, 2025 
+Read more → 
+June 26, 2025 
+May 15, 2025 
+The Prescription—Fatal Rockfall
+May 15, 2025 
+Read more → 
+May 15, 2025 
+Tagged: Education 
+Newer Post Managing Risk Older Post Climber Communication 
+  
+  
+Back to Top 
+About 
+Our Mission 
+Governance 
+Awards 
+Lifetime Members 
+FAQ 
+Privacy Policy 
+Contact 
+Jobs 
+Jobs 
+Our Partners 
+Brand Partners 
+Organizational Partners 
+American Alpine Club, 710 10th Street Suite 100, Golden, CO, 80401 303-384-0110 [email protected] 
+No results found
+=================================================================
+URL: https://americanalpineclub.org/news/2020/4/2/belaying
+HTTP: 200   BYTES: 282746
+--- PLAIN TEXT (chars: 23324) ---
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+June 19, 2023 
+ Educate 
+ Guest User 
+ Belaying 
+Guest User 
+June 19, 2023 
+Educate 
+Belaying 
+Guest User 
+June 19, 2023 
+Educate 
+View fullsize 
+The following article is reproduced from the 2016 edition of Accidents in North American Climbing . Author: Ron Funderburke. Climbers have been belaying for as long as they’ve been using ropes. We use some type of belay in almost every roped climbing context—it is the essential skill that unites all disciplines. It’s interesting, therefore, to see how little agreement there is about the “best” belay techniques, how distracting our assertions about belaying tend to be, and how rigidly dogmatic we can be about a task that many understand so imperfectly. 
+This dogmatic approach persists even though using a rope to belay something valuable—whether a load of cargo on a ship or a climber on a cliff—has always been organized by three fundamental principles: There should be a brake hand on the rope at all times. Any time the brake hand slides along the rope, the rope should be in the brake position. The hands and limbs should be positioned according to their natural strength. These are the principles that we should use to evaluate belaying, yet our discussion of “good” or “bad” belaying often revolves around a specific biomechanical sequence. It’s time to abandon this way of talking and thinking about belaying. It’s misleading, reductive, and provokes more arguments that it solves. Meanwhile, a cursory perusal of any edition of Accidents reveals there are severe consequences for imprecise understanding of belaying. In recent years, 5 to 10 percent of all incidents reported have involved inadequate belays. This edition of Know the Ropes will equip readers with language and principles that unify all belay contexts. Additionally, for those who are new to belaying, those who want to learn to belay in different contexts, or those who aren’t sure about their current technique, this article will provide some suggestions for how to do so in a fundamentally sound way. THE ORIGINS OF BELAYING PRINCIPLES The earliest belayers used the most primitive technique: The belayer held the rope tightly and did not let go under any circumstance. Belayers had to be very strong, and the rope had to be kept very tight. And the brake hand had to be on the rope at all times. Even the strongest belayers and the lightest climbers wouldn’t stand a chance without this fundamental principle.  The addition of friction to the belay system allowed smaller belayers to secure bigger climbers. Wrapping the rope around features in mountain terrain or the belayer’s body provided enough friction to hold larger loads.  Friction also introduced two new realities to belaying. First, friction could be increased and decreased, creating a “belay cycle.” Increased friction is valuable when holding a load; decreased friction is valuable when trying to move rope through the system. The second new reality was that friction allowed the belayer to relax a little. In the more primitive form of belaying, without friction, the belayer’s hand-over-hand technique maintained a constant grip on the rope. By contrast, a belay system with friction allows the belayer to relax [their] grip at some points in the cycle, which, naturally, deprioritizes vigilance. These changes led to the second fundamental principle of belaying: Since every belay cycle has a point of high friction, it makes sense to spend as much time in that position as possible. Therefore, whenever the brake hand slides along the rope, the rope should be in the brake position. If a climber falls while the brake hand is sliding on the rope, it obviously will be easier and quicker to arrest the fall if the rope is already in the brake position. Since the addition of friction to the system, every major evolution in belaying has involved some sort of technology. First came the carabiner, which not only allowed belayers to augment their friction belays but also invited the use of hitches, tied to carabiners, as belay tools. The most effective of these was the Munter hitch.  
+The Munter hitch offered a braking position that was the same as the pulling position, so the belay cycle was easy to teach and learn. It soon became the predominant belay technique in all disciplines. (Before the advent of reliable protection, dynamic belays, and nylon ropes, belaying was primarily the duty of the leader. A second might belay the leader, but the leader was not expected to fall, nor was it widely expected that a leader fall could be caught.) The Munter hitch, belaying a second from above, conforms naturally to the third fundamental principle of belaying: It positions the hands, limbs, and body according to their natural strength. It keeps the belay comfortable and strong throughout the belay cycle, and while taking rope in, catching falls, holding weight, and lowering. 
+THE MODERN ERA An era ago, these fundamental principles were not really in dispute. They applied to body belays (hip belays, butt belays, shoulder belays, boot-axe belays, etc.), terrain belays (belays over horns, boulders, and ridgelines), and belays on carabiners (Munter hitch). However, by the Second World War, climbers began to use nylon ropes and other equipment that could handle the forces of leader falls. Moreover, climbing clubs, schools, and enthusiasts began to experiment with redirecting the climbing rope through a top anchor, so that belaying on the ground, for both the leader and follower, became much more common. Pushing the limits of difficulty also became more common— leading to more falling. Belayers around the world also began to experiment with new belay tools that redirected the braking position 180 degrees—the most common early example was the Sticht plate, but the same principle applies to today’s tube-style devices. Instead of the brake strand of rope running in the same direction as the loaded strand (the climber’s strand), the belayer had to hold the brake strand in the opposite direction. For many years, instructors and textbooks explained how to use these new manual belay devices (MBDs) by defaulting to the hand and body positions that had become entrenched from the use of the Munter hitch and the hip belay. The most common of these was the hand-up (supinated) brake-hand position on the rope.  The stronger, more comfortable technique with MBDs is a hand-down (pronated) position with the brake hand, and newer texts and instructors often adopted this technique, in order to connect the new technology with the fundamental principles of belay. But the resulting cacophony—with belay instruction varying wildly—gave students and climbers the impression that belaying did not have any governing principles.  We climbers have our sectarian instincts, and climbers today are as likely to argue the relative merits of various belay techniques as they are to argue about the merits of sport climbing and trad climbing, alpine style and expedition style. The goal of this article is to redirect all belayers’ attention to two indisputable truths:  Belaying happens in many, many different contexts.  Belaying in every context is most effective when it is based on the three fundamental principles, which long preceded any arguments we are currently having.  THE CONTEXTS OF BELAYING Even though we generally learn to belay in a fairly simple context (top-roping), belaying is much more diverse than what happens in an Intro to Climbing class. The most appropriate belay techniques can vary widely depending on the setting (gym, multi-pitch crag, alpine climb, etc.) and whether the climber is leading or following. Most generally, belaying happens in three different ways, using different techniques and tools for each: friction belays, counterweight belays, and direct belays.  FRICTION BELAYS In a friction belay, the rope runs directly between the belayer and climber, and there might not be any anchor. The potential holding power of the belay is relative to the amount of friction one can generate, the strength of the belayer’s grip, and the resilience of the object providing friction.  Friction belays are most common in mountaineering (though there are other contexts where they provide efficient and prudent options). In the mountains, there usually are long stretches of terrain where a full anchor is not necessary and building and deconstructing anchors might dangerously delay the climbers.  Most commonly, the belayer will select a feature of the terrain to belay or use [their] body to create friction. The belay stance must replace the security that an anchor might have provided, whether by bracing one’s feet, belaying over the top of a ridgeline, or another method. Any terrain features used to provide friction or a stance must be carefully inspected to ensure they are solid and won’t create a rockfall hazard.  COUNTERWEIGHT BELAYS Whether climbing single-pitch routes or belaying the leader on a multi-pitch climb, these are the most commonly used belay techniques. The climbing rope is redirected through a top anchor or a leader’s top piece of protection, and the belayer provides a counterweight, coupled with effective belay technique and tools, to hold or lower the climber or catch a fall.  Even though there are plenty of exceptions, the vast majority of American climbing happens in a single-pitch setting, on a climb that is less than 30 meters tall. The belayers and climbers generally are comparably sized, and the belayer is comfortably situated on the ground. Belaying this way provides a more social atmosphere, allowing for banter, camaraderie, and coaching. That’s why climbing gyms, climbing programs, and most casual outings gravitate toward this belay context.  However, the ease and comfort of single-pitch counterweight belays do not liberate the belayer from serious responsibilities. Thankfully, there are several different biomechanical sequences for belaying a top-rope that fall under the halo of the three fundamental principles. Each of the three techniques outlined below comes with a set of pros and cons that makes it the preferred methods of certain groups of climbers, instructors, and programs.  PBUS The top-roping belay technique commonly known as PBUS resonates with climbing instructors and mentors because it emphasizes the fundamental principles so distinctly. The hand transition is securely in the braking position, and it’s hard to imagine the belayer losing control if the climber were to fall while the hand was sliding. Plus, the ergonomics of the technique keep the wrist and grip pronated. PBUS is most effective when a top-roper is moving slowly and hanging frequently. When the climber moves quickly and proficiently, a strict adherence to this technique often causes the belay setup to collapse, which could allow the belay carabiner to cross-load. It’s also harder to move slack quickly enough to keep up with a proficient climber.  
+HAND OVER HAND If the belayer alternates brake hands, [they are] able to move slack through the belay cycle more quickly than with PBUS. As long as the brake hands are alternating in the braking position, this technique abides by the fundamental principles of belay, and it is a preferred technique for experienced belayers and for top-ropers who move quickly.  Many instructors and mentors dislike this technique because it allows the belayer to keep “a” brake hand on at all times, instead of keeping “the” brake hand on at all times. As a result, this technique is usually relegated to more experienced teams. 
+SHUFFLE The shuffle technique is most applicable when using an assisted-braking device (ABD) to belay, but it can be used with manual devices by a very experienced belayer (r ead more about assisted-braking devices ) . It requires the belayer to have a refined sense of how to grip the rope with varying degrees of intensity, all without relinquishing the readiness to brake. A loosely gripped brake hand can shuffle along the brake strand, up or down, without letting go. A tightly gripped brake hand can be used to catch falls. Many belayers find this technique unsettling because they are attached to the idea that a relentlessly strong grip on the brake strand is symbolic of the belayer’s commitment. With a proficient belayer, however, the shuffle technique is not only fundamentally sound, it also can be a smooth and reliable way to belay, especially with an ABD.  
+TOP-ROPE BELAYING IN ACTION 
+BELAYING A LEADER Lead belaying involves the same fundamental counterweight arrangements as top-rope belays, but the dynamics involved in a lead fall greatly augment the forces a belayer must contend with. The loads can be severe and startling. Moreover, there is much more to effective lead belaying than simply paying out slack and catching occasional falls. The interplay of slack and tension requires quick and seamless adaptation, practiced and undistracted fine motor skills, and a situational awareness that is hard to achieve if one has never done any leading oneself. Lead belayers must master the following skills: Setup and preparation Correct use of the chosen belay device Compensating for unnecessary slack Catching falls Unfortunately, lead belayers may only learn a portion of these skills before they are asked to perform all of them on a belay. It’s easy to imagine how a rudimentary skill set can result in frustration, accidents, or even fatalities.  SETUP AND PREPARATION A lead belayer needs to determine the likely fall line for a climber who has clipped the first piece of protection. Standing directly beneath the first piece and then taking one step out of the fall line (roughly 10 degrees) will usually keep a falling leader from landing directly on the belayer’s head, while still keeping the belayer in position to give an effective belay.  Once the lead belayer decides where [they want] to stand, the rope should be stacked neatly on the brake-hand side, right next to the belayer’s stance. A knot in the belayer’s end of the rope (or tying in) closes the system.  USING THE BELAY DEVICE Lead belayers will have to learn some fine motor skills to offer an effective lead belay, especially with an ABD. It takes practice.  Most of the time, the leader keeps [their] brake hand wrapped entirely around the rope, as with any other belay. The lead belayer pays out arm lengths of slack as the leader moves, and then slides the brake hand down the rope with the rope in the brake position. The mechanics are mostly identical, whether the belayer is using an MBD (such as an ATC or other tube-style device) or an ABD.  But when the leader moves quickly or pulls a lot of slack to clip protection, the belayer will have to feed slack fast, without releasing the brake hand. This is easily learned with an MBD, using a form of the shuffle technique. But with ABD devices such as the Grigri, a specific technique for each device must be learned and practiced. Follow the manufacturer’s instructions and warnings. (Most have produced instructional online videos explaining the appropriate technique.) No matter which device you use, keep the fundamental principles of belaying in mind. Most importantly, your brake hand must stay on the rope as you feed slack.  COMPENSATING Lead belaying also involves a subtle exchange of giving and taking rope called compensating. When a leader makes a long clip, there is a moment where the rope is actually clipped above the leader’s head, and [they are] effectively on a short top-rope. As a result the belayer needs to make a seamless transition between giving slack, taking in slack, and giving slack again. The most extreme version of compensating happens when the leader downclimbs from a clip to a rest and then reascends to the high point. 
+View fullsize 
+CATCHING FALLS The most important part of catching a fall is stopping a leader from hitting the ground or a ledge—or abruptly slamming into the wall. On overhanging climbs, a leader is less likely to impact objects, so longer falls are acceptable. But on vertical or low-angled climbs, the same length of fall could easily cause the leader to impact features along the fall line.  The lead belayer must be constantly prepared to mitigate the fall consequence as much as [they] can, and a key part of this is maintaining the appropriate amount of slack and movement in the system. While belaying a leader on an overhang, the belayer might feel free to let the momentum of the counterweight lift [them] off the ground. This is the coveted “soft catch” that so many leaders seem to think is essential.  But when a fall is more consequential—when it might result in ledge impact or a ground fall—an astute belayer may “fight” the fall, sometimes even taking in slack and bracing to increase the counterweight effect.  It takes time and effort to learn this distinction, because every climb is a little different. One of the most important ways to learn lead belaying is to lead climb. An experienced leader will better understand the issues facing other lead climbers and will know what it feels like to have a belayer do [their] job perfectly. LEAD BELAYING IN ACTION 
+DIRECT BELAYS Direct belays connect the belay system directly to an anchor. As a result, the anchor must be fundamentally sound. That is to say, it has redundant construction, distributes loads intelligently to all the components, limits potential shock-loading if a single component were to fail, and is adequately strong. The anchor must easily sustain all the potential loads applied to it, plus a healthy margin of error. Its integrity should not be in question.  Read more about anchors here or here . Direct belays are the most prudent way to belay a second from the top of a rock or ice pitch where falls are likely and consequential. (That would include all fifth-class rock terrain and almost every ice climb at any grade.) They do not trap the belayer in a counterweight arrangement, allowing the belayer to manage the rope and multi-task. Because the belayer is attached to the anchor separately, the belayer can affect assistance techniques to help a climber move up if needed. Direct belays also put less force on an anchor than counterweight belays do (which shouldn’t matter, really, because the anchor should be bombproof). Lastly, they are particularly advantageous when belaying more than one person simultaneously.  Whether the belayer is using a Munter hitch, an MBD, or an ABD in a direct belay, the fundamentals apply: The brake hand is always on the rope, hand transitions occur in the braking position, and the limbs are positioned in ways that are comfortable and sustainable. Direct belays should confer all of the climber’s weight to the anchor, so it is easy to imagine a few different hand positions that take advantage of the belayer’s natural strength.Lowering is a completely different story with direct belays. As articles in Accidents will attest, lowering will usually require the belayer to disable or reduce a device’s autoblocking or braking function. As a result, the belayer should redirect the rope through the anchor and use a friction hitch or backup belay whenever [they are] lowering from a direct belay.  COMMON MISTAKES 
+FINAL THOUGHTS 
+View fullsize 
+As we can see, there are so many variables to belaying that it can be counterproductive to say there is only one “right” technique. The appropriate belay method for each pitch depends on the terrain, the style and difficulty of climbing, the relative experience and weight of the climber and belayer, and the tools available. The “right” technique is the one that’s appropriate for each context, as long as it adheres to the fundamental principles of keeping your brake hand on the rope, sliding your hand only when the rope is in the braking position, and positioning your hands and body according to their natural strength. 
+Keep exploring belaying by watching our Know the Ropes videos here or checking out this slideshow . If you teach belaying or just want to take a deep dive, see the AAC’s own Gold Standard curriculum . Find more information on a variety of topics, including “ Climber Communication ,” by checking out our complete Know the Ropes collection. 
+More Like This 
+September 17, 2026 
+The Prescription—Groundfall
+September 17, 2026 
+Read more → 
+September 17, 2026 
+September 15, 2026 
+American Alpine Club Launches New Mentorship Program in Grand Teton National Park
+September 15, 2026 
+Read more → 
+September 15, 2026 
+August 11, 2026 
+The Prescription—Fall from Ram's Horn Anchor
+August 11, 2026 
+Read more → 
+August 11, 2026 
+July 16, 2026 
+The Prescription—Fall From Anchor
+July 16, 2026 
+Read more → 
+July 16, 2026 
+May 13, 2026 
+The Prescription—Leader Fall on Rock 
+May 13, 2026 
+Read more → 
+May 13, 2026 
+March 18, 2026 
+An Interview with ANAC Editor Pete Takeda 
+March 18, 2026 
+Read more → 
+March 18, 2026 
+February 24, 2026 
+Elsewhere: The Problem of Human Waste Management in the Wilderness
+February 24, 2026 
+Read more → 
+February 24, 2026 
+February 12, 2026 
+The Prescription—Ground Fall
+February 12, 2026 
+Read more → 
+February 12, 2026 
+January 22, 2026 
+The Prescription—The Stacked Rappel 
+January 22, 2026 
+Read more → 
+January 22, 2026 
+December 15, 2025 
+Know Before You Go—Calling for a Rescue 
+December 15, 2025 
+Read more → 
+December 15, 2025 
+December 11, 2025 
+The Prescription—Crevasse Fall
+December 11, 2025 
+Read more → 
+December 11, 2025 
+November 12, 2025 
+The Prescription—Anchor Failure 
+November 12, 2025 
+Read more → 
+November 12, 2025 
+October 16, 2025 
+The Prescription—Ground Fall 
+October 16, 2025 
+Read more → 
+October 16, 2025 
+September 17, 2025 
+The Prescription—Off Route Rappel 
+September 17, 2025 
+Read more → 
+September 17, 2025 
+August 12, 2025 
+The Prescription—Free Solo Fall
+August 12, 2025 
+Read more → 
+August 12, 2025 
+June 26, 2025 
+The Prescription—Rappel Fatalities
+June 26, 2025 
+Read more → 
+June 26, 2025 
+May 15, 2025 
+The Prescription—Fatal Rockfall
+May 15, 2025 
+Read more → 
+May 15, 2025 
+Tagged: Accidents in North American Climbing , Education 
+Newer Post Climber Communication Older Post Cleaning an Anchor in Single Pitch Climbing 
+  
+  
+Back to Top 
+About 
+Our Mission 
+Governance 
+Awards 
+Lifetime Members 
+FAQ 
+Privacy Policy 
+Contact 
+Jobs 
+Jobs 
+Our Partners 
+Brand Partners 
+Organizational Partners 
+American Alpine Club, 710 10th Street Suite 100, Golden, CO, 80401 303-384-0110 [email protected] 
+No results found
+=================================================================
+URL: https://americanalpineclub.org/news/2017/4/13/latest-educational-video-cleaning-an-anchor-in-single-pitch
+HTTP: 200   BYTES: 151231
+--- PLAIN TEXT (chars: 2250) ---
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Guest User 
+April 14, 2017 
+Educate 
+Latest Educational Video: Cleaning an Anchor in Single Pitch 
+Guest User 
+April 14, 2017 
+Educate 
+Like all climbing AAC education resources, cleaning an anchor in a single pitch setting has some simple principles that will help climbers find a technical solution to most common anchor-cleaning scenarios. Our most recent Know the Ropes video reminds climbers that anchor-cleaning should ideally be a principle-based procedure because The hardware on the tops of cliffs can vary wildly The stances vary quite a bit The tools climbers have available can vary too.  These principles will guide viewers to appreciate how safety systems work, how to be more efficient, and how to communicate effectively when cleaning. That kind of perspective helps us analyze our decision making and solve problems in adverse/unexpected conditions. 
+Tagged: Education 
+Newer Post AAC Statement on President Trump’s Executive Order for a  Review of Existing National Monument Designations under the Antiquities Act Older Post 2017 Excellence in Climbing Awards Announced 
+  
+  
+Back to Top 
+About 
+Our Mission 
+Governance 
+Awards 
+Lifetime Members 
+FAQ 
+Privacy Policy 
+Contact 
+Jobs 
+Jobs 
+Our Partners 
+Brand Partners 
+Organizational Partners 
+American Alpine Club, 710 10th Street Suite 100, Golden, CO, 80401 303-384-0110 [email protected] 
+No results found
+=================================================================
+URL: https://americanalpineclub.org/news/2025/6/17/2025-climbing-accident-trends-what-the-data-tells-us
+HTTP: 200   BYTES: 151883
+--- PLAIN TEXT (chars: 2248) ---
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Membership 
+Learn More
+Member Benefits
+Rescue Benefit
+Renew
+FAQ
+Our Work 
+Our Work 
+Gala
+Advocacy
+Publications
+Grants 
+Mentorship
+Climbing Grief Fund 
+Library 
+Chapters
+Lodging 
+Lodging
+Grand Teton Climbers' Ranch
+Hueco Rock Ranch 
+New River Gorge Campground
+Gunks Campground
+Rumney Rattlesnake Campground
+Snowbird Hut
+Stories 
+Stories
+The Line
+The Prescription
+Log in
+Shop
+Donate 
+Donate Now
+Ways to Give
+Great Ranges Fellowship
+Join 
+Hannah Provost 
+June 17, 2025 
+2025 Climbing Accident Trends: What the Data Tells Us 
+Hannah Provost 
+June 17, 2025 
+It’s that time of year again–the AAC has invited the editor of Accidents in North American Climbing , Pete Takeda, to hop on the pod to chat about emerging trends in climbing accidents. This year, we’re also delighted to have a conversation with Dr. Valerie Karr, a professor at UMASS who has stepped in to help us with a massive data analysis project. Valerie used grounded theory analysis to parse through 20 years of accidents data—picking out patterns in how human behavior contributes to accidents. We discuss some examples like risk normalization, the mentor trap, and attitudes around fixed gear. Dive into the podcast to hear about her findings and learn more about the case studies that stuck out to the editors this year. 
+Listen Now
+Episode Resources: Get the 2025 Accidents Book—Join the AAC or Renew Learn More about Dr. Valerie Karr 
+Tagged: AAC Podcast 
+Newer Post The Line: Coveted Chinese Wall Finally Climbed Older Post Guidebook XIV—Policy Spotlight 
+  
+  
+Back to Top 
+About 
+Our Mission 
+Governance 
+Awards 
+Lifetime Members 
+FAQ 
+Privacy Policy 
+Contact 
+Jobs 
+Jobs 
+Our Partners 
+Brand Partners 
+Organizational Partners 
+American Alpine Club, 710 10th Street Suite 100, Golden, CO, 80401 303-384-0110 [email protected] 
+No results found

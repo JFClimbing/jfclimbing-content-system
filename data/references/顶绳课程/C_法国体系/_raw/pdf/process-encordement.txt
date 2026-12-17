@@ -1,0 +1,6 @@
+Fiche technique 
+de sécurité 
+Process encordement 
+Généralités 
+De nombreux accidents, aux conséquences souvent dramatiques, surviennent sur des nœuds 
+d'encordement mal réalisés, ou plutôt mal finis. D’où l’importance des précautions suivantes :

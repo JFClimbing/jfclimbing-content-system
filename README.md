@@ -4,6 +4,11 @@
 
 一套完整的抖音/小红书内容预测与运营工具包。AI 在任何平台（Claude / GPT / Minis / 自建）上都能复现。
 
+> 📦 **全量运营数据（2026-12-17 同步）**：`data/` 三平台原始数据、`ops-manual/` 复盘与脚本、
+> `workspace/predictions/` 预测、`figures/`、`blog/`、`tools/` 脚本、`野攀拍摄_可发微信/` 全部 PDF 交付物。
+> 详见 [docs/运营数据仓库说明_2026-12-17.md](docs/运营数据仓库说明_2026-12-17.md)；
+> 同步脚本：`tools/github_full_sync.py`（`--dry-run` 先看清单）。
+
 ---
 
 ## 🚀 快速开始（给新 AI 的 prompt）

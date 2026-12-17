@@ -1,0 +1,557 @@
+// 绳结教学台 · 八字结 / 优胜美地布林结（anatomy kit · 黑白）
+import { writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const SKILL = "C:/Users/JF/.dsh/skills/anatomy";
+const k = await import(pathToFileURL(`${SKILL}/kit/iso-kit.mjs`).href);
+const { kitScript } = await import(pathToFileURL(`${SKILL}/scripts/inline-kit.mjs`).href);
+
+const argTheme = process.argv.includes("--light") ? "light" : "dark";
+const only = process.argv.find((a) => a.startsWith("--only="))?.slice(7) || "all";
+const WIDTH = 1060;
+const HEIGHT = 760;
+
+// ---------------------------------------------------------------- 台面常量
+const BOARD = { x: -254, y: -172, w: 508, d: 344, r: 18 };
+const BOARD_Z = -16;
+const BOARD_H = 16;
+const FEET = [-236, 236];
+const CLAMP = { x: -214, y: -27, w: 52, d: 54, r: 5 };
+const RAIL = { x: -200, y: 108, w: 400, d: 6, r: 3 };
+const STUD_Y = 138;
+const STUD_X = [-170, -102, -34, 34, 102, 170];
+const ROPE_R = 4.9;
+const SLOT = { x: 66, y: -18, w: 78, d: 36, r: 16 };
+
+const P = k.fitProjection(
+  [...k.boxCorners(BOARD, BOARD_Z - 12, 26), [SLOT.x + SLOT.w, SLOT.y, 10], [CLAMP.x + CLAMP.w, CLAMP.y + CLAMP.d, 32]],
+  WIDTH,
+  HEIGHT,
+  { pad: 28, azimuth: 41, elevation: 31 },
+);
+
+const at = (p) => k.iso(p, P);
+const S = (paths, style) => k.solidSvg(paths, style);
+const L = (d, style) => k.lineSvg(d, style);
+const D = (points, style) => k.dotsSvg(points, style);
+
+// ---------------------------------------------------------------- 台面
+function board() {
+  const out = [];
+  out.push(`<path class="iso-halo" d="${k.haloOf(BOARD, BOARD_Z - 12, 2, P)}"/>`);
+  for (const x of FEET) {
+    for (const y of [-142, 142]) {
+      out.push(S(k.cylinder(x, y, 15, BOARD_Z - 12, 12, P, 24), { tone: "mid", bevel: 0.8 }));
+    }
+  }
+  out.push(S(k.slabOf(BOARD, BOARD_Z, BOARD_H, P, 16, 2.4), { tone: "mid", bevel: 0.6 }));
+  out.push(L(k.planOutline(k.insetPlan(BOARD, 6), 0, P, 16), { tone: "lo" }));
+  out.push(L(k.planOutline(k.insetPlan(BOARD, 13), 0, P, 16), { tone: "faint" }));
+  out.push(D(k.dotGrid(BOARD.x + 24, BOARD.y + 24, 19, 12, 26, 0, P), { size: 0.45, tone: "faint" }));
+  const screws = k.corners(BOARD, 20);
+  out.push(L(screws.map(([x, y]) => k.ring(x, y, 2.7, 0, P, 14)).join(""), { tone: "lo" }));
+  out.push(D(screws.map(([x, y]) => at([x, y, 0])), { size: 0.5, tone: "lo" }));
+  // 右侧刻度
+  const ticks = [];
+  for (let i = 0; i <= 20; i++) {
+    const y = -150 + i * 15;
+    ticks.push(k.lineOnTop([228, y], [228 + (i % 5 === 0 ? 13 : 7), y], 0.3, P));
+  }
+  out.push(L(ticks.join(""), { tone: "faint" }));
+  return out.join("");
+}
+
+function clamp() {
+  const out = [];
+  out.push(S(k.slabOf(CLAMP, 0, 13, P, 6, 1), { tone: "mid" }));
+  out.push(S(k.slabOf(k.insetPlan(CLAMP, 4), 13, 8, P, 5, 0.8), { tone: "hi", lit: true }));
+  out.push(L(k.lineOnTop([CLAMP.x + 8, CLAMP.y + 8], [CLAMP.x + CLAMP.w - 8, CLAMP.y + 8], 13, P), { tone: "faint" }));
+  for (const [sx, sy] of [
+    [CLAMP.x + 15, CLAMP.y + 3],
+    [CLAMP.x + 15, CLAMP.y + CLAMP.d - 3],
+  ]) {
+    out.push(S(k.cylinder(sx, sy, 5, 21, 4, P, 24), { tone: "mid" }));
+    out.push(L(k.knurl(sx, sy, 5, 21, 25, 30, P), { tone: "lo" }));
+    out.push(L(k.ring(sx, sy, 5, 25, P, 24), { tone: "hi" }));
+    out.push(D([at([sx, sy, 25])], { size: 0.4, tone: "hi" }));
+  }
+  out.push(L(k.corners(CLAMP, 7).map(([x, y]) => k.ring(x, y, 1.9, 13, P, 12)).join(""), { tone: "faint" }));
+  return out.join("");
+}
+
+function slot() {
+  const out = [];
+  out.push(`<path class="iso-shade" data-shade="0" d="${k.planOutline(k.insetPlan(SLOT, 3.6), -1, P, 14)}"/>`);
+  out.push(L(k.planOutline(SLOT, 0, P, 14), { tone: "mid" }));
+  out.push(L(k.planOutline(k.insetPlan(SLOT, 2.4), -0.5, P, 14), { tone: "faint" }));
+  out.push(L(k.lineOnTop([SLOT.x + 8, SLOT.y + 5], [SLOT.x + SLOT.w - 8, SLOT.y + 5], -0.3, P), { tone: "faint" }));
+  out.push(L(k.lineOnTop([SLOT.x + 8, SLOT.y + SLOT.d - 5], [SLOT.x + SLOT.w - 8, SLOT.y + SLOT.d - 5], -0.3, P), { tone: "faint" }));
+  for (const y of [SLOT.y - 5, SLOT.y + SLOT.d]) {
+    out.push(S(k.slabOf({ x: SLOT.x + 4, y, w: SLOT.w - 8, d: 5, r: 2 }, 0, 1.8, P, 4, 0.4), { tone: "mid" }));
+  }
+  return out.join("");
+}
+
+function stepRule() {
+  const out = [];
+  out.push(S(k.slabOf(RAIL, 0, 3, P, 4, 0.5), { tone: "mid" }));
+  out.push(L(k.lineOnTop([RAIL.x + 6, RAIL.y + 3], [RAIL.x + RAIL.w - 6, RAIL.y + 3], 3.1, P), { tone: "faint" }));
+  STUD_X.forEach((x, i) => {
+    out.push(S(k.cylinder(x, STUD_Y, 6.5, 0, 3.6, P, 24), { tone: "mid" }));
+    out.push(L(k.knurl(x, STUD_Y, 6.5, 0.6, 3.2, 26, P), { tone: "lo" }));
+    out.push(L(k.ring(x, STUD_Y, 6.5, 3.6, P, 24), { tone: "hi" }));
+    out.push(
+      k.faceTextSvg(k.topMatrix([x, STUD_Y + 12], 0.4, P, "x"), String(i + 1), { size: 5, tone: "lo", anchor: "middle" }),
+    );
+  });
+  return out.join("");
+}
+
+function pointer() {
+  const out = [];
+  const plan = { x: -13, y: RAIL.y - 9, w: 26, d: 18, r: 3 };
+  out.push(`<path class="iso-halo" d="${k.haloOf(plan, 3, 0.1, P)}" style="filter:blur(3px)"/>`);
+  out.push(S(k.slabOf(plan, 3, 5, P, 4, 0.8), { tone: "hi", lit: true }));
+  out.push(L(k.planOutline(k.insetPlan(plan, 3), 8, P, 4), { tone: "lo" }));
+  out.push(
+    `<path class="iso-top" d="${k.pathOf([[-6, RAIL.y - 9, 8], [6, RAIL.y - 9, 8], [0, RAIL.y - 21, 8.4]].map((p) => at(p)), true)}"/>`,
+  );
+  out.push(L(k.lineOnTop([-6, RAIL.y - 9], [0, RAIL.y - 21], 8, P) + k.lineOnTop([6, RAIL.y - 9], [0, RAIL.y - 21], 8, P), { tone: "hi" }));
+  out.push(D([at([0, RAIL.y - 17, 8.4])], { size: 0.45, tone: "hi" }));
+  return out.join("");
+}
+
+function nameplate(text) {
+  const plan = { x: -242, y: -160, w: 196, d: 26, r: 5 };
+  const out = [];
+  out.push(S(k.slabOf(plan, 0, 1.1, P, 4, 0.3), { tone: "faint" }));
+  out.push(L(k.planOutline(k.insetPlan(plan, 3), 1.1, P, 4), { tone: "faint" }));
+  out.push(k.faceTextSvg(k.topMatrix([plan.x + 10, plan.y + 17], 1.3, P, "x"), text, { size: 5.4, tone: "lo", anchor: "start" }));
+  return out.join("");
+}
+
+const EXTRA_CSS = `
+.iso{--knot-body:#6c6c70;--knot-hi:#c2c2c5;--knot-edge:#e6e6e8;--knot-tick:#54545a;--knot-brass:#a2a2a6;--knot-shadow:#000000}
+.iso[data-theme="light"]{--knot-body:#4a4a4e;--knot-hi:#b4b4b8;--knot-edge:#17171a;--knot-tick:#2b2b2f;--knot-brass:#74747a;--knot-shadow:#000000}
+`;
+
+// ---------------------------------------------------------------- 绳结数据
+const KNOTS = {
+  fig8: {
+    file: "figure8",
+    title: "八字结",
+    plate: "八字结 · 打结台",
+    fig: "Fig 1",
+    hint: "擦洗 / 空格暂停 / ←→ 换步",
+    slot: false,
+    steps: [
+      { at: 0.05, name: "① 主绳先做一个圈" },
+      { at: 0.33, name: "② 绳尾绕过主绳" },
+      { at: 0.6, name: "③ 绳尾从圈里穿回" },
+      { at: 0.82, name: "④ 收紧成形" },
+      { at: 0.94, name: "⑤ 检查：尾端留够余量" },
+    ],
+    // 主绳从夹持端过来 → 上圈（逆时针）→ 下圈（绕主绳）→ 穿过上圈 → 收尾
+    pts: [
+      [-186, 0],
+      [-120, 0],
+      [-62, 0],
+      [-20, 0],
+      [4, -8],
+      [24, -26],
+      [32, -52],
+      [18, -72],
+      [-12, -78],
+      [-40, -66],
+      [-52, -42],
+      [-42, -20],
+      [-18, -8],
+      [-2, 6],
+      [8, 22],
+      [6, 42],
+      [-12, 54],
+      [-34, 48],
+      [-44, 30],
+      [-36, 12],
+      [-16, 6],
+      [4, 12],
+      [14, 26],
+      [10, 42],
+      [-4, 50],
+      [-22, 44],
+      [-30, 28],
+      [-38, 8],
+      [-52, -8],
+      [-70, -18],
+    ],
+    h: [
+      { from: 0.62, to: 0.78, v: 1 },
+      { from: 0.86, to: 0.94, v: 1 },
+    ],
+    keys: [
+      { mark: "raised", label: "主绳：受力的一端（左侧夹持）" },
+      { mark: "lit", label: "绳尾：手里操作的一端（黄铜端帽）" },
+      { mark: "dashed", label: "在别的绳段上方跨过（受力后会咬紧）" },
+    ],
+    caption:
+      "八字结：主绳上做一个圈，绳尾绕过主绳，再从圈里穿回，拉两端收紧。优点：结构对称、好检查，受力后不易松脱，是 FFME 官方推荐用于绑绳的结。缺点：受力或绳湿、绳股不平行时很难解开，所以攀岩里只用它做「回穿八字结」的底子。图按打法顺序铺出，实打请跟教练现场示范。",
+  },
+  bowline: {
+    file: "bowline",
+    title: "优胜美地布林结",
+    plate: "布林结 · 打结台",
+    fig: "Fig 2",
+    hint: "擦洗 / 空格暂停 / ←→ 换步",
+    slot: true,
+    steps: [
+      { at: 0.07, name: "① 主绳上做一个小圈" },
+      { at: 0.29, name: "② 绳尾穿过安全带环" },
+      { at: 0.5, name: "③ 绳尾从小圈穿出" },
+      { at: 0.66, name: "④ 绕到主绳后面" },
+      { at: 0.79, name: "⑤ 从小圈穿回" },
+      { at: 0.9, name: "⑥ 优胜美地收尾" },
+    ],
+    pts: [
+      [-186, 0],
+      [-120, 0],
+      [-72, -4],
+      [-56, -22],
+      [-38, -46],
+      [-8, -56],
+      [16, -44],
+      [22, -20],
+      [6, -8],
+      [-16, -10],
+      [-26, 2],
+      [-14, 16],
+      [8, 24],
+      [36, 26],
+      [58, 20],
+      [66, 10],
+      [112, 6],
+      [136, 4],
+      [152, -6],
+      [148, -26],
+      [126, -34],
+      [96, -32],
+      [70, -24],
+      [48, -16],
+      [30, -14],
+      [16, -20],
+      [2, -30],
+      [-10, -40],
+      [-26, -48],
+      [-42, -46],
+      [-52, -32],
+      [-46, -16],
+      [-30, -10],
+      [-14, -14],
+      [-2, -22],
+      [8, -30],
+      [16, -40],
+      [22, -52],
+      [34, -64],
+    ],
+    h: [
+      { from: 0.2, to: 0.28, v: 1 },
+      { from: 0.44, to: 0.52, v: 1 },
+      { from: 0.62, to: 0.7, v: 1 },
+      { from: 0.78, to: 0.86, v: 1 },
+    ],
+    keys: [
+      { mark: "raised", label: "主绳：从上方下来的一端" },
+      { mark: "lit", label: "绳尾：手里穿绕的一端（黄铜端帽）" },
+      { mark: "dashed", label: "槽口内隐藏段：绕过安全带环" },
+    ],
+    caption:
+      "布林结＋优胜美地收尾：主绳上先做一个小圈，绳尾穿安全带环，从小圈穿出、绕过主绳、再从小圈穿回；收尾时绳尾绕过绳圈再穿一次小圈，收紧。优点：比八字结好解得多（Petzl 官方对比），受力后仍然能解开。缺点：结构不对称、错一步不容易看出来，所以官方要求布林结末尾必须加备份结；优胜美地收尾属通行做法，FFME/Petzl 官方没有条文。图按打法顺序铺出，实打请跟教练现场示范。",
+  },
+};
+
+for (const [key, def] of Object.entries(KNOTS)) {
+  if (only !== "all" && only !== key) continue;
+  const body = [
+    `<div class="iso-stage" tabindex="0" role="slider" aria-label="${def.title}打结步骤：← → 换步，空格暂停" aria-valuemin="1" aria-valuemax="${def.steps.length}">`,
+    k.figureSvg({
+      width: WIDTH,
+      height: HEIGHT,
+      label: `${def.title}在打结台上的分步示意。绳子按打法顺序逐步铺出，台面上的黄铜指针与编号表示当前步骤。`,
+      body: [board(), def.slot ? slot() : "", clamp(), stepRule(), nameplate(def.plate), `<g data-part="pointer">${pointer()}</g>`, `<g data-part="rope"></g>`],
+    }),
+    `</div>`,
+  ].join("");
+  const card = k.plateHtml({
+    fig: def.fig,
+    title: def.title,
+    hint: def.hint,
+    readout: def.steps[0].name + "  ·  1/" + def.steps.length,
+    keys: def.keys,
+    caption: def.caption,
+    body,
+  });
+  const html = k
+    .pageHtml({ title: def.title, theme: argTheme, body: card, script: kitScript() + "\n" + liveScript(def), width: 1120 })
+    .replace("</style>", EXTRA_CSS + "</style>");
+  const file = join(HERE, argTheme === "light" ? def.file + "-light.html" : def.file + ".html");
+  writeFileSync(file, html);
+  console.log("wrote", file, html.length);
+}
+
+// ---------------------------------------------------------------- live
+function liveScript(def) {
+  return `
+const P = ${JSON.stringify(P)};
+const STEPS = ${JSON.stringify(def.steps)};
+const PTS = ${JSON.stringify(def.pts)};
+const HF = ${JSON.stringify(def.h)};
+const STUD_X = ${JSON.stringify(STUD_X)};
+const RAIL_Y = ${JSON.stringify(RAIL.y)};
+const ROPE_R = ${ROPE_R};
+const LIGHT = ${JSON.stringify(k.towardViewer(P))};
+
+const stage = document.querySelector(".iso-stage");
+const svg = stage.querySelector("svg");
+const ropeGroup = svg.querySelector('[data-part="rope"]');
+const pointerGroup = svg.querySelector('[data-part="pointer"]');
+const readout = document.querySelector("[data-readout]");
+const still = matchMedia("(prefers-reduced-motion: reduce)");
+
+const catmull = (pts, per = 14) => {
+  const out = [];
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(pts.length - 1, i + 2)];
+    for (let s = 0; s < per; s++) {
+      const t = s / per, t2 = t * t, t3 = t2 * t;
+      out.push([
+        0.5 * (2 * p1[0] + (-p0[0] + p2[0]) * t + (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 + (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3),
+        0.5 * (2 * p1[1] + (-p0[1] + p2[1]) * t + (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 + (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3),
+      ]);
+    }
+  }
+  out.push(pts[pts.length - 1]);
+  return out;
+};
+const resample = (pts, n) => {
+  const seg = [0];
+  for (let i = 1; i < pts.length; i++) seg.push(seg[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+  const total = seg[seg.length - 1] || 1;
+  const out = [];
+  let j = 0;
+  for (let i = 0; i < n; i++) {
+    const d = (i / (n - 1)) * total;
+    while (j < seg.length - 2 && seg[j + 1] < d) j++;
+    const t = (d - seg[j]) / ((seg[j + 1] - seg[j]) || 1);
+    out.push([pts[j][0] + (pts[j + 1][0] - pts[j][0]) * t, pts[j][1] + (pts[j + 1][1] - pts[j][1]) * t]);
+  }
+  return { points: out, total };
+};
+const DENSE = resample(catmull(PTS, 12), 340);
+const N = DENSE.points.length;
+const H = new Array(N).fill(0);
+for (const item of HF) {
+  const a = Math.round(item.from * (N - 1)), b = Math.round(item.to * (N - 1));
+  for (let i = a; i <= b; i++) H[i] = item.v;
+}
+const HS = H.slice();
+for (let pass = 0; pass < 2; pass++) for (let i = 1; i < N - 1; i++) HS[i] = (HS[i - 1] + HS[i] * 2 + HS[i + 1]) / 4;
+
+const K = ${JSON.stringify(k.cameraOf(P).k)};
+const RW = ROPE_R * 2 * K;
+const ROPE_Z = ROPE_R;
+
+const project = (i) => {
+  const [x, y] = DENSE.points[i];
+  return iso([x, y, ROPE_Z + HS[i] * ROPE_R * 2.2], P);
+};
+const pathD = (points) => points.map(([x, y], i) => (i ? "L" : "M") + x.toFixed(1) + " " + y.toFixed(1)).join(" ");
+const offsetPoly = (points, off) => {
+  const out = [];
+  for (let i = 0; i < points.length; i++) {
+    const a = points[Math.max(0, i - 1)], b = points[Math.min(points.length - 1, i + 1)];
+    let tx = b[0] - a[0], ty = b[1] - a[1];
+    const len = Math.hypot(tx, ty) || 1;
+    tx /= len; ty /= len;
+    let nx = -ty, ny = tx;
+    if (nx * LIGHT[0] + ny * LIGHT[1] > 0) { nx = -nx; ny = -ny; }
+    out.push([points[i][0] + nx * off, points[i][1] + ny * off]);
+  }
+  return out;
+};
+const ticksFor = (points) => {
+  const out = [];
+  const gap = RW * 0.92;
+  let walked = 0;
+  for (let i = 1; i < points.length; i++) {
+    const dx = points[i][0] - points[i - 1][0], dy = points[i][1] - points[i - 1][1];
+    walked += Math.hypot(dx, dy);
+    if (walked < gap) continue;
+    walked = 0;
+    const a = points[Math.max(0, i - 3)], b = points[Math.min(points.length - 1, i + 3)];
+    let tx = b[0] - a[0], ty = b[1] - a[1];
+    const len = Math.hypot(tx, ty) || 1;
+    tx /= len; ty /= len;
+    const nx = -ty, ny = tx;
+    const slant = 0.4;
+    out.push([
+      [points[i][0] - nx * RW * 0.43 - tx * slant * RW * 0.26, points[i][1] - ny * RW * 0.43 - ty * slant * RW * 0.26],
+      [points[i][0] + nx * RW * 0.43 + tx * slant * RW * 0.26, points[i][1] + ny * RW * 0.43 + ty * slant * RW * 0.26],
+    ]);
+  }
+  return out;
+};
+const toPath = (pairs) => pairs.map((line) => pathD(line)).join("");
+function ropeSvg(points) {
+  const body = pathD(points);
+  const hi = pathD(offsetPoly(points, -RW * 0.25));
+  const edgeA = pathD(offsetPoly(points, -RW * 0.49));
+  const edgeB = pathD(offsetPoly(points, RW * 0.49));
+  const shadow = pathD(points);
+  const ticks = ticksFor(points).map(([a, b]) => "M" + a[0].toFixed(1) + " " + a[1].toFixed(1) + "L" + b[0].toFixed(1) + " " + b[1].toFixed(1)).join("");
+  const w = RW;
+  return [
+    '<path d="' + shadow + '" fill="none" stroke="var(--knot-shadow)" stroke-width="' + (w * 1.0).toFixed(2) + '" stroke-linecap="round" stroke-linejoin="round" opacity="0.42" transform="translate(' + (w * 0.05).toFixed(2) + ',' + (w * 0.2).toFixed(2) + ')"/>',
+    '<path d="' + body + '" fill="none" stroke="var(--knot-body)" stroke-width="' + w.toFixed(2) + '" stroke-linecap="round" stroke-linejoin="round"/>',
+    '<path d="' + hi + '" fill="none" stroke="var(--knot-hi)" stroke-width="' + (w * 0.12).toFixed(2) + '" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>',
+    '<path d="' + ticks + '" fill="none" stroke="var(--knot-tick)" stroke-width="' + (w * 0.05).toFixed(2) + '" stroke-linecap="round" opacity="0.7"/>',
+    '<path d="' + edgeA + '" fill="none" stroke="var(--knot-edge)" stroke-width="' + (w * 0.05).toFixed(2) + '" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>',
+    '<path d="' + edgeB + '" fill="none" stroke="var(--knot-edge)" stroke-width="' + (w * 0.05).toFixed(2) + '" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>',
+  ].join("");
+}
+function ferrule(points) {
+  const n = points.length;
+  if (n < 4) return "";
+  const tip = points[n - 1];
+  const a = points[Math.max(0, n - 6)];
+  let tx = tip[0] - a[0], ty = tip[1] - a[1];
+  const len = Math.hypot(tx, ty) || 1;
+  tx /= len; ty /= len;
+  const nx = -ty, ny = tx;
+  const w = RW * 0.52, l = RW * 1.2;
+  const base = [tip[0] - tx * l, tip[1] - ty * l];
+  const quad = [
+    [base[0] - nx * w, base[1] - ny * w],
+    [base[0] + nx * w, base[1] + ny * w],
+    [tip[0] + nx * w * 0.8, tip[1] + ny * w * 0.8],
+    [tip[0] - nx * w * 0.8, tip[1] - ny * w * 0.8],
+  ];
+  const d = quad.map(([x, y], i) => (i ? "L" : "M") + x.toFixed(1) + " " + y.toFixed(1)).join(" ") + "Z";
+  return '<path d="' + d + '" fill="var(--knot-brass)" stroke="var(--knot-edge)" stroke-width="' + (w * 0.09).toFixed(2) + '" stroke-linejoin="round"/>' +
+    '<path d="' + pathD([[base[0] - nx * w * 0.45, base[1] - ny * w * 0.45], [tip[0] - nx * w * 0.38, tip[1] - ny * w * 0.38]]) + '" fill="none" stroke="var(--knot-hi)" stroke-width="' + (w * 0.1).toFixed(2) + '" opacity="0.75"/>';
+}
+function overRuns(points) {
+  const runs = [];
+  let start = -1;
+  const upto = points.length - 1;
+  for (let i = 0; i <= upto; i++) {
+    const over = HS[i] > 0.5;
+    if (over && start < 0) start = i;
+    if ((!over || i === upto) && start >= 0) {
+      runs.push([Math.max(0, start - 3), Math.min(upto, i)]);
+      start = -1;
+    }
+  }
+  return runs;
+}
+function draw(reveal) {
+  const upto = Math.max(1, Math.round(reveal * (N - 1)));
+  const points = [];
+  for (let i = 0; i <= upto; i++) points.push(project(i));
+  const runs = overRuns(points);
+  let html = ropeSvg(points);
+  for (const [a, b] of runs) {
+    const part = points.slice(a, b + 1);
+    if (part.length > 3) html += ropeSvg(part);
+  }
+  html += ferrule(points);
+  ropeGroup.innerHTML = html;
+}
+
+const lead = 0.45;
+const timeline = [];
+let clock = lead;
+const MOVE = STEPS.map((s, i) => {
+  const share = (STEPS[i + 1] ? STEPS[i + 1].at : 1) - s.at;
+  return 1.0 + share * 3.2;
+});
+const HOLD = 1.5;
+STEPS.forEach((step, i) => {
+  timeline.push({ from: clock, to: clock + MOVE[i], at0: step.at, at1: STEPS[i + 1] ? STEPS[i + 1].at : 1 });
+  clock += MOVE[i] + HOLD;
+});
+const DURATION = clock + 2.8;
+const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+function revealAt(t) {
+  if (t <= lead) return 0;
+  for (const seg of timeline) {
+    if (t < seg.from) return seg.at0;
+    if (t < seg.to) return seg.at0 + (seg.at1 - seg.at0) * ease((t - seg.from) / (seg.to - seg.from));
+    if (t < seg.to + HOLD) return seg.at1;
+  }
+  return 1;
+}
+const stepAt = (t) => {
+  let index = 0;
+  for (let i = 0; i < timeline.length; i++) if (t >= timeline[i].from) index = i;
+  return index;
+};
+const clampV = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+let time = 0, playing = !still.matches, visible = false, frame = 0, last = 0, idleTimer = 0;
+function label(index) {
+  const text = STEPS[index].name + "  ·  " + (index + 1) + "/" + STEPS.length;
+  if (readout.textContent !== text) readout.textContent = text;
+  stage.setAttribute("aria-valuenow", String(index + 1));
+  stage.setAttribute("aria-valuetext", text);
+  const x = STUD_X[Math.min(index, STUD_X.length - 1)];
+  pointerGroup.setAttribute("transform", translateAlong(P, [x, 0, 0]));
+}
+function tick(now) {
+  const dt = last ? Math.min((now - last) / 1000, 1 / 20) : 1 / 60;
+  last = now;
+  if (playing) { time += dt; if (time > DURATION) time = lead + 0.01; }
+  draw(revealAt(time));
+  label(stepAt(time));
+  frame = visible && playing ? requestAnimationFrame(tick) : 0;
+  if (!frame && visible && !playing) requestAnimationFrame(() => { if (playing) { last = 0; frame = requestAnimationFrame(tick); } });
+}
+function run() { if (visible) { last = 0; if (!frame) frame = requestAnimationFrame(tick); } }
+new IntersectionObserver((entries) => { visible = entries[entries.length - 1].isIntersecting; if (visible) run(); }, { rootMargin: "120px 0px" }).observe(stage);
+const seek = (clientX) => {
+  const box = svg.getBoundingClientRect();
+  const share = clampV((clientX - box.left) / box.width, 0, 1);
+  playing = false;
+  clearTimeout(idleTimer);
+  idleTimer = setTimeout(() => { playing = true; }, 4500);
+  time = share * DURATION;
+  draw(revealAt(time));
+  label(stepAt(time));
+  run();
+};
+stage.addEventListener("pointermove", (event) => seek(event.clientX));
+stage.addEventListener("pointerdown", (event) => { seek(event.clientX); stage.focus({ preventScroll: true }); });
+stage.addEventListener("keydown", (event) => {
+  const here = stepAt(time);
+  let target = null;
+  if (event.key === "ArrowRight" || event.key === "ArrowDown") target = Math.min(timeline.length - 1, here + 1);
+  if (event.key === "ArrowLeft" || event.key === "ArrowUp") target = Math.max(0, here - 1);
+  if (event.key === "Home") target = 0;
+  if (event.key === "End") target = timeline.length - 1;
+  if (event.key === " ") { playing = !playing; event.preventDefault(); run(); return; }
+  if (target === null) return;
+  event.preventDefault();
+  playing = false;
+  clearTimeout(idleTimer);
+  time = (timeline[target].from + timeline[target].to) / 2;
+  draw(revealAt(time));
+  label(stepAt(time));
+  run();
+});
+window.__knot = {
+  duration: DURATION,
+  setTime: (t) => { playing = false; time = clampV(t, 0, DURATION); draw(revealAt(time)); label(stepAt(time)); },
+};
+draw(revealAt(0));
+label(0);
+`;
+}

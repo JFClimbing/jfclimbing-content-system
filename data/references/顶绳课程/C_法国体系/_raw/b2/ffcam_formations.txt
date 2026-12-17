@@ -1,0 +1,218 @@
+SOURCE_URL: https://www.ffcam.fr/formations.html
+FINAL_URL: https://www.ffcam.fr/formations.html
+HTTP_STATUS: 200
+FETCHED: 2026-10-14
+=====
+Les Formations
+Accueil
+Les formations FFCAM
+Les Formations
+Se former à la FFCAM
+Depuis 2020, un nouveau cursus a été mis en place dans le but de dissocier d'un côté les formations de pratiquants, et de l'autre, les formations d'initiateurs et instructeurs (cadres bénévoles).
+Aujourd'hui, la réforme des cursus est en pleine clôture : les nouveaux brevets et les nouvelles formations remplacent progressivement les anciens dans notre base de données fédérale.
+Pour les encadrants disposant déjà d'un brevet fédéral, les nouveaux brevets leur ont été attribués automatiquement : pour suivre l'avancement de la migration et plus d'informations sur le sujet, rendez-vous sur la page dédiée :
+En savoir plus sur la migration des brevets
+Au sein de notre fédération, nous distinguons 3 catégories de formations :
+Les formations de pratiquants : elles s'adressent à tous les licenciés de la fédération qui souhaitent acquérir de l'autonomie dans une activité. Au fil des cycles suivis, le pratiquant passe du niveau initié , au niveau perfectionné (et spécialisé dans certaines activités). Ces cycles d'apprentissage sont proposés directement par les clubs affiliés à la FFCAM.
+Les formations de cadres initiateurs : elles s'adressent aux personnes ayant atteint le niveau perfectionné dans leur activité, et qui souhaitent s'investir pour encadrer bénévolement dans leur club . Ces formations sont proposées par les comités territoriaux .
+Les formations de cadres instructeurs : elles s'adressent aux initiateurs expérimentés qui souhaitent former des initiateurs . Elles sont organisées par la fédération , en concertation avec les comités territoriaux.
+Les formations de cadres (initiateurs et instructeurs) sont des formations bénévoles reconnues par l'Etat (la FFCAM étant agréée par le Ministère des Sports) et labellisées par l'UIAA (l'Union Internationale des Associations d'Alpinisme, qui fédère les principales fédérations nationales de sports de montagne).
+Menu
+Les Formations
+Se former à la FFCAM
+La formation des pratiquants
+La formation des initiateurs
+La formation des instructeurs
+Recherchez une formation
+Partenaires FFCAM
+Partenaires FFCAM
+Contact du siège fédéral : 24 avenue de Laumière, 75019 Paris
+Contact du siège fédéral : 24 avenue de Laumière, 75019 Paris
+Des questions ? Besoin d'informations ? N'hésitez pas à appeler notre siège à Paris :
+01 53 72 87 00
+Liens rapides
+Liens rapides
+La FFCAM & vous
+Assistance rapatriement 24h/24
+Signaler une violence
+FAQ
+Accès direct
+Boutique FFCAM
+La Montagne et Alpinisme
+Centre fédéral de documentation Lucien Devies
+Le comité scientifique
+Communauté
+Espace licenciés
+Affilier un club
+Extranet
+Aide
+Mentions légales
+Données personnelles
+Plan du site
+Gestion des cookies
+Professionnels
+Communiqués de presse
+Recrutement
+Tous nos liens
+Fédération française des clubs alpins et de montagne (FFCAM)
+Espace licenciés
+Boutique
+Contact
+Signaler une violence
+Facebook
+Instagram
+Linkedin
+Youtube
+Rechercher
+Rechercher
+Menu
+FFCAM
+Fédération
+La FFCAM
+L'histoire de la FFCAM
+Qui sommes-nous ?
+Licences et assurances
+Espace licenciés
+Affiliation de clubs
+Offres d'emploi
+Nos partenaires
+Actualité fédérale
+Vie de la fédé
+Le projet EXALT
+Olympiade 2025-2029
+Charles Van der Elst, président de la FFCAM
+Le Comité directeur
+Le programme "L'engagement club alpin"
+Temps forts fédéraux
+Retour sur l'AG 2026
+2024 : les 150 ans du Club alpin
+Les olympiades précédentes
+Les Congrès
+Nous soutenir
+Devenir bénévole
+Faire un don
+La FFCAM s'engage
+Féminisation
+HandiCAF & public éloigné
+Les Huit d'Or
+Prévention des violences
+Culture Montagne
+Revue La Montagne et Alpinisme
+Le Centre documentaire
+Le Comité scientifique
+L'alpinisme à l'UNESCO
+Festivals de films
+Communication
+Newsletter mensuelle
+Charte graphique & logos
+Espace presse
+Brochures & dépliants
+Trouvez un club
+Avantages de la licence
+Déclarez un sinistre
+Transition numérique
+Nos sports
+Alpinisme
+Alpinisme
+Escalade
+Escalade
+Canyonisme
+Canyonisme
+Escalade sur glace
+Escalade sur glace
+Randonnée & marche nordique
+Randonnée & marche nordique
+Sports de neige
+Les sports de neige
+Slackline & Highline
+Slackline & Highline
+Spéléologie
+Spéléologie
+Sports aériens
+Sports aériens
+Trail
+Trail
+Vélo de montagne
+Vélo de montagne
+Via ferrata
+Via ferrata
+Prévention et sécurité
+Prévention et sécurité
+Formations fédérales
+Événements fédéraux
+Groupes Excellence
+Equipe de France d'escalade sur Glace
+Groupes féminins FFCAM
+Jeune public : écoles de sport & groupes espoirs
+Refuges et chalets
+Refuges et chalets de la FFCAM
+Présentation
+Guide de nos hébergements
+Histoire
+Gestion Durable
+Refuges phares pour l'environnement
+Des rénovations durables
+Rénovations et Travaux
+Le plan de rénovation 2017-2026
+Les rénovations & travaux en cours
+Les rénovations & travaux récents
+Soutenir nos refuges & chalets
+Faire un don
+Ils font vivre nos refuges et chalets
+Les bénévoles
+Les gardiens et gardiennes
+Espace pratique
+Accès en mobilités douces
+Les bonnes pratiques en refuge
+Refuges et chalets gardés en ce moment
+Mode d‘emploi hors gardiennage
+Réduction dans les refuges des clubs alpins
+Bivouaquer à proximité d'un refuge
+Le prix de ma nuitée en refuge, comment ça marche ?
+Autour de nos refuges et chalets
+Ski-alpinisme autour de la Meije
+Alpinisme depuis nos refuges
+Vélo de montagne depuis nos chalets
+L'itinérance dans les Alpes
+L'itinérance dans les Pyrénées
+À chaque public son refuge
+Jeunes en refuge
+Refuges en famille
+Recrutement
+Offres de gardiennage
+Trouvez votre refuge ou chalet
+Mode d‘emploi hors gardiennage
+Réservez en ligne
+Refuges et chalets gardés en ce moment
+Environnement
+L'engagement fédéral
+Ambitions environnementales du projet fédéral
+La commission fédérale environnement
+La charte des 15 engagements écoresponsables
+Historique de nos actions & prise de positions
+Recommandations à destination des clubs
+Charte montagne & brochures
+Nos partenaires pour l'environnement
+Nos actions fédérales
+Le label CIMES
+Le brevet avenir montagne
+Que la montagne est belle
+Refuges Phares pour l' environnement
+Outils de sensibilisation
+L'outil Itinévert
+Calcul du bilan carbone
+La Fresque du climat
+Les conférences en ligne du Comité scientifque
+Nos clubs & comités agissent !
+Pour la biodiversité
+Pour sensibiliser au changement climatique
+Dans leur mobilité
+Ressources documentaires
+Biodiversité
+Aménagement et urbanisme
+Espaces protégés en montagne
+Transports
+Liberté d'accès
+L'environnement dans le projet fédéral
+Nouveau : le brevet avenir montagne
+Outil de calcul du bilan carbone

@@ -37,11 +37,12 @@ except ImportError:
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)                      # 仓库根
-DATA = os.path.join(ROOT, "workspace", "data")
+DATA = os.path.join(ROOT, "data")                 # 仓库数据目录（仓库里唯一真实存在）
+DOUYIN = os.path.join(DATA, "douyin")             # dy_works_*.json 抓取快照
 REG = os.path.join(DATA, "prediction_registry.json")
 USER_DATA = os.path.join(ROOT, ".auth-edge")      # 登录态持久化目录（gitignore）
 URL = "https://creator.douyin.com/creator-micro/content/manage"
-os.makedirs(DATA, exist_ok=True)
+os.makedirs(DOUYIN, exist_ok=True)
 os.makedirs(USER_DATA, exist_ok=True)
 
 METRIC_ORDER = ["播放", "点赞", "评论", "分享", "收藏", "划走率",
@@ -86,43 +87,97 @@ EXTRACT_JS = """
 
 
 def num(v):
+    """把后台原文归一化为数字：'3.3万'→33000，'1.2w'→12000，'55.32%'→55.32。
+
+    旧实现是 str.replace("万", "0000")，'3.3万' 会变成 '3.30000' → 3.3，
+    整整小 10000 倍，偏差%、区间判定、汇总中位数全部失真。
+    """
+    if v is None:
+        return None
+    s = str(v).strip().replace("%", "").replace(",", "")
+    mul = 1.0
+    for suffix, factor in (("万", 10000.0), ("w", 10000.0), ("W", 10000.0),
+                           ("k", 1000.0), ("K", 1000.0)):
+        if s.endswith(suffix):
+            s = s[: -len(suffix)]
+            mul = factor
+            break
     try:
-        return float(str(v).replace("%", "").replace(",", "").replace("万", "0000"))
+        return float(s.strip()) * mul
     except Exception:
         return None
 
 
-def _wait_login(page, timeout=360):
+# 登录后才会有这些会话 cookie。注意不要用 passport_csrf_token —— 未登录也会下发。
+SESSION_COOKIES = ("sessionid", "sessionid_ss", "sid_tt", "sid_guard", "uid_tt")
+
+
+def _logged_in(page, ctx):
+    """登录判定：优先看会话 cookie（比 DOM 选择器稳），DOM 只作兜底。
+
+    原来的实现只看 div[class*="list-scroll"] 之类的元素，抖音改版后
+    元素没了就会误判成"没登录"，白白等到超时。
+    """
+    try:
+        for c in ctx.cookies():
+            if c.get("name") in SESSION_COOKIES and c.get("value"):
+                return True
+    except Exception:
+        pass
+    try:
+        return bool(page.query_selector('div[class*="video-card-content"]')
+                    or page.query_selector('div[class*="list-scroll"]'))
+    except Exception:
+        return False
+
+
+def _wait_login(page, ctx, timeout=360):
     """等待登录完成（浏览器可见，用户扫码/验证码）。"""
     print("⏳ 请在弹出的 Edge 里完成抖音创作者中心登录（扫码 / 验证码）…")
     deadline = time.time() + timeout
     while time.time() < deadline:
-        if page.query_selector('div[class*="video-card-content"]') or \
-           page.query_selector('div[class*="list-scroll"]'):
-            print("✅ 已进入作品管理页")
+        if _logged_in(page, ctx):
+            print("✅ 已登录")
             return True
         time.sleep(2)
     return False
 
 
-def scrape(page, rounds=25):
-    """真实滚轮滚动 + 抓取，直到卡片数量稳定。
+def scrape(page, rounds=80):
+    """真实滚轮滚动 + 抓取，直到卡片数量连续多轮稳定。
 
     注意：此列表是自定义滚动容器，window.scrollBy / scrollTop 均无效，
     必须用真实滚轮事件（等价于 minis-browser-use 的 scroll 命令）。
+
+    旧实现 standby 阈值只有 3 轮、间隔 0.8 秒 —— 懒加载还没回来就判定"稳定"，
+    会提前收手（曾只抓到 12/26 条）。现在改成：JS 把内部容器拉到底 + 真实滚轮，
+    间隔 1.5 秒，连续 6 轮不变才算稳定。
     """
     last = -1
     stable = 0
-    for _ in range(rounds):
+    for i in range(rounds):
+        try:
+            page.evaluate(
+                """() => {
+                    const l = document.querySelector('div[class*="list-scroll"]')
+                           || document.querySelector('div[class*="scroll"]');
+                    if (l) l.scrollTop = l.scrollHeight;
+                    window.scrollTo(0, document.body.scrollHeight);
+                }"""
+            )
+        except Exception:
+            pass
         vw = page.viewport_size or {"width": 1280, "height": 720}
         page.mouse.move(vw["width"] // 2, vw["height"] // 2)
-        page.mouse.wheel(0, 900)
-        time.sleep(0.8)
+        page.mouse.wheel(0, 1400)
+        time.sleep(1.5)
         r = page.evaluate(EXTRACT_JS)
         n = r.get("count", 0)
+        if i % 5 == 0:
+            print(f"   滚动 {i:>2}：{n} 张卡片")
         if n == last:
             stable += 1
-            if stable >= 3 and n > 0:
+            if stable >= 6 and n > 0:
                 break
         else:
             stable = 0
@@ -142,7 +197,7 @@ def parse(cards):
 
 def save(posts):
     today = datetime.date.today().isoformat()
-    p = os.path.join(DATA, f"dy_works_{today}.json")
+    p = os.path.join(DOUYIN, f"dy_works_{today}.json")
     with open(p, "w", encoding="utf-8") as f:
         json.dump(posts, f, ensure_ascii=False, indent=1)
     print(f"   💾 已存 {p}")
@@ -150,7 +205,7 @@ def save(posts):
 
 
 def last_snapshot(exclude=None):
-    fs = sorted(glob.glob(os.path.join(DATA, "dy_works_*.json")))
+    fs = sorted(glob.glob(os.path.join(DOUYIN, "dy_works_*.json")))
     fs = [f for f in fs if f != exclude]
     if not fs:
         return None
@@ -188,6 +243,7 @@ def print_diff(old, new):
 
 def auto_check(posts, force=False):
     if not os.path.exists(REG):
+        print(f"⚠️ 找不到预测登记表，跳过自动对答案：{REG}")
         return
     with open(REG, encoding="utf-8") as f:
         reg = json.load(f)
@@ -200,17 +256,23 @@ def auto_check(posts, force=False):
     print("🎯 自动对答案")
     print("=" * 72)
     for it in due:
-        hit = None
-        for p in posts:
-            if it.get("match") and it["match"] in p["title"]:
-                hit = p
-                break
+        hits = [p for p in posts
+                if it.get("match") and it["match"] in p["title"]]
+        if len(hits) > 1:
+            # match 写宽了会命中别的集（例如 "快挂" 会命中扁带那条）。对错集的
+            # 数据比不对答案更糟：取标题最短的一条，并提示把 match 改精确。
+            hits.sort(key=lambda p: len(p["title"]))
+            print(f"⚠️ {it['title']} 的 match「{it['match']}」命中 {len(hits)} 条作品，"
+                  f"已取最精确的一条：{hits[0]['title'][:30]}")
+            print(f"   请到 data/prediction_registry.json 把该条 match 改长、改唯一。")
+        hit = hits[0] if hits else None
         if not hit:
             print(f"\n⏳ {it['title']}  —— 还没发（计划 {it['published']}）")
             continue
         print(f"\n📌 {it['title']}   （对答案日 {it['check_at']}）")
         for mk, pred in it.get("metrics", {}).items():
-            act = hit["raw"].get(mk, "-")
+            # 优先取已解析好的 num，raw 只作兜底，避免再踩 "3.3万" 换算
+            act = (hit.get("num") or {}).get(mk, hit.get("raw", {}).get(mk, "-"))
             an = num(act)
             ok = ""
             if isinstance(pred, (int, float)) and an is not None:
@@ -225,19 +287,22 @@ def auto_check(posts, force=False):
 def main():
     args = sys.argv[1:]
     login_only = "--login-only" in args
+    headless = "--headless" in args
+    # --auto：无人值守模式（计划任务用）。没登录就快速失败，不干等 6 分钟
+    auto = "--auto" in args
 
     with sync_playwright() as pw:
         ctx = pw.chromium.launch_persistent_context(
             USER_DATA,
             channel="msedge",
-            headless=False,
-            viewport=None,
-            args=["--start-maximized"],
+            headless=headless,
+            viewport={"width": 1600, "height": 1000} if headless else None,
+            args=[] if headless else ["--start-maximized"],
         )
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         page.goto(URL, wait_until="domcontentloaded", timeout=90000)
 
-        if not _wait_login(page):
+        if not _wait_login(page, ctx, timeout=20 if auto else 360):
             print("❌ 等待登录超时（6 分钟）。请重跑本脚本并完成登录。")
             ctx.close()
             sys.exit(1)

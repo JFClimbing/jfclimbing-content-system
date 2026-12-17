@@ -1,0 +1,87 @@
+﻿Conséquences d'une mauvaise gestion du tirage sur une chute
+Les Basiques
+Les premières séries d’essais correspondent à des configurations avec très peu de frottement (points d’assurage alignés). Cette configuration est classique en salle, mais il est rare de trouver des points alignés en falaise ou en grande voie, où une mauvaise gestion de la corde peut entraîner un tirage important.
+Il nous paraissait donc important d’étudier l’influence du tirage sur une chute classique. Nous avons fait des séries de chutes en modifiant le trajet de la corde.
+Avertissement
+Avertissement
+Lisez attentivement les notices techniques des produits utilisés dans ce conseil avant de le consulter. Vous devez avoir compris les informations de la notice technique pour pouvoir comprendre ce complément d’informations.
+Maîtriser ces techniques nécessite une formation et un entraînement spécifique. Validez avec un professionnel votre capacité à refaire la manipulation, seul, en toute sécurité, avant de la reproduire en autonomie.
+Nous donnons des exemples de techniques liées à votre activité. Il peut en exister d’autres que nous ne décrivons pas ici.
+Seul le tirage est modifié, les autres paramètres sont conservés.
+L’assureur a été progressivement rehaussé pour conserver la même longueur de corde quel que soit le trajet de corde.
+Il est important de remarquer que le tirage est fortement exagéré, afin de mettre en avant son influence. Dans la pratique, il est rare d’être confronté à un tirage si important.
+Effort sur l'ancrage
+Effort au grimpeur
+Effort à l'assureur
+Remarques
+• Un tirage important empêche la totalité de la corde de contribuer à la dissipation d’énergie de la chute. Seule la dernière partie de la corde s’allonge, le facteur de chute réel augmente.
+• La longueur de corde travaillant étant moins importante, le grimpeur a l’impression d’être séché sur l’arrêt de la chute.
+• L’assureur est peu ou pas sollicité lors de la chute : son déplacement ne contribue pas à dissiper une partie de l’énergie en jeu.
+• Ceci a pour effet d’augmenter légèrement les efforts au grimpeur et au niveau du dernier point.
+Conseils
+L’anticipation du trajet de la corde et le rallongement des points désaxés permettent d’éviter les situations à fort tirage.
+Conseils techniques - Escalade en grande voie
+Construction du relais et assurage en grande voie équipée
+Construction du relais et assurage en grande voie équipée
+Grimper en réversible
+Grimper en réversible
+Nœud de jonction pour brins de corde de rappel
+Nœud de jonction pour brins de corde de rappel
+Nœuds
+Nœuds
+Vidéo - Comment faire un anneau de Prusik pour le rappel ?
+Vidéo - Comment faire un anneau de Prusik pour le rappel ?
+Pitons
+Pitons
+Comment plier sa corde ?
+Comment plier sa corde ?
+Vidéo - Comment plier sa corde pour la mettre sur un sac à dos
+Vidéo - Comment plier sa corde pour la mettre sur un sac à dos
+Position mains libres avec GRIGRI, GRIGRI + et NEOX
+Position mains libres avec GRIGRI, GRIGRI + et NEOX
+En cours de consultation
+Conséquences d'une mauvaise gestion du tirage sur une chute
+Conséquences d'une mauvaise gestion du tirage sur une chute
+Anneau d’assurage et points d’encordement : où placer ma longe, mon appareil d’assurage et ma corde ?
+Anneau d’assurage et points d’encordement : où placer ma longe, mon appareil d’assurage et ma corde ?
+Vidéo - Hissage de sac en grande voie avec PUR LINE
+Vidéo - Hissage de sac en grande voie avec PUR LINE
+Vidéo - Assurer avec le REVERSO
+Vidéo - Assurer avec le REVERSO
+Descendre en grande voie sur corde à simple
+Descendre en grande voie sur corde à simple
+Vidéo - Comment gérer sa corde au relais ?
+Vidéo - Comment gérer sa corde au relais ?
+Principaux dangers lors de l'utilisation d'une corde
+Principaux dangers lors de l'utilisation d'une corde
+Assurer en grande voie sur corde à simple avec un GRIGRI
+Assurer en grande voie sur corde à simple avec un GRIGRI
+Évolution de la longueur de ma corde après usage
+Évolution de la longueur de ma corde après usage
+Vidéo - Le plus mauvais assureur du monde
+Vidéo - Le plus mauvais assureur du monde
+Assurage du second avec MICRO TRAXION ou NANO TRAXION, attention à toute chute
+Assurage du second avec MICRO TRAXION ou NANO TRAXION, attention à toute chute
+Corde trop courte : attention danger !
+Corde trop courte : attention danger !
+Nœuds autobloquants
+Nœuds autobloquants
+Force de choc et facteur de chute - théorie
+Force de choc et facteur de chute - théorie
+Mousqueton à vis bloqué verrouillé
+Mousqueton à vis bloqué verrouillé
+Gestuelle universelle pour bien utiliser un appareil d'assurage
+Gestuelle universelle pour bien utiliser un appareil d'assurage
+Vérification des ancrages sur rocher, glace ou mixte.
+Vérification des ancrages sur rocher, glace ou mixte.
+Descendre en rappel
+Descendre en rappel
+PARTNER CHECK
+PARTNER CHECK
+Vidéo - Rangement d'un nœud autobloquant
+Vidéo - Rangement d'un nœud autobloquant
+Progression en escalade artificielle
+Progression en escalade artificielle
+Diapositive précédente
+Diapositive suivante
+<div class="carousel-wrapper" data-ga4-list-id="pdp-products-recos" data-ga4-list-name="

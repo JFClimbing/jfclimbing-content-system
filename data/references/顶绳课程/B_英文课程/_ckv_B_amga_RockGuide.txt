@@ -1,0 +1,5 @@
+﻿lines            : 166
+english-lines    : 50
+missing-translation: 0
+bare-table-lines : 0
+table-rows       : 21

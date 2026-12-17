@@ -1,0 +1,6 @@
+Fiche technique 
+de sécurité 
+Process général 
+Généralités 
+Pour réduire les conséquences de fautes d'inattention, il faut instituer un contrôle réciproque avant 
+de débuter une voie en déroulant la check-liste des points clés de sécurité :

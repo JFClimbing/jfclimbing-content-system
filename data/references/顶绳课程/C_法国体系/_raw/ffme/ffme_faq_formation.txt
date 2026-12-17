@@ -1,0 +1,415 @@
+SOURCE_URL: https://www.ffme.fr/escalade/formation-escalade/faq-formation-escalade/
+FINAL_URL: https://www.ffme.fr/escalade/formation-escalade/faq-formation-escalade/
+HTTP_STATUS: 200
+FETCHED: 2026-10-14
+=====
+FAQ formation escalade - FFME
+Escalade
+Ski-alpinisme
+Montagne/canyon
+Loisir et stages
+FFME
+Emploi / Formation
+Partenaires
+Médias
+Mes Espaces
+Se licencier
+Trouver un club
+Escalade
+Ski-alpinisme
+Montagne / Canyon
+Loisir et stages
+Présentation
+Promouvoir les activités
+Carte des clubs
+Agenda loisir
+Stages montagne et escalade
+FFME
+La fédération
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Campagne électorale
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Fiches médicales
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations
+Emploi / Formation
+Organisation
+Présentation de l’organisme de formation de la FFME
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Emploi
+Ressources documentaires
+Bourse à l’emploi
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Partenaires
+Médias
+FFME.SHOP
+Escalade
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Ski-Alpinisme
+Accueil
+Présentation
+Compétition
+Calendrier national
+Résultats
+Coupe de France
+Organiser
+Officiels
+Les équipes jeunes
+Textes et règlements
+Equipe de France
+Stages
+Fiches techniques
+Montagne/Canyon
+Accueil
+Alpinisme
+Equipes nationales
+Expéditions
+Stages
+Fiches techniques
+Canyon
+Pratiquer
+Canyon attitude
+CCI
+Stages
+Sites de pratique
+Fiches techniques et normes
+La Commission nationale canyonisme
+Randonnée montagne
+Raquette à neige
+Ski de randonnée
+FFME
+La fédération
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Fiches médicales
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations / Prestation de service
+FFME.SHOP
+Mes Espaces
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Formation
+Organisation
+Présentation de l’organisme de formation
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Médias
+Presse
+Chiffres clefs
+Photos
+Loisir et stages
+Présentation
+Promouvoir les activités
+Agenda loisir
+Stages montagne et escalade
+Se licencier
+FFME.SHOP Pratiquer
+FAQ formation escalade
+Toutes les questions que vous vous posez à propos des formations fédérales.
+Vous ne trouvez pas de réponses à vos interrogations ? N’hésitez pas à nous contacter .
+Escalade
+Encadrer – Former – Gérer – Ouvrir – Progresser
+Encadrer
+CQP AESA
+Equivalence
+Pour passer son initiateur escalade, un CQP AESA est il obligé de valider d’abord son initiateur SAE ?
+Non, Le CQP AESA donne une équivalence totale pour les brevets suivants : Initiateur SAE, Gestionnaire EPI, Ouvreur de club et Passeport escalade orange.
+Divers
+Responsable d’un club FFME, j’aimerais organiser des stages d’escalade en intérieur et en extérieur, destinés aux jeunes. Faut-il déclarer ce stage auprès de la direction départementale de la cohésion sociale ?
+Si l’activité est réalisée par le club FFME et que tous les participants à l’activité sont licenciés FFME, tant qu’il n’y a pas de nuitée à l’extérieur du domicile familial, aucune déclaration n’est à réaliser (on est dans une formule de sortie club, à la journée classique).
+Dès qu’il y a au moins 7 jeunes et 1 nuit à l’extérieur du domicile familial, le « stage » organisé par le club, entre dans la réglementation des accueils collectifs de mineurs ce qui implique la déclaration.
+Tous renseignements portant sur les accueils de mineurs et leur réglementation sont disponibles auprès de votre direction départementale de la cohésion sociale.
+Est ce qu’une personne titulaire d’une licence Staps peut encadrer l’escalade contre rémunération ?
+Les titulaires de certaines licences STAPS selon leur mention sont autorisés à encadrer l’escalade sur SAE et en sites naturels de type Bloc, ou Site sportif d’une longueur de corde.
+Il s’agit notamment de : La licence STAPS mention « Entraînement sportif » (si l’escalade est inscrite dans l’annexe descriptive du diplôme)
+La licence STAPS mention « Education et motricité ». Dans tous ces cas, les conditions d’exercice sont précisées et limitées dans l’annexe II-1 du code du sport en fonction de la mention du diplôme. D’autre part, ces diplômes ne sont pas spécifiques à une activité sportive précise. S’agissant d’escalade, il convient de rappeler la nécessité de « la compétence de son titulaire en matière de sécurité des pratiquants et des tiers dans l’activité considérée ».
+Avant de faire intervenir contre rémunération une personne titulaire d’un de ces diplômes, il faut donc impérativement s’assurer de sa compétence dans l’encadrement de l’escalade.
+Formation
+Je souhaite avoir des renseignements des dates et des lieux de formations concernant le Certification de Spécialisation d’Activités en Escalade (CSAE).
+La FFME ne gère pas cette formation, veuillez contacter directement la DDJSCS de votre département ou DRJSCS de votre région (antenne du ministère).
+Je suis titulaire d’un BPJEPS APT et du CS escalade, quelles sont mes prérogatives ?
+Le BPJEPS APT vous permet légalement d’exercer en site naturel sportif d’une longueur.
+Le CS escalade et toute autre qualification dans le domaine de l’escalade permettent de renforcer les compétences techniques mais ne peuvent pas réduire la compétence légale du BJEPS APT.
+Initiateur escalade
+Equivalence
+Je suis titulaire d’un brevet initiateur escalade FFCAM. Puis-je obtenir le brevet initiateur escalade FFME par équivalence ?
+Il n’existe pas d’équivalences entre nos diplômes et ceux de la FFCAM.
+Vous pouvez faire une demande de VAE, en intégrant dans votre demande le référentiel de votre diplôme FFCAM pour que l’on apprécie les écarts avec notre diplôme.
+Télécharger le dossier
+Formation
+Je suis titulaire du BPJEPS APT et de l’initiateur SAE, j’encadre des groupes dans une structure type initiation et découverte de l’escalade. En passant l’initiateur escalade, pourrai-je être rémunéré ?
+L’initiateur escalade est un brevet fédéral, on ne peux donc pas encadrer contre rémunération en étant titulaire de ce brevet. Celui-ci permet d’encadrer bénévolement dans une structure FFME.
+Par contre, cela peut-être un gage de votre compétence pour votre employeur. Mais lors d’une sortie, votre employeur reste responsable. Ce brevet n’est pas reconnu professionnellement, il n’apporteras donc aucune couverture en cas d’accident.
+Autre
+Je souhaite mettre en place une sortie découverte sur plusieurs jours en falaise avec les jeunes que j’encadre. Pourriez vous me donner toutes les informations nécessaires afin d’effectuer une mise en place dans les règles ?
+Pour organiser un stage avec des mineurs : à partir d’au moins 7 mineurs et 1 nuit à l’extérieur du domicile familial, ce stage est un accueil collectif de mineur particulier dénommé « Séjour spécifique » soumis à une réglementation particulière. Il doit être déclaré auprès de sa Direction départementale de la cohésion sociale (DDCS). Cette déclaration se fait par internet avec projet éducatif, hébergement spécifié, un directeur du stage…). Il faut donc se renseigner auprès de la DDCS pour effectuer cette déclaration. C’est une obligation de par la loi, donc le club doit faire le nécessaire.
+Il y a bien évidemment obligation à respecter le code du sports en matière d’encadrement contre rémunération (attention à ce que le BPJEPS CSAE soit bien dans le cadre de ses prérogatives), en matière de sécurité (trousse de secours à jour, moyen de communication), informations très précises des participants pour assurer la sécurité…
+Concernant toutes les règles de sécurité et d’encadrement de la fédération à respecter : ce sont celles disponibles sur cette page . Plus particulièrement, Règles d’organisation et d’encadrement des séances et des sorties d’escalade et règles de sécurité .
+Toutes ces différentes informations sont reprises, complétées, explicitées dans le Mémento Escalade édition 2022.
+Initiateur SAE
+Formation
+Je souhaite m’inscrire en formation initiateur SAE. J’aurai 16 ans dans 3 mois, puis-je m’inscrire dès maintenant ?
+Conformément à notre règlement, vous pouvez entrer en formation initiateur SAE à 15 ans mais vous devrez attendre d’avoir 16 ans pour débuter votre stage pratique (20h).
+Initiateur Via-ferrata
+Je souhaite encadrer en tant que professionnel en via ferrata. Quel diplôme dois-je posséder ?
+Si vous souhaitez encadrer en via ferrata contre rémunération, il faut être titulaire d’un des diplômes suivants : Guide de Haute Montagne ou DEJEPS escalade en milieu naturel.
+La FFME ne dispense pas ces formations. Voir l’ENSA à Chamonix pour le GHM ou les CREPS de Vallon Pont d’Arc, d’Aix en Provence ou de Montpellier pour le DE Escalade Milieu Naturel.
+Le brevet fédéral initiateur via ferrata permet d’encadrer en tant que bénévole en structure fédérale.
+Former
+DEJEPS EMN
+Tests techniques
+Les tests techniques organisés par la FFME sont-ils également valables pour les pré-requis à l’entrée en formation du DEJEPS Escalade en milieux naturels ?
+Malgré le même niveau demandé, le test technique organisé pour le DE escalade n’est valable que pour le DEJEPS escalade (celui de la FFME ou du CREPS d’Aix). Les CREPS organisent de leur côté les tests techniques pour le DEJEPS milieux naturels.
+Initiateur escalade
+Pré-requis
+Est-ce qu’avec un brevet initiateur SAE FFCAM, je peux participer à la formation initiateur escalade FFME ?
+Pour participer à une formation FFME, il faut avoir la licence FFME et les pré-requis demandés (PSC1, passeport…). Cependant la licence FFME n’est pas requise si vous souhaitez suivre cette formation dans le cadre de la formation professionnelle continue : le tarif des frais pédagogiques est alors différent, il faut contacter le département Formation afin que l’on vous établisse une convention de formation spécifique.
+Initiateur SAE
+Exigences préalables d’entrée en formation
+J’aurais 16 ans en décembre et la formation à lieu fin octobre. Est il possible de la faire ou d’avoir une dérogation ? Si oui, quelle est la démarche ?
+Si vous validez tous les autres pré-requis, vous pouvez entrer en formation théorique avant vos 16 ans (il faut être dans sa 16ème année) mais vous ne pourrez effectuer votre stage pratique qu’une fois vos 16 ans acquis
+Stage pratique
+J’ai suivi une formation initiateur dans le cadre de la Formation Professionnelle Continue, puis-je réaliser mon stage pratique dan sune structure non affiliée ffme (employeur ou autre) ?
+Oui, les stagiaires en FPC (licenciés ou non) peuvent valider leur stage pratique dans leur structure, même non FFME. Ils doivent transmettre au département formation, une attestation de stage pratique signée par le stagiaire, le tuteur et le directeur de la structure.
+Instructeur Escalade
+Formation
+Je vous contacte au sujet de ma formation Instructeur escalade. J’ai réalisé un stage pratique lors d’un stage initiateur SAE. Suite à cela, mon diplôme d’instructeur n’a pas été validé. Je viens d’apprendre qu’il aurait fallu que je rédige un rapport de stage et qu’il fallait que je vous le transmettre. Pouvez-vous me donner quelques informations pratique pour pouvoir rédiger ce rapport : contenu attendu, nombre de pages.. etc ?
+Il faut établir un compte-rendu de quelques pages de votre stage pratique de 35h avec le planning, les évaluations mises en place et le développement des actions que vous avez menées, ainsi que les difficultés rencontrées. Il n’y a pas un nombre de pages à respecter.
+Gérer
+Divers
+Passeport blanc
+Je suis titulaire d’un DEJEPS Escalade et j’encadre en club affilié à la FFME. Puis je valider des passeports ? Si oui, quelle est la procédure ?
+Vous pouvez valider des passeports si vous êtes à jour de votre licence FFME et que votre diplôme est enregistré dans votre espace licencié. Pour faire enregistrer votre diplôme, il faut l’envoyer par mail au service formation . Dès que votre diplôme est enregistré
+vous pouvez suivre la procédure suivante :
+Vous connectez à l’intranet
+Choisir le profil initiateur/moniteur
+Cliquer sur passeport
+Enregister un passeport
+Discipline escalade
+Saisir le n° de licence à 6 chiffres
+Cliquer sur sélectionner en face du nom
+Cliquer sur les modules de passeport à attribuer (les passeports sont attribués dans l’ordre chronologique blanc puis jaune puis orange…)
+Ouvrir
+Chef ouvreur niv 1 / Difficulté
+Je suis titulaire de l’ouvreur 1 mais mon profil de chef ouvreur est désactivé
+Les profils (et non les brevets) de chef-ouvreurs ou de Présidents de jury sont activés lorsque la personne concernée est nommée sur une compétition et sont désactivés un mois après la date de la compétition.
+DEJEPS Escalade
+L’assurance RC Pro de la FFME couvre-t-elle l’activité d’ouverture des blocs et voies sur SAE ?
+Le contrat de catégorie 2 de la RC Pro couvre les activités d’ouverture de blocs et voies sur SAE mais n’assure pas l’ouverture sur nacelle.
+Un DEJEPS escalade ayant suivi le module de conduite de nacelle est il habilité à conduire une nacelle sans passer le CACES ?
+Le CACES n’est pas obligatoire. Sont obligatoires :
+La formation à la conduite des (… PEMP). Cette formation doit être complétée et réactualisée chaque fois que nécessaire. Cette obligation n’est pas assortie de la production d’une certification. Elle est satisfaite par les contenus de formation proposés.
+L’autorisation de conduite délivrée par le chef d’entreprise. Sa durée de validité est celle qui est spécifiée par le chef d’entreprise sur l’autorisation de conduite. Cependant, la mise à jour des compétences est nécessaire en fonction des besoins.
+Le titulaire du DE reçoit une attestation de formation de conduite de nacelle.
+L’employeur, le responsable peut délivrer « l’autorisation de conduite » si le demandeur : à un certificat d’aptitude à la conduite ; possède l’attestation de formation délivré à l’issue d’un contrôle des connaissances et du savoir-faire de l’opérateur pour la conduite en sécurité de l’équipement de travail ; connait les lieux et les instructions à respecter sur le ou les sites d’utilisation.
+Progresser
+Divers
+Ma fille de 14 ans vient de découvrir l’escalade et elle est conquise !
+Nous cherchons pour les vacances un stage d’une ou deux semaines ou elle pourrait pratiquer avec des formateurs. Est ce que vous proposez des stages ?
+Nos ligues, comités ou clubs labellisés proposent des stages loisir montagne et escalade, qui permettent de s’initier ou de se perfectionner. Vous pouvez consulter le calendrier en ligne . Vous pouvez aussi vous renseigner auprès de l’UCPA qui est membre associé de la fédération.
+Passeport bleu
+Où doit se dérouler l’évaluation d’un passeport escalade bleu, violet ? Est-ce que l’évaluation en extérieur est obligatoire ?
+l’évaluation des passeports de niveau vert, bleu et violet doit se faire en priorité en SNE. Mais il est possible de le faire sur SAE si la région ne le permet pas ou la météo…
+Pour le rouge, SAE (car liste de voies).
+Passeport vert
+Peut-on faire passer une session sur la même journée de tous les passeports : vert, bleu, violet rouge ?
+Non, tout faire dans la même journée est infaisable physiquement pour les candidats.
+Initiateur SAE
+Pré-requis
+Je souhaite m’inscrire en formation initiateur SAE mais je ne suis pas titulaire du passeport orange. Où puisse le faire valider ?
+Vous pouvez passer les passeports blanc à orange en club ffme (voir directement avec le club) ou sur des sessions spécifiques ou encore lors de stages escalade.
+Sessions passeports
+Stages escalade
+Vous pouvez aussi contacter votre Comité Territorial FFME pour connaitre les possibilités près de chez vous.
+Trouvez les coordonnées des clubs et de votre CT
+Inter-discipline
+Encadrer – Former – Gérer – Gestion des EPI – Progresser
+Encadrer
+Formation
+Je suis titulaire d’une licence STAPS, existe-t-il des équivalences avec les brevets fédéraux d’escalade et de montagnisme ?
+Il n’existe aucune équivalence avec nos diplômes fédéraux.
+Concernant les diplômes professionnels (DEJEPS escalade et CQP), vous pouvez obtenir de possibles allègements qui sont définis lors du positionnement.
+Je souhaite faire apparaitre mes passeports et brevets sur ma licence.
+Pour que vos passeports et brevets apparaissent sur votre licence, vous devez vous connecter à votre espace licencié puis cliquer livret de formation. Ensuite il faut cocher la case « affichage sur licence »
+Former
+Divers
+Pré-requis
+Je souhaite m’inscrire en formation initiateur SAE mais je ne possède pas le PSC1. Où puis-je m’adresser pour m’inscrire en formation PSC1 ?
+La formation Prévention et secours civique de niveau 1 (PSC1) est une formation d’une journée (7h),vous pouvez en trouver auprès de la Croix Rouge ou de la Protection Civile, sinon certains centre de secours (Pompiers) en organisent aussi.
+Je souhaite déposer mon extrait de casier judiciaire dans mon espcae licencié.
+Pour déposer Votre PSC1 ou votre extrait de casier judiciaire, vous accédez par l’espace licencié à l’aide de vos identifiants.
+puis il faut cliquer sur le rectangle « livret de formation » ou sur « mes formations » dans la barre du haut. il ne reste plus qu’à télécharger votre document dans le module casier judiciaire.
+Stage pratique
+Dans le cadre de la formation professionnelle continue, les stagaires peuvent-ils effectuer leur stage pratique au sein de leur structure professionelle ?
+Les stagiaires en FPC (licenciés ou non) peuvent valider leur stage pratique dans leur structure, même non FFME. Ils doivent transmettre au service formation une attestation de stage pratique signée par le stagiaire, le tuteur et le directeur de la structure.
+Initiateur
+Formation
+Est-ce que les formations des brevets fédéraux type initiateur SAE sont éligibles au CPF ?
+non, car ce sont les formations diplomantes ou certifiantes enregistrées au RCNP qui peuvent l’être.
+Gérer
+Divers
+Puis-je céder mon matériel d’occasion (corde, baudrier…) ?
+Ne peuvent être cédés (donnés ou vendus) selon le code du travail :
+les EPI périmés (date dépassée),
+les EPI ayant subi un dommage, même réparés,
+les EPI contre les chutes en hauteur (donc les cordes ) INTERDICTION TOTALE !!! (voir code du travail : article R4312-8 – mais pour le prêt ou la location d’EPI contre les chutes en hauteur EN ETAT, voir l’ article R4312-9 )
+Exigences préalables d’entrée en formation
+Je souhaite m’inscrire à une formation. Etant de nationlité étrangère, comment puis-je obtenir mon extrait de casier judiciaire n°3 ?
+La procédure de demande est la même que pour les personnes de nationalité française. La demande peut se faire en ligne. Les seules différences sont que les personnes nées hors de France doivent fournir un justificatif d’identité. Le délai de réponse est un peu plus long (moins d’1h pour une personne née en France et moins d’une semaine pour une personne née à l’étranger). Toutes les condamnations prononcées par une juridiction française apparaissent + les condamnations étrangères transmises à la France en vertu de conventions internationales ou dont les peines ont été exécutées en France.
+La demande doit être faite ici.
+Formation
+Mes brevets et passeports n’apparaissent pas sur ma licence.
+Il faut vous connecter à votre espace licencié puis cliquer sur livret de formation : Vous avez la possibilité de cochez les brevets et passeports que vous souhaitez faire figurer sur votre licence
+Passeport blanc
+Qui peut valider un passeport dans l’intranet ?
+La personne qui a procédé à l’évaluation sur le terrain, c’est-à-dire un cadre fédéral licencié (initiateur, moniteur, instructeur…) et à jour de sa formation continue ou un BE/DE avec le profil initiateur/moniteur.
+Pré-requis
+Je souhaite m’inscrire à une formation fédérale. On me demande de fournir mon extrait de casier judiciaire n°3. Où puis-je me le procurer ?
+Vous pouvez faire votre demande d’extrait de casier judiciaire n°3 en ligne . Ensuite il vous faudra télécharger ce document dans votre espace licencié dans l’onglet livret de formation
+Initiateur
+Stage pratique
+Qui peut valider un stage pratique dans l’intranet ?
+Le président de club et/ou l’administrateur structure, en concertation avec le tuteur.
+Je souhaite valider le stage pratique d’un stagiaire du club mais je ne sais pas comment procéder. Quelle est la marche à suivre ?
+Le stagiaire doit faire sa demande de stage pratique dans son espace licencié (dans livret de formation).
+Ensuite le président de club (ou administrateur structure) reçoit une notification par mail afin de valider le stage pratique dans l’intranet –> se rendre sur la fiche de gestion du club puis onglet formation.
+Gestionnaire des EPI
+Formation
+J’aurais voulu savoir si un diplôme était requis pour vérifier les EPI ou si la seule nomination d’un responsable du matériel suffit ?
+La tenue d’un registre EPI doit être effectuée par un responsable compétent mandaté par le gestionnaire ou propriétaire de la structure.
+Sont reconnus compétents les brevets d’Etat à corde ou gestionnaire d’EPI
+Progresser
+Divers
+Notre club souhaiterait faire passer les passeports à nos petits pratiquants. Merci de me préciser comment faire pour recevoir les passeports ?
+Il faut passer votre commande via l’intranet de votre club. Allez sur l’onglet « formation » puis « commande de passeports escalade ».
+Une fois votre commande validée, nous la traiterons dans les meilleurs délais.
+Formation
+Mon passeport n’est pas enregistré dans mon espace licencié. A qui m’adresser pour le faire enregistrer ?
+Si un niveau de vos Passeports n’apparait pas dans votre espace licencié, adressez-vous à la personne (ou au club) qui vous a évalué afin qu’elle saisisse vos résultats dans l’Intranet FFME.
+Passeport blanc
+J’ai validé mon passeport mais celui-ci n’a pas été enregistré sur ma fiche licencié ? Comment le faire enregistrer ?
+Si un niveau de vos passeports n’apparait pas dans votre livret de formation, il faut vous adresser à la personne qui vous a évalué afin qu’elle valide votre passeport dans l’intranet ffme
+Où s’adresser pour valider un passeport ?
+Les passeports ne sont délivrables que par les clubs ou structures affiliées ou structures sous convention. Passeport = outil fédéral.
+IL faut se rapprocher d’un club afin de valider un Passeport. Si vous n’êtes pas encore licencié, il peut vous êtes délivré sur le livret passeport.
+Fiches
+Page
+sécurité
+Fiches
+techniques
+Fiches
+santé
+Actus
+08/10/2026
+Bourse SNE
+Bourse SNE 2026 – Candidature jusqu’au 10 novembre 2026
+05/10/2026
+Coupe d'Europe de vitesse jeunes et sénior
+Festival français à Leipzig ce week-end !
+02/10/2026
+Actualités
+Retour vidéo sur le premier rassemblement des équipeurs Occitans
+02/10/2026
+Coupe d'Europe vitesse
+Place à la coupe d’Europe de vitesse à Leipzig
+02/10/2026
+Actualités
+Séminaire des officiels à Valence
+Voir + d'actus
+Grande voix
+Réseaux sociaux
+Vidéos
+Voir + de vidéos
+www.ffme.fr est un site de la fédération française de la montagne et de l'escalade
+© 2019 - FFME 2019 - reproduction interdite - Mentions légales - Crédits - Politique de confidentialité - Nous contacter

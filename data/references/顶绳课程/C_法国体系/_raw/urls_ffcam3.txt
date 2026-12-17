@@ -1,0 +1,6 @@
+https://www.ffcam.fr/acceder-a-la-formation.html	ffcam_acceder
+https://www.ffcam.fr/detail-des-niveaux.html	ffcam_detail_niveaux
+https://www.ffcam.fr/recherchez-une-formation.html	ffcam_recherche_formation
+https://www.ffcam.fr/escalade-niveaux-de-formation.html	ffcam_esc_niveaux
+https://www.ffcam.fr/nos-formations.html	ffcam_nos_formations
+https://www.ffcam.fr/formations-escalade.html	ffcam_formations_escalade

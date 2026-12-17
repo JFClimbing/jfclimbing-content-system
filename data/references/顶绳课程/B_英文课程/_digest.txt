@@ -1,0 +1,771 @@
+
+===== _raw_acmg_home.txt (bytes=200, lines=10) =====
+HEAD: TITLE: || URL: https://acmg.ca/ || ---- TEXT ---- || GOTO_FAIL Page.goto: Timeout 90000ms exceeded. || Call log: || - navigating to "https://acmg.ca/", waiting until "domcontentloaded"
+-- hits: 0
+
+===== _raw_acmg_manuals.txt (bytes=14655, lines=327) =====
+HEAD: URL: https://acmg.ca/technical-manuals || FINAL: https://acmg.ca/technical-manuals/ || STATUS: 200 || ---- || [LINK #main-content] || Skip to main content
+86: [LINK https://acmg.ca/the-acmg-training-and-assessment-program-tap/]
+100: [LINK https://acmg.ca/top-rope-climbing-instructor-certificate/]
+101: Top Rope Climbing Instructor
+102: [LINK https://acmg.ca/top-rope-climbing-instructor-certification-affinity-program/]
+112: [LINK https://acmg.ca/prior-learning-assessment-and-recognition/]
+113: Prior Learning Assessment and Recognition
+126: [LINK /my-account/training-and-assessment-program-application-forms/]
+137: Derek Wilding (Director of Operations)
+139: Geoff Osler (Operations Manager)
+141: Taylor Weixl (Operations Administrator)
+217: [LINK https://acmg.ca/the-acmg-training-and-assessment-program-tap/]
+231: [LINK https://acmg.ca/top-rope-climbing-instructor-certificate/]
+232: Top Rope Climbing Instructor
+233: [LINK https://acmg.ca/top-rope-climbing-instructor-certification-affinity-program/]
+243: [LINK https://acmg.ca/prior-learning-assessment-and-recognition/]
+244: Prior Learning Assessment and Recognition
+257: [LINK /my-account/training-and-assessment-program-application-forms/]
+268: Derek Wilding (Director of Operations)
+270: Geoff Osler (Operations Manager)
+272: Taylor Weixl (Operations Administrator)
+294: [LINK https://www.amazon.ca/Association-Canadian-Mountain-Guides-Instructor/dp/B0CSKPY1G3/ref=sr_1_4] Top Rope Climbing Instructor Manual
+301: [LINK https://play.google.com/store/books/details/Association_of_Canadian_Mountain_Guides_ACMG_Top_R?id=iU7MEAAAQBAJ&hl=en_CA&gl=US] Top Rope Climbing Instructor Manual
+308: [LINK https://books.apple.com/us/book/acmg-top-rope-climbing-instructor-manual/id6464066633] Top Rope Climbing Instructor Manual
+-- hits: 23
+
+===== _raw_acmg_pathways.txt (bytes=11598, lines=307) =====
+HEAD: URL: https://acmg.ca/pathways-to-certification/ || FINAL: https://acmg.ca/pathways-to-certification/ || STATUS: 200 || ---- || [LINK #main-content] || Skip to main content
+86: [LINK https://acmg.ca/the-acmg-training-and-assessment-program-tap/]
+100: [LINK https://acmg.ca/top-rope-climbing-instructor-certificate/]
+101: Top Rope Climbing Instructor
+102: [LINK https://acmg.ca/top-rope-climbing-instructor-certification-affinity-program/]
+112: [LINK https://acmg.ca/prior-learning-assessment-and-recognition/]
+113: Prior Learning Assessment and Recognition
+126: [LINK /my-account/training-and-assessment-program-application-forms/]
+137: Derek Wilding (Director of Operations)
+139: Geoff Osler (Operations Manager)
+141: Taylor Weixl (Operations Administrator)
+217: [LINK https://acmg.ca/the-acmg-training-and-assessment-program-tap/]
+231: [LINK https://acmg.ca/top-rope-climbing-instructor-certificate/]
+232: Top Rope Climbing Instructor
+233: [LINK https://acmg.ca/top-rope-climbing-instructor-certification-affinity-program/]
+243: [LINK https://acmg.ca/prior-learning-assessment-and-recognition/]
+244: Prior Learning Assessment and Recognition
+257: [LINK /my-account/training-and-assessment-program-application-forms/]
+268: Derek Wilding (Director of Operations)
+270: Geoff Osler (Operations Manager)
+272: Taylor Weixl (Operations Administrator)
+289: For more information of ACMG certifications, see the ACMG Scope of Practice
+-- hits: 21
+
+===== _raw_acmg_trci.txt (bytes=15666, lines=380) =====
+HEAD: URL: https://acmg.ca/top-rope-climbing-instructor-certificate/ || FINAL: https://acmg.ca/top-rope-climbing-instructor-certificate/ || STATUS: 200 || ---- || [LINK #main-content] || Skip to main content
+1: URL: https://acmg.ca/top-rope-climbing-instructor-certificate/
+2: FINAL: https://acmg.ca/top-rope-climbing-instructor-certificate/
+86: [LINK https://acmg.ca/the-acmg-training-and-assessment-program-tap/]
+100: [LINK https://acmg.ca/top-rope-climbing-instructor-certificate/]
+101: Top Rope Climbing Instructor
+102: [LINK https://acmg.ca/top-rope-climbing-instructor-certification-affinity-program/]
+112: [LINK https://acmg.ca/prior-learning-assessment-and-recognition/]
+113: Prior Learning Assessment and Recognition
+126: [LINK /my-account/training-and-assessment-program-application-forms/]
+137: Derek Wilding (Director of Operations)
+139: Geoff Osler (Operations Manager)
+141: Taylor Weixl (Operations Administrator)
+217: [LINK https://acmg.ca/the-acmg-training-and-assessment-program-tap/]
+231: [LINK https://acmg.ca/top-rope-climbing-instructor-certificate/]
+232: Top Rope Climbing Instructor
+233: [LINK https://acmg.ca/top-rope-climbing-instructor-certification-affinity-program/]
+243: [LINK https://acmg.ca/prior-learning-assessment-and-recognition/]
+244: Prior Learning Assessment and Recognition
+257: [LINK /my-account/training-and-assessment-program-application-forms/]
+268: Derek Wilding (Director of Operations)
+270: Geoff Osler (Operations Manager)
+272: Taylor Weixl (Operations Administrator)
+287: Top Rope Climbing Instructor Certification
+288: The Top Rope Climbing Instructor certificate program prepares students for a career in the experiential outdoor top rope climbing sector of the adventure tourism industry. It is comprised of a 3 days of field-based training followed by a 2-day practical exam.
+289: Top Rope Climbing Instructor scope of practice details are outlined in the ACMG Scope of Practice document.
+291: ACMG Scope of Practice
+294: Students entering the Top Rope Climbing Instructor certificate program must be 19+ years of age and possess the following recreational rock climbing experience:
+297: 15 outdoor top rope routes (minimum 5.10a) flashed in the past year.
+300: Top Rope Climbing Instructor Certification Course
+301: The Top Rope Climbing Instructor certification course is a 5-day blended instruction and assessment program that introduces students to the preferred methods and best practices that are common to instructing clients, managing groups, and supervising outdoor experiential top rope climbing and rappelling activities. The curriculum and assessment process emphasize the following:
+302: teaching experiential top rope climbing skills;
+303: teaching experiential rappelling skills;
+307: anchor configurations and applications; and
+308: worker safety and anchor access methods.
+309: Students who successfully complete the Top Rope Climbing Instructor certificate are eligible to become recognized as Association of Canadian Mountain Guides members, under the Top Rope Climbing Instructor designation.
+311: Adventure tourism activities and the environments in which they occur are inherently dangerous. When preparing and training independently for ACMG Training and Assessment Program courses and exams, choose objectives that are within your abilities, experience level, and individual risk tolerance.
+313: Course fees are collected at the time of application and are subject to the Training and Assessment Program's withdrawal and refund policies, whereby the Training and Assessment Program does not issue refunds after the application deadline.
+315: Do not apply until all prerequisites are met in full. Incomplete applications are subject to a reprocessing administration fee of $110.
+317: Late application requests can be made by emailing the Training and Assessment Program office (
+319: To apply for entry in the Top Rope Climbing Instructor Course , complete the
+320: [LINK https://acmg.ca/my-account/training-and-assessment-program-application-forms/] Top Rope Climbing Instructor Course Application Form and submit the following:
+325: 15 outdoor top rope routes (minimum 5.10a) flashed in the past year.
+335: Top Rope Climbing Instructor Course
+342: Top Rope Climbing Instructor Course
+349: Top Rope Climbing Instructor Course
+356: Top Rope Climbing Instructor Course
+-- hits: 46
+
+===== _raw_amga_cwi.txt (bytes=6715, lines=233) =====
+HEAD: AMGA | Climbing Wall Instructor Program || 🎉 Sign up to attend the AMGA Awards and Celebration on November 14, 2025 in Boulder, CO || Log In / || Become a Member || About || About
+2: 🎉 Sign up to attend the AMGA Awards and Celebration on November 14, 2025 in Boulder, CO
+27: Single Pitch Instructor Program
+55: Scope of Practice
+86: Single Pitch Instructor Program
+115: Scope of Practice
+132: The AMGA Climbing Wall Instructor (CWI) Program, established in 2007 and internationally endorsed by the UIAA in 2009, is the only globally recognized certification for climbing wall instruction in the U.S. This 2.5-day program provides at least 20 hours of training and assessment, covering risk management, teaching techniques, and technical skills for managing instructional programs at climbing facilities. Designed for instructors, facility managers, and outdoor educators, successful participants earn certification at either the Top Rope or Lead Climbing standard.
+144: Climbing Wall terrain is indoor or outdoor artificial climbing structures designed specifically for rock climbing activities. There are two AMGA certification levels for this terrain: Lead Climbing Wall Instructor and Top Rope Climbing Wall Instructor.
+145: Top Rope Climbing Wall Instructors are eligible to teach climbing movement and top rope climbing skills instruction on artificial climbing structures.
+146: Lead Climbing Wall Instructors are eligible to teach lead climbing skills on single pitch artificial climbing structures in addition to the skills taught by Top Rope Climbing Wall Instructors.
+148: Top Rope Certification pre-requisites:
+152: Ability to comfortably climb 5.7 on top rope on artificial surfaces.
+153: Ability to top rope belay with a manual braking device or an assisted braking device.
+155: An understanding of the proper use of personal climbing equipment, including shoes, harness, carabiners, and ropes.
+161: Ability to comfortably climb 5.9 on top rope and competently lead climb 5.8 on artificial surfaces.
+162: Ability to competently belay a lead climber with a manual belay device and assisted braking device.
+163: Experience teaching (formally or informally) the use of personal climbing equipment, including shoes, harness, belay device, carabiners, and ropes.
+177: Single Pitch Instructor Program
+178: The industry standard for teaching rock climbing in a single-pitch setting.
+227: Scope of Practice
+-- hits: 19
+
+===== _raw_amga_rockguide.txt (bytes=15561, lines=341) =====
+HEAD: AMGA | Rock Guide Program || 🎉 Sign up to attend the AMGA Awards and Celebration on November 14, 2025 in Boulder, CO || Log In / || Become a Member || About || About
+2: 🎉 Sign up to attend the AMGA Awards and Celebration on November 14, 2025 in Boulder, CO
+27: Single Pitch Instructor Program
+55: Scope of Practice
+86: Single Pitch Instructor Program
+115: Scope of Practice
+159: Participants are expected to have a strong foundation in recreational climbing skills and prior knowledge of knots, belaying, anchors, and protection strategies. You should be capable of leading the climbs listed on your submitted resume and arrive physically, mentally, and emotionally prepared for multiple consecutive days of climbing and instruction over the entirety of the course. Students should be prepared for early starts and long days that are physically and emotionally demanding.
+162: Proficiency with basic knots, including but not limited to: rewoven figure 8, figure 8 and overhand bight knots, bowline, clove hitch, munter hitch, munter mule hitch, flat overhand, double fisherman's, and autoblock, prusik and klemheist friction hitches
+163: Proficiency with multiple types of belay devices including assisted braking devices (ABDs)
+164: Proficiency with a variety of rappel devices
+165: Demonstrate proficiency at the Apprentice Rock Guide level in the following six assessment categories: risk management, client care, technical systems, terrain assessment, movement, and professionalism
+173: *Any route listed (with a free climbing rating) needs to have been completed using hands, feet and body movements only (or tools and crampons if applicable), and climbed anchor to anchor without weighting the rope or protection equipment (“free climbed”).
+180: The Advanced Rock Guide Course & Assistant Exam (ARGC/AE) covers the tools used when guiding and instructing multiple clients on longer routes up to Grade V. This includes management of 3rd and 4th class terrain, technical descents, simultaneous multi-client belaying, lowering and rappelling, management of transitions, and short roping and short pitching techniques. It emphasizes effective risk management while maximizing client rewards on long rock routes.
+181: The ARGC is a course and includes instruction, coaching, debriefing, and assessment. The focus of the course is on principle-based learning, giving you strategies for problem solving through coaching and practical application in simulated guide/client scenarios. The assessment phase is known as the Assistant Exam. During the Assistant Exam, your guiding and instructional skills will be assessed. A final assessment will be based on your overall performance.
+183: The Assistant Exam is intended to help determine whether or not your personal skills meet the minimum standards appropriate for guiding at the level of the AMGA Assistant Rock Guide. In addition, it serves as preparation for the final AMGA Rock Guide Exam.
+184: Assessment Areas
+199: *Any route listed (with a free climbing rating) needs to have been completed using hands, feet and body movements only (or tools and crampons if applicable), and climbed anchor to anchor without weighting the rope or protection equipment (“free climbed”).
+208: The longer routes (Grade IV and V) undertaken on the RGE require proficiency with multi-client belaying techniques, strong application skills, efficient climbing and use of protective systems, and quick and accurate transitions. A strong emphasis is placed on expertise in short roping clients.
+209: Assessment Areas
+211: Practical guiding days with evaluation in the following nine areas: risk management, client care, technical systems, application, terrain assessment, movement skills, mountain sense, professionalism, and instructional technique.
+228: *Any route listed (with a free climbing rating) needs to have been completed using hands, feet and body movements only (or tools and crampons if applicable), and climbed anchor to anchor without weighting the rope or protection equipment (“free climbed”).
+248: Complete applications must be submitted by the posted deadline for consideration.
+335: Scope of Practice
+-- hits: 22
+
+===== _raw_amga_spi.txt (bytes=9494, lines=250) =====
+HEAD: AMGA | Single Pitch Instructor Program || 🎉 Sign up to attend the AMGA Awards and Celebration on November 14, 2025 in Boulder, CO || Log In / || Become a Member || About || About
+1: AMGA | Single Pitch Instructor Program
+2: 🎉 Sign up to attend the AMGA Awards and Celebration on November 14, 2025 in Boulder, CO
+27: Single Pitch Instructor Program
+55: Scope of Practice
+86: Single Pitch Instructor Program
+115: Scope of Practice
+128: Single Pitch Instructor Program
+129: Single Pitch Instructor Program
+132: The AMGA Single Pitch Instructor (SPI) program, established in 2008 and endorsed by the UIAA in 2009, is the only internationally recognized certification for single-pitch climbing instruction in the U.S. Designed for experienced climbers ages 18 and older, the program trains and certifies instructors to teach rock climbing in a single-pitch setting, covering risk management, technical systems, and teaching techniques. With over 18,000 participants since its inception, the SPI program serves as a key step toward professional guiding and advancement to the AMGA Rock Guide Course.
+135: Single Pitch Instructor Course
+137: Single Pitch Instructor Exam
+143: Single Pitch Instructor Course
+148: Have a genuine interest in rock climbing and instructing on single pitch crags.
+151: Are active climbers with traditional anchor building and traditional lead climbing experience (leader placing pro).
+153: Single pitch traditional lead climbing with traditional anchor building is preferred. A multi pitch route would meet one of the fifteen requisite route requirements and does not count towards multiple routes.
+154: Are capable of comfortably climbing 5.8 while on a top rope.
+155: Single Pitch Instructor Exam
+157: The SPI Exam is a minimum of 16 hours run over a two-day period. Candidates may enroll in an SPI Exam within two years of completing an SPI Course and meeting all Exam prerequisites, including required post-course resume experience. Most successful candidates spend an additional 3-6 months practicing, teaching, and refining their skills prior to taking the SPI Exam.
+158: First aid training is not a pre-requisite for participation in an SPI course or exam. However, once an AMGA member is certified as an AMGA Single Pitch Instructor, they must hold a medical certification for the location in which they will be working. The level of medical certification needed will depend on the requirements set by the guide service and the land management agency where the programming is conducted. It is the responsibility of individual instructors to maintain appropriate medical certification.
+162: Have successfully completed an AMGA Single Pitch Instructor Course within the past two years.
+163: For SPI recertification candidates, certification must be current or within one year of expiration.
+167: At least 5 top-managed routes
+173: Candidates will demonstrate their leading ability on a variety of routes during the assessment.
+174: Top-rope climbing ability (demonstrated during the exam)
+175: Be capable of comfortably climbing 5.8 on top rope.
+176: Candidates will demonstrate top-rope climbing ability during the assessment.
+177: ‍ Experience Considerations & Resume Notes
+190: Single Pitch Instructor Program
+244: Scope of Practice
+-- hits: 29
+
+===== _raw_bmc_fundamentals.txt (bytes=7882, lines=231) =====
+HEAD: BMC Coach Education and Fundamentals workshops - The British Mountaineering Council || Open main menu || Cymraeg || English || Access & Conservation || News
+167: Participants need be a competent lead belayer and climb 6a comfortably to get the most out of the Physical Training 1 workshop.
+171: Participants need have attended a Physical Training 1 workshop and be a competent lead belayer and climb 6a comfortably to get the most out of this two-day workshop.
+-- hits: 2
+
+===== _raw_bmc_home.txt (bytes=6256, lines=238) =====
+HEAD: Home Page - The British Mountaineering Council || Open main menu || Cymraeg || English || Access & Conservation || News
+187: Be a part of an 80,000 strong community of passionate individuals who are working to protect the places we love for future generations.
+-- hits: 1
+
+===== _raw_bmc_rock.txt (bytes=6228, lines=188) =====
+HEAD: Rock Climbing - The British Mountaineering Council || Open main menu || Cymraeg || English || Access & Conservation || News
+140: Last weekend, the BMC brought together climbers, route developers, local activists, technical specialists and industry representatives for the BMC’s first ever Fixed Gear Conference. The conference brought together a wealth of experience from across the climbing community, with over 60 participants representing numerous bolt funds and every BMC local area, plus visitors from Scotland, Wales, Ireland, Spain and from the UIAA in Switzerland.
+150: BMC members can now enjoy 15% off the innovative Pongoose Clipstick, making clipping bolts and quickdraw retrieval safer and easier from the ground. Whether you are projecting at your limit, warming up on sport routes, or simply building confidence on new climbs, this is a useful addition to your kit.
+159: Collaborative restoration effort at Stanage Plantation sees volunteers protect iconic climbing landscape
+160: A collaborative effort between the British Mountaineering Council, the Peak District National Park Foundation, and technical outdoor brand Rab has delivered a major landing restoration project at Stanage Plantation, one of the UK’s most iconic climbing destinations.
+187: Last weekend, the BMC brought together climbers, route developers, local activists, technical specialists and industry representatives for the BMC’s first ever Fixed Gear Conference. The conference brought together a wealth of experience from across the climbing community, with over 60 participants representing numerous bolt funds and every BMC local area, plus visitors from Scotland, Wales, Ireland, Spain an
+-- hits: 5
+
+===== _raw_ms_courses.txt (bytes=8222, lines=202) =====
+HEAD: Mountaineering Scotland courses | Mountaineering Scotland || Members Sign In || Courses & events || News || Join Us || Activities
+160: Learn the fundamentals that a trad rock climber might need to carry out a basic rescue of the climbing second or escape the system to go and get help.
+162: Join this interactive session to discover who mountain rescue volunteers are, their vital role in the Scottish mountains, and how rescue operations unfold.
+-- hits: 2
+
+===== _raw_mt_book.txt (bytes=6296, lines=98) =====
+HEAD: URL: https://www.mountain-training.org/help/resources/our-books/rock-climbing/ || FINAL: https://www.mountain-training.org/help/resources/our-books/rock-climbing/ || STATUS: 200 || ---- || [LINK /] || [LINK /about/] About
+49: [LINK /qualifications/climbing/climbing-wall-instructor-abseil-module/] Climbing Wall Instructor Abseil Module
+91: What’s it about? Demystifying the language climbers use, climbing movement skills, injury prevention and training, belaying, common knots and rope systems, sport and trad climbing, multi-pitch climbing, roped scrambling and mountaineering, roped problem solving
+-- hits: 2
+
+===== _raw_mt_cwi.txt (bytes=6802, lines=172) =====
+HEAD: Climbing Wall Instructor qualification | Mountain Training || About || Skills courses || Qualifications || Help || Shop
+43: Climbing Wall Instructor Abseil Module
+87: Min. age for assessment: 18
+89: Assessment: 1 day
+90: Average time from training to passing assessment: less than 1 year
+103: You must have recorded (ideally on DLOG*):
+106: To book an assessment course
+109: You must be familiar with the syllabus.
+113: You must have assisted in the supervision of at least 15 instructed sessions on at least two different walls including a large public facility in a variety of contexts. At least five of these sessions must have personal reflective comments** recorded on DLOG.
+114: You must have a current first aid certificate, gained by completing an in-person (not online) course which involved at least one full day or eight hours of instruction and included an element of assessment.
+120: Training and assessment courses are delivered by our approved providers in public and private climbing walls across the UK or Ireland. A variety of cost packages are available, depending on what's included; food, accommodation etc. so you can choose one that's right for you.
+123: The Climbing Wall Instructor syllabus
+124: What to expect at assessment
+125: Feedback on your performance and areas to focus on prior to assessment
+126: Syllabus
+127: Technical competence (including equipment, belaying, personal skills and background knowledge)
+128: Management and decision making (including planning, managing participants, decision making, knowledge and demonstration of techniques and managing other staff)
+132: After completing a training course, use the feedback from your course director and the skills checklist to identify syllabus areas you need to practise.
+135: Assessment
+136: The Climbing Wall Instructor assessment is one day (minimum six hours). You will be assessed against the syllabus competencies in the candidate handbook. At the end of the assessment you will receive one of three results
+138: Defer (requires a partial reassessment)
+139: Fail (requires a full reassessment)
+-- hits: 21
+
+===== _raw_mt_cwi_handbook.txt (bytes=41036, lines=680) =====
+HEAD: Candidate handbook || Climbing Wall Instructor || 2 || / Climbing Wall Instructor - 06/2026 || Contents || 1. Qualification pathway ................................................. 4
+10: Syllabus and guidance notes .......................................... 8
+12: 2. Belaying ......................................................................... 10
+17: 7. Knowledge and demonstration of techniques .......22
+28: stages in the scheme as well as the syllabus and guidance notes.
+31: that have associated risks. Mountain Training provides training and assessment courses
+51: relevant chapter(s) for each syllabus area.
+80: 1.3.1 Registration prerequisites
+81: • You must be at least 17 years old (18 at assessment).
+98: training and assessment.
+106: 1.3.4 Assessment prerequisites
+107: • You must be at least 18 years old to attend the assessment.
+110: • You must be familiar with the syllabus.
+118: comments recorded on DLOG.
+121: included an element of assessment.
+124: Training will involve a minimum of 12 hours contact time delivered over a minimum of
+127: 2.2 Assessment
+128: Assessment will involve a minimum of 6 hours contact time.
+130: exemption from any element of the assessment.
+131: Practical reassessments cannot take place within three months of the initial assessment
+134: to allow sufﬁcient time for practice and preparation. All deferral reassessments must
+135: be completed within ﬁve years of the original assessment. Candidates may undertake
+136: two short reassessments after a defer result. Subsequently a full assessment must be
+143: Min course size: 2, max course size: 12, max ratio: 1:6.
+144: 3.2 Assessment
+149: Min course size: 2, max course size: 8, max ratio: 1:4.
+157: Syllabus and guidance notes
+162: of indoor climbing techniques and be able to provide clear demonstrations and effective
+174: 1.3.1 In-situ ropes
+175: 1.3.2 Auto-belays
+178: 1.3.5 Anchors/lower offs and ﬁxed equipment
+186: belay devices (including assisted braking devices) and karabiners come in a variety of
+190: accordingly. For example, the decision-making process around when, and what type of
+192: Any in-situ equipment in a commercial climbing centre should be ﬁt for use and climbing
+195: about how you are going to make decisions about whether or not the in-situ equipment is
+197: Given the prevalence of auto-belays in many climbing walls and the unique nature of
+212: • Be familiar with using an auto-belay device.
+213: 2. Belaying
+215: 2.2 Demonstrate the use of different belay systems and choose the most appropriate
+220: 2.4 Demonstrate the skills of a competent belayer including holding falls and controlling
+222: 2.5 Supervise others belaying.
+224: Belaying is a crucial element of roped climbing and belayer error is a potential cause of
+230: acceptable to use a karabiner to connect the harness to the rope and the extra checks
+232: Most of the time you, or the participant(s), will be belaying from the harness or rope tie-
+234: involving sandbags or ground anchors.
+237: belay to a group of novices.
+238: • Practise different belaying methods suitable for use with a group of novices.
+241: • Be aware of the interaction between different ropes, karabiners and belay devices.
+242: Alongside the belayer’s experience this should inform your choice of equipment used.
+258: climber and belayer when the climber is near to the ground compared to when they are
+262: You also need to understand how the position of the belayer may affect the forces they feel
+264: When lead climbing you must assure yourself the belayer is competent to do so. This will
+265: likely involve consideration being given to their past experience and careful observation of
+266: their belaying, whilst maintaining good visual and verbal communication throughout.
+271: • Practise lead climbing and lead belaying in different venues with different partners so
+324: operate on walls of any style or age, using whatever grading system is in operation.
+347: complete detailed preparations and ensure that the group is adequately equipped
+362: will vary according to the group members’ age and experience. You owe a greater duty
+367: Many of your responsibilities as an instructor will be identiﬁed through preparation
+372: appropriate preparation has been undertaken. Your understanding of and ability to adapt
+435: changes before a problem arises and adapt their approach accordingly. For example: if
+491: 7. Knowledge and demonstration of techniques
+495: 7.1.3 Effective belaying.
+500: 7.4.1 Belaying and tying-in.
+504: Well thought out demonstrations, appropriate to the group, are essential for novices. T o
+505: be able to give effective demonstrations you must ensure that you know your subject well
+507: syllabus section 10 T eaching and learning skills.
+518: communication and constant vigilance. When the group is roped climbing, the belayers’
+523: risk assessment and structured session planning essential. You will need to know when
+527: style if bouldering, attention when belaying, activity areas, behaviour).
+545: and accompanied by flawless demonstration.
+546: • Consider how you instruct individuals to belay. Your instruction should be applicable
+565: and you will need to adapt your management of your group accordingly.
+574: Given the prevalence of auto-belays in climbing walls and the unique nature of some of the
+577: in to auto-belay, being lowered side-on to the wall as well as not letting go of the auto-
+578: belay attachment karabiner until it is clipped back to its ‘anchor’ .
+579: In typical bottom roping situations roped problems are very rare. Focus on belaying and
+581: route will prevent many issues. If you need extra security then a knot behind the belay
+588: common problems, for example, supporting a light belayer/heavy climber, a timid
+608: backing up belayers. However the judgements as to what activities are to be undertaken,
+620: It is not possible to give speciﬁc guidance on instructor/student ratios with assistants
+653: provide a variety of demonstration techniques, check for understanding through skilled
+669: preparation is the hallmark of high quality instruction. As a Climbing Wall Instructor you
+-- hits: 82
+
+===== _raw_mt_rci.txt (bytes=7309, lines=172) =====
+HEAD: Rock Climbing Instructor qualification | Mountain Training || About || Skills courses || Qualifications || Help || Shop
+43: Climbing Wall Instructor Abseil Module
+83: The Rock Climbing Instructor qualification is for experienced climbers who want to instruct climbing on single-pitch crags and artificial climbing walls and towers. It develops the technical, leadership and teaching skills needed to supervise and deliver safe climbing sessions in appropriate single-pitch environments.
+87: Min. age for assessment: 18
+89: Assessment: 2 days
+90: Average time from training to passing assessment: 1.1 years
+102: You must have recorded (ideally on DLOG*):
+105: 5 led routes which must be outdoor bolt-protected sport climbs.
+106: To book an assessment course
+109: You must be familiar with the syllabus.
+113: You must be proficient in outdoor bolt-protected sport climbing and have a minimum of 10 sport climb leads graded at F4 or above.
+114: You must have assisted in the supervision of 20 instructed sessions. These sessions should be at a variety of different venues with 10 being on indoor climbing walls and the other 10 on outdoor crags. A session is a half day or evening. At least five of these sessions must have personal reflective comments** recorded on DLOG.
+115: You must have a current first aid certificate, gained by completing an in-person (not online) course which involved at least two full days or sixteen hours of instruction and included an element of assessment.
+120: Training and assessment courses are delivered by our approved providers at single pitch crags and public and private climbing walls across the UK or Ireland. A variety of cost packages are available, depending on what's included; food, accommodation etc. so you can choose one that's right for you.
+123: The Rock Climbing Instructor syllabus
+124: What to expect at assessment
+125: Feedback on your performance and areas to focus on prior to assessment
+126: There is a two day training course for people who have already completed Climbing Wall Instructor training. It does not cover any of the indoor elements of the syllabus. You should familiarise yourself with the required competencies (the syllabus) in the candidate handbook.
+127: Syllabus
+128: Technical competence (including equipment, anchors, belaying, personal skills, abseiling, background knowledge)
+129: Management and decision making (including planning, organising, managing other staff, managing participants, knowledge and demonstration of techniques)
+133: After completing a training course, use the feedback from your course director and the skills checklist to identify syllabus areas you need to practise.
+136: Assessment
+137: The Rock Climbing Instructor assessment is two days long. You will be assessed against the syllabus competencies in the candidate handbook. At the end of the assessment you will receive one of three results:
+139: Defer (requires a partial reassessment)
+140: Fail (requires a full reassessment)
+-- hits: 25
+
+===== _raw_mt_rci_handbook.txt (bytes=41079, lines=709) =====
+HEAD: Candidate handbook || Rock Climbing Instructor || 2 || / Rock Climbing Instructor - 06/2026 || Contents || 1. Qualification pathway ............................................... 4
+10: Syllabus and guidance notes ........................................ 9
+12: 2. Anchors ........................................................................ 11
+13: 3. Belaying ....................................................................... 13
+15: 5. Abseiling ...................................................................... 15
+19: 9. Knowledge and demonstration of techniques .....25
+34: stages in the qualiﬁcation as well as the syllabus and guidance notes.
+37: that have associated risks. Mountain Training provides training and assessment courses
+57: relevant chapter(s) for each syllabus area.
+63: climbing on single pitch crags and artiﬁcial climbing walls and towers in the UK and
+68: • T ake people climbing, bouldering and abseiling
+72: • Single pitch* trad and sport crags.
+75: *See Appendix 1 for a deﬁnition of a single pitch crag.
+86: 1.3.1 Registration prerequisites
+98: ◦ 5 led routes which must be outdoor bolt protected sport climbs.
+104: training and assessment.
+112: 1.3.4 Assessment prerequisites
+113: • You must have completed a Rock Climbing Instructor (or Single Pitch Award) training
+115: • You must be familiar with the syllabus.
+122: • You must be proﬁcient in outdoor bolt protected sport climbing and have a minimum
+127: sessions must have personal reﬂective comments recorded on DLOG.
+130: included an element of assessment.
+133: Training will involve a minimum of 24 hours contact time delivered over a minimum of 3
+134: days, with 8 hours in a climbing wall.
+135: Providers may offer a dedicated minimum 16 hours contact time Rock Climbing Instructor
+137: Wall Award) training or assessment.
+140: 2.2 Assessment
+141: Assessment will involve a minimum of 16 hours contact time delivered over a minimum of
+142: 2 days with at least 4 hours delivered at an indoor climbing wall.
+144: There is no exemption from any element of the assessment.
+145: Practical reassessments cannot take place within three months of the initial assessment
+146: to allow sufﬁcient time for practice and preparation. All deferral reassessments must
+147: be completed within ﬁve years of the original assessment. Candidates may undertake
+148: two short reassessments after a defer result. Subsequently a full assessment must be
+154: Additional staff must be Rock Climbing Instructor (or Single Pitch Award) or higher plus
+156: Min. course size: 2, max. course size: 8, max. ratio: 1:4
+157: 3.2 Assessment
+162: Min. course size: 2, max. course size: 8, max. ratio: 1:4.
+172: Syllabus and guidance notes
+177: demonstration and effective tuition to novice climbers. They will be able to:
+185: 1.3.1 In-situ ropes
+188: 1.3.2 Auto-belays
+191: 1.3.5 Anchors/lower offs and ﬁxed equipment
+214: 2. Anchors
+215: 2.1 Select suitable, sound anchors in a variety of situations. Anchors to include:
+220: 2.1.4.1 A variety of different bolts.
+221: 2.1.4.2 Stakes and other anchors placed in the ground
+222: 2.1.4.3 Climbing wall anchors
+223: 2.2 Set up single and multiple anchors for a belay and attach themselves securely.
+227: Sound anchor choice is a fundamental skill for any Rock Climbing Instructor and it is
+231: anchors in a logical and safe way which makes the anchors independent, equally loaded
+234: • Develop an understanding of what makes a safe placement when selecting anchors
+236: • Research how ﬁxed equipment (bolts, lower-offs and climbing wall hand-holds) is
+239: features and how this then relates to the placing of anchors.
+240: • Experiment with different anchors in the same location to consider which is the most
+242: Chapter 9 T op-rope climbing and abseiling
+245: 3. Belaying
+247: 3.2 Demonstrate the use of indirect and direct belay systems and choose the most
+251: 3.4 Demonstrate the skills of a competent belayer including holding falls and controlling
+253: 3.5 Supervise others belaying.
+254: 3.6 Attach self and others to the belay system and abseil ropes.
+257: assume that candidates are well practised with a variety of different belaying methods
+258: and techniques. Belaying is a crucial element of roped climbing and belayer error is a
+261: utmost importance. You also need to understand how the position of the belayer may
+264: • Familiarise yourself with a range of different manual and assisted braking belay
+267: belay to a group of novices.
+268: • Practise different belaying methods suitable for use with a group of novices.
+270: Chapter 9 T op-rope climbing and abseiling
+273: • Be aware of the interaction between different ropes, karabiners and belay devices.
+274: Alongside the belayer’s experience this should inform your choice of equipment used.
+277: 4.1.1 Choose and lead single pitch, Severe and F4 grade rock climbs.
+286: When lead climbing you must assure yourself the belayer is competent to do so. This will
+289: likely involve consideration being given to their past experience and careful observation of
+290: their belaying, whilst maintaining good visual and verbal communication throughout.
+295: 5. Abseiling
+296: 5.1 Abseil without requiring a back-up safety rope.
+297: 5.2 Demonstrate methods of safeguarding a novice abseiling.
+298: 5.3 Use common devices for abseiling competently and choose the most appropriate for
+305: Abseiling is a fundamental skill of a Rock Climbing Instructor. You may need to personally
+306: abseil for a variety of reasons which may include: retrieving equipment, to reach the
+309: Abseiling is also commonly considered an activity in its own right which means you need
+313: • Practise rigging a personal abseil, ensuring that the anchors are sound and equalised.
+314: • Practise using a prusik back-up at ground level to help you understand its limitations
+316: • Develop your own safety checklist for abseiling.
+317: • Practise rigging abseils for novice groups at various crags to develop your awareness
+319: Chapter 9 T op-rope climbing and abseiling
+381: complete detailed preparations and ensure that the group is adequately equipped
+396: will vary according to the group members’ age and experience. You owe a greater duty of
+401: Many of your responsibilities as an instructor will be identiﬁed through preparation
+406: appropriate preparation has been undertaken. Your understanding of and ability to adapt
+470: changes before a problem arises and adapt their approach accordingly. For example: if
+528: 9. Knowledge and demonstration of techniques
+532: 9.1.3 Effective belaying
+533: 9.1.4 Abseiling.
+538: 9.4.1 Belaying and tying-in
+541: 9.4.4 Abseiling
+543: Well thought out demonstrations, appropriate to the group, are essential for novices. T o
+544: be able to give effective demonstrations you must ensure that you know your subject well
+546: syllabus section 10 T eaching and learning skills.
+559: communication and constant vigilance. When the group is roped climbing, the belayers’
+562: risk assessment and structured session planning essential. You will need to know when
+566: style if bouldering, attention when belaying, activity areas, behaviour).
+584: and accompanied by ﬂawless demonstration.
+586: Chapter 9 T op-rope climbing and abseiling
+590: • Consider how you instruct individuals to belay. Your instruction should be applicable
+602: 10.4 Avoid common roped climbing and abseiling problems.
+614: belaying and tying on to the rope as your ﬁrst priority. Training and practising lowers low
+616: the belay plate, on the dead rope, will give you peace of mind whilst you consider your
+618: Given the prevalence of auto-belays in climbing walls and the unique nature of some
+621: not clipping in to auto-belay, being lowered side on to the wall as well as not letting go of
+622: the auto-belay attachment karabiner until it is clipped back to its ‘anchor’ .
+635: Chapter 12 Single pitch problem solving
+642: your overall risk assessment.
+651: climbing/abseiling systems for their groups. As the nature and conditions of each crag are
+654: may involve some level of improvisation. If single anchors are being used extreme care
+659: • Ensure that the anchor being used to safeguard the instructor is reliable.
+668: Chapter 9 T op-rope climbing and abseiling
+679: ﬁtting personal climbing equipment, backing up belayers and managing a single bottom-
+691: It is not possible to give speciﬁc guidance on instructor/student ratios with assistants as
+-- hits: 118
+
+===== _raw_nzmga_quals.txt (bytes=7299, lines=128) =====
+HEAD: URL: https://www.nzmga.org.nz/become-a-guide/qualifications/ || FINAL: https://www.nzmga.org.nz/become-a-guide/qualifications/ || STATUS: 200 || ---- || [LINK https://nzmga.org.nz/] || [LINK /members-area/] Member's Area
+86: A member who has passed the NZMGA Training and Certification Scheme Level 1 assessment in the Climb discipline.
+-- hits: 1
+
+===== _raw_nzmga_resources.txt (bytes=7544, lines=118) =====
+HEAD: URL: https://www.nzmga.org.nz/become-a-guide/training-resources/ || FINAL: https://www.nzmga.org.nz/become-a-guide/training-resources/ || STATUS: 200 || ---- || [LINK https://nzmga.org.nz/] || [LINK /members-area/] Member's Area
+76: [LINK https://avalanche.net.nz/resource/nz-guidelines-and-recording-standards-for-weather-snowpack-and-avalanche/] NZ Guidelines & Recording Standards for Weather, Snowpack & Avalanche
+82: The Mountain Guide Manual: The Comprehensive Reference--From Belaying to Rope Systems and Self-Rescue , Falcon Guides
+-- hits: 2
+
+===== _raw_pcia_sci.txt (bytes=3830, lines=68) =====
+HEAD: Sport Climbing Instructor Course (SCI) Course || Course Length: 18-20 hrs. || Assessment: 6-8 hrs. || Terrain Guidelines: || Non-technical base access of technical modern rock climbs with bolted protection. The terrain should also include route grades at a minimum of 5.6 – 5.8. Note: SCI students will not be instructed on top access to build anchors. This process incorporates more risk and judgeme
+2: Course Length: 18-20 hrs.
+3: Assessment: 6-8 hrs.
+5: Non-technical base access of technical modern rock climbs with bolted protection. The terrain should also include route grades at a minimum of 5.6 – 5.8. Note: SCI students will not be instructed on top access to build anchors. This process incorporates more risk and judgement and falls under the scope of practice of an SPI.
+8: Sport Climbing Instructor Scope of practice:
+9: A current SCI can supervise a sport managed crag and instruct sport climbing to include teaching lead climbing and lead belaying to students in the terrain guidelines listed above.
+10: A current SCI-A can supervise a sport managed crag and instruct sport climbing to include teaching lead climbing and lead belaying to students in the terrain guidelines listed above.
+12: Identify appropriate site selection and evaluation of bolts and anchors for group use.
+13: Be able to perform a lead belay using an assisted braking device.
+15: Be able to perform sound anchor building and cleaning to lower techniques.
+16: Be able to perform rescue techniques including weighted/unweighted belay takeovers, counter-ascensions, pickoffs, and counter lowers.
+17: Be able to instruct mock belays, lead climbing, clipping, taking falls, and sound anchor building.
+21: Climbing site supervision to include: Ground anchors, belayer positions, backup belays, rope management, stick clipping, crag etiquette, and route finding/selection.
+22: Lead climbing at a 5.8 movement, clipping, lead belaying, assisted and manual braking device use.
+24: Discussion on bolt evaluation, and proper application of hard goods and soft goods.
+25: Anchor construction and cleaning techniques.
+26: Interfacing with the anchor.
+27: Belay takeovers and rescues.
+28: Assessment: See attached score card
+45: Anchors
+46: Quad, pre-equalized, self-equalizing (magic X), quick draws
+48: Lead belaying
+54: Back up belays, ground anchors, site supervision, stick clipping
+62: Carabiners, belay devices, quickdraws
+63: Rope, harness, slings, cord
+64: Bolt discussion
+65: Instructing mock belays, leads, and falls
+68: Anchor cleaning practice
+-- hits: 27
+
+===== _raw_pcia_sci_docx.txt (bytes=57696, lines=133) =====
+HEAD: URL: https://www.pcia.us/s/SCI-Course-Updated_June-2025.docx || FINAL: https://static1.squarespace.com/static/6598531d855e9a5c986abcb4/t/68ae2e68e8c54a3582f40add/1756245608519/SCI+Course+Updated_June+2025.docx || STATUS: 200 || ---- || PK!b���J[Content_Types].xml �(���Mo�0���]�X��0��]�[�u���D'���n�?*N��K�v�/l�����E/.���!����\Tt46����f�YTH*�b�Fl�������6V����EJ�� ||
+-- hits: 0
+
+===== _raw_pcia_sci_docx_text.txt (bytes=3824, lines=68) =====
+HEAD: Sport Climbing Instructor Course (SCI) Course || Course Length: 18-20 hrs. || Assessment: 6-8 hrs. || Terrain Guidelines: || Non-technical base access of technical modern rock climbs with bolted protection. The terrain should also include route grades at a minimum of 5.6 – 5.8. Note: SCI students will not be instructed on top access to build anchors. This process incorporates more risk and judgeme
+2: Course Length: 18-20 hrs.
+3: Assessment: 6-8 hrs.
+5: Non-technical base access of technical modern rock climbs with bolted protection. The terrain should also include route grades at a minimum of 5.6 – 5.8. Note: SCI students will not be instructed on top access to build anchors. This process incorporates more risk and judgement and falls under the scope of practice of an SPI.
+8: Sport Climbing Instructor Scope of practice:
+9: A current SCI can supervise a sport managed crag and instruct sport climbing to include teaching lead climbing and lead belaying to students in the terrain guidelines listed above.
+10: A current SCI-A can supervise a sport managed crag and instruct sport climbing to include teaching lead climbing and lead belaying to students in the terrain guidelines listed above.
+12: Identify appropriate site selection and evaluation of bolts and anchors for group use.
+13: Be able to perform a lead belay using an assisted braking device.
+15: Be able to perform sound anchor building and cleaning to lower techniques.
+16: Be able to perform rescue techniques including weighted/unweighted belay takeovers, counter-ascensions, pickoffs, and counter lowers.
+17: Be able to instruct mock belays, lead climbing, clipping, taking falls, and sound anchor building.
+21: Climbing site supervision to include: Ground anchors, belayer positions, backup belays, rope management, stick clipping, crag etiquette, and route finding/selection.
+22: Lead climbing at a 5.8 movement, clipping, lead belaying, assisted and manual braking device use.
+24: Discussion on bolt evaluation, and proper application of hard goods and soft goods.
+25: Anchor construction and cleaning techniques.
+26: Interfacing with the anchor.
+27: Belay takeovers and rescues.
+28: Assessment: See attached score card
+45: Anchors
+46: Quad, pre-equalized, self-equalizing (magic X), quick draws
+48: Lead belaying
+54: Back up belays, ground anchors, site supervision, stick clipping
+62: Carabiners, belay devices, quickdraws
+63: Rope, harness, slings, cord
+64: Bolt discussion
+65: Instructing mock belays, leads, and falls
+68: Anchor cleaning practice
+-- hits: 27
+
+===== _raw_pcia_spi.txt (bytes=14915, lines=207) =====
+HEAD: Single Pitch Instructor (SPI) ™ Course Pre-Requisites || • Currently at least age 18. || • Shows an adequate experience level to the course provider, illustrating that he/she is ready for || the course. Examples include regular climbing for 2 – 3 years, a high intensity of climbing in the || past few months, etc. || • Has lead climbing experience (highly recommended but not required).
+1: Single Pitch Instructor (SPI) ™ Course Pre-Requisites
+7: • Is able to comfortably set up base managed climbs, belay, rappel without guidance and
+8: demonstrates detailed familiarity with anchoring principles, natural anchors and artificial
+9: anchors (wedges, hexes, passive and active cams). These skills may be assessed at the start of
+12: • Is capable of comfortably climbing 5.8 terrain while on a top rope.
+13: SPI™ Course Length
+14: The Top Rope course (TRCI) is 30-hour course with pre-course study and lesson preparation required.
+15: The Top Managed course (TMCI) is an additional 10 hours that can be offered concurrently with a Top
+30: base of cliff with the appropriate anchor at the top of the cliff.
+32: • Models a top rope climb at the 5.8 standard illustrating confident, smooth, and controlled
+37: gear including various carabiners, belay tools, webbing and cordage materials and ropes.
+39: anchor cordage and webbing, harnesses, belay devices, carabiners, climbing shoes, belay tools
+44: • Demonstrates and discusses the appropriate use of the following hitches: Clove Hitch, Munter
+45: Hitch, Blocked Munter, Block Belay Plate, Prussik Hitch, Klemheist Hitch, Auto Block.
+47: • Demonstrates confident and competent belaying using a variety of belay methods including
+48: manual braking devices, assisted braking devices, and a Munter Hitch with both the right and
+52: • Demonstrates the use of various methods of slinging natural features with rope or webbing and
+54: • Articulates how to assess bolts and pitons.
+55: • Constructs an effective master point using more than one natural anchor point and the joining
+56: material of his/her choice. The master point must be within 12 inches of a location chosen by
+58: • Demonstrates the ability to efficiently build a variety of adequate anchors with artificial gear as
+59: well as a mix of natural and artificial gear. Time Limit: 10 minutes / anchor.
+60: • Demonstrates the set up and use of an instructor belayed rappel utilizing one or two ropes.
+61: • Demonstrates the set up and use of a releasable instructor belayed rappel utilizing one or two
+63: • Demonstrates the setup of a base managed climb with easier edge access, rappels down the
+65: rappelling. Time Limit: 15 minutes.
+66: • Demonstrates the setup of a base managed climb with difficult edge access and rappels down
+68: and rappelling. Time Limit: 15 minutes.
+69: • Demonstrates a variety of base managed student belays – anchored, unanchored, direct,
+72: • Demonstrates how to take a weighted and un-weighted indirect belay from a student belayer at
+74: • Demonstrates counter-ascending to assist a client and counter-rappelling to the ground with the
+76: • Demonstrates a variety of belay transitions.
+77: • Demonstrates multiple alternatives for protecting a belayer from both an upward pull and
+82: • Evaluates and problem-solve the need for back-up belays and the use of anchors.
+83: • Performs basic assistance and rescue skills such taking over a loaded belay, counter ascending,
+91: figure 8 follow-through, belaying and system checks.
+95: carabiners, belay tools, climbing grades, reading route topo's, webbing and cordage material
+98: bight, overhand on a bight, flat overhand, double fisherman's, BHK, clove hitch, Munter hitch,
+99: Klemheist, and auto block.
+100: Top Managed Climbing Instructor (TMCI)™ Curriculum
+102: mentioned above, review the following course components specific to top managed systems and the
+103: Top Managed Climbing Instructor Assessment.
+105: • Demonstrate confident and competent belaying using a variety of belay methods including
+106: manual braking devices (MBD’s), assisted locking devices (ABD’s), and a Munter Hitch with both
+107: right and left hand as break hand in a top managed setting.
+108: • Demonstrate the ability to efficiently build a variety of adequate anchors with artificial gear as
+109: well as a mix of natural and artificial gear. Time Limit: 10 minutes / anchor.
+110: • Demonstrate the set up and use of a student belayed rappel using one or two ropes.
+111: • Demonstrate weighted and unweighted transitions between belay methods.
+112: • Demonstrate an appropriately placed anchor master point and the setup of a top managed
+113: climb with an instructor belay. Time Limit: 15 minutes.
+114: • Demonstrate an appropriately placed anchor master point and the setup of a top managed
+115: climb with a student belay. Time Limit: 15 minutes.
+116: • Demonstrate the ability to supervise a top managed site with at least two climbs operating.
+122: least 3 meters with no more than 1 meter of system slack while instructor belaying.
+125: figure 8 follow-through, belaying and system checks.
+129: carabiners, belay tools, climbing grades, reading route topo's, webbing and cordage material
+132: bight, overhand on a bight, flat overhand, double fishermans, BHK, clove hitch, Munter hitch,
+133: Klemheist, and auto block.
+136: the curriculum will be awarded either a Top Rope Climbing Instructor Assistant (TRCI-A) certification or a
+137: Top Managed Climbing Instructor Assistant (TMCI-A) certification. Completing the 1-day TMCI module in
+141: SPI™ Assessment
+143: take the SPI Assessment. This is separate from the course and requires its own registration and fee. The
+144: assessment is an 8-12 hour (1-1.5 day) guided day with volunteer or mock clients. Assessment
+146: • Top Rope Climbing Instructor (TRCI, requires TRCI-A)
+147: • Top Managed Climbing Instructor (TMCI, requires TMCI-A)
+148: • Single Pitch Instructor (SPI, requires TMCI-A)
+149: -TRCI™ Certification Assessment Components
+150: Assessment candidates assessing for their TRCI will perform a day of guiding for volunteer or mock
+151: clients. Candidates will share responsibility to identify clients to participate in the assessment.
+152: Components of the assessment include, but are not limited to:
+157: • Construct at least 2 anchors, with at least 1 anchor containing artificial components
+158: • Perform an instructor lower to a pre-rigged rappel
+159: • Educational Lessons, including Harnesses, Figure 8, Belaying, System Checks, and Climbing
+161: • Construct and operate an Instructor Belayed Releasable Rappel
+162: • Manage a base with at least 2 systems, with proper use of ground anchors and back up belays
+163: -TMCI™ Certification Assessment Components
+164: In addition to the assessment components of the TRCI, the TMCI assessment includes the following:
+165: • Construct at least 2 top managed anchors, with at least one anchor containing artificial
+167: • Pre-rig rappel with a redirected rappel strand to lower onto the masterpoint
+169: • Belay clients from the top with both an ABD and MBD
+170: • Integrate clients into the belay and managed at least 2 client belayed systems with back up
+171: belays
+173: • Perform a weighted belay transfer directly on the anchor
+174: -SPI™ Certification Assessment Components
+175: In addition to the assessment components of the TRCI and TMCI, candidates for the SPI certification
+177: • Perform an appropriate lead belay lesson and gear removal lesson for clients
+178: • Appropriately position belayer and construct any necessary ground protection
+181: • Construct a top managed anchor and belay the Assessment Provider up from the base.
+182: • Lower the Assessment Provider to the ground
+183: • Clean the anchor and rappel back to the ground.
+184: SPI™ Assessment Challenges
+185: The SPCI assessment may be challenged. Experienced climbers who can provide evidence of formalized
+187: challenge the assessment and earn their TRCI, TMCI, or SPI. The requirements for assessment challenges
+189: • Previous completion of the AMGA or PCGI Single Pitch Instructor Course or greater than three
+191: sites should include diverse areas that include both natural and artificial anchors. Please note
+198: PCIA certifications expire 3 years after being awarded. Certification holders must attend an assessment
+201: three years after its current expiration date.
+203: the assessment date.
+-- hits: 99
+
+===== _raw_uiaa_mql_handbook.txt (bytes=30721, lines=551) =====
+HEAD: Mo || untain Qualification Labels 2016 Page 1 || INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION || UNION INTERNATIONALE DES ASSOCIATIONS D’ALPINISME || UIAA MOUNTAIN QUALIFICATION LABELS || User’s Guide
+3: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+30: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+53: Federations, in order to achieve or exceed a training qualification level recognized
+55: 2. Support especially UIAA Member Federations who do not have the means to
+60: federations;
+66: 1 Including IFMGA members (The IFMGA is an Associate Member Federation)
+68: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+78: demonstrate their training and assessment schemes have been independently evaluated and
+83: voluntary capacity with other members of their federation. However, Member Associations
+108: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+119: assessment course.
+149: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+154: ü Member Association representation of Federation
+163: ü Assessment procedures
+168: training and assessment scheme for leaders and/or instructors that has been validated by
+171: indication that the training and assessment scheme meets the relevant technical standards
+172: for the activity bearing in mind the needs of the federation and the environment and facilities
+174: The designation is also an indication that the Federation’s scheme is in accordance with
+184: are any special considerations or limitations that might apply.
+195: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+215: rock steps and patches of snow or ice. This label is not designed for use in situations that
+219: 1.2 The candidate should not be less than 18 years old at the time of assessment.
+237: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+265: Avalanche label. This label is not designed for use in situations that require the techniques
+269: 2.2 The candidate should not be less than 18 years old at the time of assessment.
+280: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+310: 3. Sport Climbing (fixed equipment: gym, single pitch or multi-pitch)
+311: A sport climb is defined as being fully equipped with bolts for protection and belay anchors.
+315: 3.1 The scheme must define if it is limited to single pitch climbs, multi pitch climbs and/or
+317: 3.2 The candidate should not be less than 18 years old at the time of assessment.
+323: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+334: g) Rope management, knots, quick draws, belays and belaying
+335: h) Abseiling
+342: a) Climbing equipment (e.g. footwear, belay devices and descenders, helmets, harness,
+343: ropes, slings, karabiners, etc.)
+346: d) Types of bolts and anchors
+363: 4.1 The scheme must define if it is for single pitch or multi pitch climbs.
+364: 4.2 The candidate should not be less than 18 years old at the time of assessment.
+367: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+376: b) Select and place protection equipment including multi-point anchors
+377: c) Rope management, knots, running belays, and belaying
+385: k) Abseiling
+392: a) Climbing equipment (e.g. footwear, belay devices and descenders, helmets, harness,
+393: ropes, slings, karabiners, protection equipment, etc.)
+395: c) Types of anchors (chocks, camming devices, bolts, etc.)
+409: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+417: 6.2 The candidate should not be less than 18 years old at the time of assessment.
+423: 6.4 Pre- assessment requirements
+424: • Personal: 15+ canyons, 5 including abseiling. 3 different rock types 2 different
+449: h. Basic rope work: types of rope, rappel, rappel pulley technique, rappel + client, 2
+450: ropes, guided rappel, handrail, knots.
+454: j. Emergency procedures: situation analysis, evacuation issues, the escape.
+456: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+470: ü Rappel protocol
+472: ü Anchor area protocols
+475: c. Nutrition and hydration
+488: 6.2 The candidate should not be less than 18 years old at the time of assessment.
+497: b) Select and place protection equipment including multi-point anchors
+498: c) Rope management, knots, running belays, and belaying
+500: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+508: j) Abseiling
+515: a) Climbing equipment (e.g. ice tools, crampons, footwear, clothing, ice screws, belay
+516: devices and descenders, helmets, harness, ropes, slings, karabiners, protection
+546: INTERNATIONAL CLIMBING AND MOUNTAINEERING FEDERATION
+-- hits: 64
+
+===== _raw_uiaa_mql_page.txt (bytes=9230, lines=200) =====
+HEAD: MQL - UIAA || Listen to the UIAA podcast: Mountain Voices || Newsroom || Calendar || About About the UIAA || History
+24: UIAA Declaration
+53: Rock Anchors
+62: MPA Assessment Team
+94: Rock Anchors
+103: MPA Assessment Team
+137: UIAA Declaration
+153: Mountain Qualification Labels were developed by the UIAA in 1993 in response to requests from member federations for internationally recognised standards and good practice guidance for instructor training programmes.
+165: For gym, single pitch or multi-pitch routes fully equipped with bolts for protection and belay anchors.
+174: Descent of canyons using a variety of techniques including walking, scrambling, climbing, jumping, abseiling and swimming.
+178: Member federations normally apply for this label only after accreditation with one of the other activity labels.
+181: Must be used in conjunction with the Avalanche requirements. Typical course length: TBC.
+182: For full details on each qualification, including prerequisites, assessment criteria, and maintenance requirements please refer to the MQL Handbook. Please note that this version is currently being revised with an update planned by October 2026.
+188: The Training Commission develops and periodically reviews international minimum standards for each MQL discipline — covering curriculum requirements, instructor competencies, assessment methods, and programme structure. Standards are updated as disciplines evolve, as new techniques or systems emerge, and in response to broader developments in climbing and mountaineering practice. The goal is to minimise accidents and maximise safety and sustainability in the mountains.
+190: A member federation wishing to have its instructor training programme accredited submits an MQL application through the UIAA database. To be eligible, the federation must have been actively training instructors for at least 24 months and have a reviewable curriculum, a succession policy, and upcoming scheduled training activities. A registration fee applies — see the MQL Service Price List for current fees.
+192: As a rule, Induction consists of documentary review only. The Commission President appoints an internal working group to assess whether the submitted programme documentation is sufficient to proceed to Inspection. The Commission may request clarifications, corrections, or additional materials. Where a member federation needs preparatory support, the Training Commission can suggest experienced Mentors — independent professionals who support federations in developing their programmes. Mentoring is arranged directly between the federation and the mentor, outside the UIAA.
+199: Year 4 — Administrative Revalidation: The member federation submits updated programme documentation for desk review. The Training Commission votes on renewal. No on-site visit is required unless significant changes have occurred.
+-- hits: 16
+
+===== _raw_uiaa_training_commission.txt (bytes=8305, lines=264) =====
+HEAD: Training - UIAA || Listen to the UIAA podcast: Mountain Voices || Newsroom || Calendar || About About the UIAA || History
+24: UIAA Declaration
+53: Rock Anchors
+62: MPA Assessment Team
+94: Rock Anchors
+103: MPA Assessment Team
+137: UIAA Declaration
+153: The UIAA Training Commission became an independent Commission in 2022. Its principal work is the Mountain Qualification Label (MQL) programme — the UIAA’s internationally recognised framework for evaluating and accrediting instructor training programmes offered by Member Federations across climbing and mountaineering disciplines.
+155: Following a period of restructuring throughout 2025 and early 2026, the Training Commission formally restarted its operations under a new structure in June 2026, following the Management Board’s decision (spring meeting in Bergamo, May 2026) to release the commission to operate independently. The Commission is now open to receive applications and enquiries from member federations.
+159: It administers the MQL programme — including application, documentary review, on-site inspection, accreditation, and revalidation of Member Federation training programmes; and
+160: It provides subject matter expertise and guidance on training best practice to UIAA member federations.
+172: Conducting and overseeing on-site inspections of member federation training programmes by qualified external Inspectors
+173: Supporting member federations in preparing their programmes for accreditation, including referral to experienced Mentors where appropriate
+174: Collaboration with other UIAA Commissions including the Safety, Medical, and Mountain Protection Commissions — and with relevant external organisations, to advance the quality and safety of climbing and mountaineering training globally
+215: UIAA and Petzl Foundation release new Canyoning Handbook
+217: Registration open for third UIAA Mountain Safety Symposium
+237: Member Federations
+255: © 2026 International Climbing and Mountaineering Federation (UIAA)
+-- hits: 17

@@ -1,0 +1,335 @@
+SOURCE_URL: https://www.ffme.fr/escalade/formation-escalade/formation-professionnelle/les-autres-formations-professionnelles/
+FINAL_URL: https://www.ffme.fr/escalade/formation-escalade/formation-professionnelle/les-autres-formations-professionnelles/
+HTTP_STATUS: 200
+FETCHED: 2026-10-14
+=====
+Les autres formations professionnelles - FFME
+Escalade
+Ski-alpinisme
+Montagne/canyon
+Loisir et stages
+FFME
+Emploi / Formation
+Partenaires
+Médias
+Mes Espaces
+Menu
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation compétitions escalade
+Equipe de France d’escalade
+Roc aventure programme
+Sites naturels
+Sites naturels d’escalade
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+Assistance à Maîtrise d’Ouvrage
+P’tits grimpeurs
+Stages
+Fiches techniques
+Ski-alpinisme
+Montagne / Canyon
+Loisir et stages
+FFME
+Fédération
+Présentation
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Santé
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Contact
+Formation
+Organisation
+Présentation de l’organisme de formation de la FFME
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires emploi
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Partenaires
+Médias
+FFME.SHOP
+Le Centre de Formation par Apprentissage (CFA)
+Présentation
+Se développer
+Compétitions et haut niveau
+Escalade
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Ski-Alpinisme
+Accueil
+Présentation
+Compétition
+Calendrier national
+Résultats
+Coupe de France
+Organiser
+Officiels
+Les équipes jeunes
+Textes et règlements
+Equipe de France
+Stages
+Fiches techniques
+Montagne/Canyon
+Accueil
+Alpinisme
+Equipes nationales
+Expéditions
+Stages
+Fiches techniques
+Canyon
+Pratiquer
+Canyon attitude
+CCI
+Stages
+Sites de pratique
+Fiches techniques et normes
+La Commission nationale canyonisme
+Randonnée montagne
+Raquette à neige
+Ski de randonnée
+FFME
+La fédération
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Fiches médicales
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations / Prestation de service
+FFME.SHOP
+Mes Espaces
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Formation
+Organisation
+Présentation de l’organisme de formation
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Médias
+Presse
+Chiffres clefs
+Photos
+Loisir et stages
+Présentation
+Promouvoir les activités
+Agenda loisir
+Stages montagne et escalade
+Les autres formations professionnelles
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Se licencier
+FFME.SHOP Pratiquer
+Les autres formations professionnelles
+La filière professionnelle escalade
+Le CS « Activités d’escalade »
+Le certificat de spécialisation des activités escalade (CSAE) créé en 2006, complète la formation des titulaires des Brevets Professionnels JEPS « activités pour tous », « activités nautiques » et « activités gymniques de la force et de la forme ». Il permet d’encadrer l’escalade sur SAE et site ou secteur de découverte. L’arrêté du 29 décembre 2011 actualise cette certification et tout particulièrement les équivalences reconnues pour les brevets fédéraux.
+Le titulaire d’un BP JEPS (brevet professionnel de la Jeunesse, de l’Education Populaire et du Sport) peut compléter sa formation par une spécialisation en escalade.
+Cette formation n’est pas proposée par la FFME . Pour trouver des sessions, rapprochez-vous des CREPS ou des organismes de formation privés.
+Présentation
+Le BP JEPS est un animateur polyvalent. Ceci lui permet de répondre à des besoins diversifiés (pluri activité en collectivité, bases de pleine nature, centre de vacances, milieu scolaire). Cette polyvalence est gage d’une meilleure employabilité. Avec une spécialisation en escalade, il peut encadrer cette activité en animation et initiation.
+Pour de jeunes grimpeurs rêvant d’encadrer en escalade, le CS AE constitue une étape intéressante car il permet de se forger une expérience, dans le cadre d’un brevet présentant une bonne employabilité.
+Ils pourront poursuivre leur formation vers les diplômes d’état (diplômes de niveau BTS), le DE escalade orienté vers l’encadrement d’une pratique sportive et le DE en milieux naturels orienté vers l’encadrement en grandes voies et terrain d’aventure…
+Les conditions d'exercice
+Le titulaire du certificat de spécialisation « activités d’escalade » du BPJEPS :
+réalise de manière autonome des prestations de découverte, d’initiation et d’animation dans les disciplines de l’escalade auprès de tout public hors technique de relais en paroi ;
+conduit des cycles d’initiation et d’apprentissage en escalade en garantissant aux pratiquants les conditions optimales de sécurité ;
+participe à la gestion et à la maintenance des équipements et du matériel spécifique aux activités d’escalade.
+Il peut être amené à :
+exercer son activité comme intervenant en hauteur de PAH (parcours acrobatiques en hauteur) ;
+prendre en compte les spécificités des publics (notamment les personnes en situation de handicap), les aménagements qui leur sont nécessaires, les réglementations, les contrôles, et les relations propres à ce type de public.
+Les sites de pratiques sur lesquels il exerce son activité sont :
+les structures artificielles d’escalade (SAE) ;
+les sites naturels d’escalade de blocs ;
+les sites d’escalade sportifs limités au « secteur découverte 1 » d’une longueur de corde et d’un maximum de 35 mètres de hauteur en partant du sol ;
+les parcours aménagés dont les parcours acrobatiques en hauteur, à l’exclusion de la via ferrata.
+Les conditions d'accès à la formation
+Un certificat de spécialisation est obligatoirement rattaché à un BP JEPS, il n’a pas d’existence propre. Il est nécessaire d’être engagé dans une formation BP JEPS ou être titulaire d’un BP JEPS spécialités activités physiques pour tous (ou BEESAPT équivalent) ou activités nautiques ou activités gymniques de la forme et de la force.
+L’animateur des Activités Escalade doit aussi être un pratiquant confirmé des activités d’escalade (bloc, pan, voie sur SAE et site sportif).
+Son recrutement se fait donc avec un niveau d’expérience attesté par :
+un niveau de pratique : 5a en bloc et 6a » à vue » en voie (sur SAE ou SNE)
+la vérification de compétences en matière de manipulation de matériel et de techniques de sécurité (niveau équivalent au passeport bleu de la FFME).
+Dispenses et équivalences du test de sélection
+Sont dispensés du test de sélection les titulaires
+le passeport bleu ou niveau supérieur délivré par la Fédération française de la montagne et de l’escalade (FFME)
+le brevet d’initiateur SAE ou supérieur délivré par la FFME à jour de sa formation continue
+le brevet d’aptitude professionnelle d’assistant animateur technicien (BAPAAT) support technique » escalade «
+Certains brevets de fédéraux d’autres fédération (FFCAM, UFOLEP, FSGT) sont reconnus en équivalence, pour en savoir plus consulter l’annexe IV de l’arrété du 6 mai 2006.
+Équivalences obtenues avec les brevets délivrés par la fédération
+Les titulaires d’un des diplômes fédéraux ou d’une des qualifications suivants, obtiennent l’équivalence des UC du certificat de spécialisation » activités d’escalade » :
+Pour l’UC 1 » techniques de progression et de sécurité » :
+le brevet » initiateur escalade » délivré par la FFME à jour de sa formation continue,
+Pour l’UC 2 » encadrement en sécurité » :
+le brevet » moniteur escalade sportive » délivré par la FFMEà jour de sa formation continue,
+Il n’y a plus d’équivalence possible pour l’UC 3 » matériels et équipements.
+Certains brevets de fédéraux d’autres fédération (FFCAM, UFOLEP, FSGT) sont reconnus en équivalence, pour en savoir plus consulter l’annexe V de l’arrété du 6 mai 2006.
+Texte réglementaire
+Arrêté du 2 mai 2006 modifié et ses annexes
+Le DEJEPS Escalade en milieux naturels
+Le Diplôme d’État de la Jeunesse, de l’Education Populaire et du Sport (DE JEPS) mention « escalade en milieux naturel » reconnait à son titulaire les compétences pour encadrer dans le domaine de l’escalade sur tous sites naturels et via ferrata situés à une altitude inférieure à mille cinq cents mètres et sur structures artificielles.
+Ce diplôme s’adresse aux grimpeurs ayant une grande expérience d’escalade en grandes voies et terrains d’aventures.
+Cette formation n’est pas proposée par la FFME.
+Pour trouver les prochaines dates et lieux de formation, renseignez-vous auprès des CREPS d’Aix-en-Provence, de Montpellier et de Vallon Pont d’Arc.
+Arrêté du 31 janvier 2012 portant création de la mention « escalade en milieux naturels »du DEJEPS
+Obtenir le DEJEPS mention escalade en milieux naturels pour les titulaires d’un diplôme détat
+Et aussi …
+CQP AESA
+DEJEPS escalade
+DESJEPS Escalade
+VAE
+Fiches
+Page
+sécurité
+Fiches
+techniques
+Fiches
+santé
+Actus
+13/10/2026
+Commissions disciplinaires
+Une journée d’échanges autour des enjeux disciplinaires et déontologiques à la FFME.
+08/10/2026
+Bourse SNE
+Bourse SNE 2026 – Candidature jusqu’au 10 novembre 2026
+08/10/2026
+Prévention contre les violences
+La FFME se mobilise pour la prévention et la lutte contre les violences
+08/10/2026
+Accompagnement Dirigeantes FFME & le Club des 300
+05/10/2026
+Coupe d'Europe de vitesse jeunes et sénior
+Festival français à Leipzig ce week-end !
+Voir + d'actus
+Grande voix
+Réseaux sociaux
+Vidéos
+Voir + de vidéos
+www.ffme.fr est un site de la fédération française de la montagne et de l'escalade
+© 2019 - FFME 2019 - reproduction interdite - Mentions légales - Crédits - Politique de confidentialité - Nous contacter

@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500" font-family="Noto Sans SC, Microsoft YaHei, sans-serif">
+  <rect width="1200" height="1500" fill="#0b0d10"/>
+
+  <!-- 标题 -->
+  <text x="70" y="88" fill="#e8e8e4" font-size="44" font-weight="700">H 型锁（HMS）为什么是保护器的首选</text>
+  <text x="70" y="132" fill="#8c9294" font-size="22">UIAA 121 / EN 12275 Type H · 同一种锁，三个方向三种强度</text>
+  <line x1="70" y1="156" x2="1130" y2="156" stroke="#26282e" stroke-width="2"/>
+
+  <!-- ========== 图 A：形与力 ========== -->
+  <g transform="translate(70,190)">
+    <text x="0" y="0" fill="#ffc72c" font-size="26" font-weight="700">一、载荷方向决定强度</text>
+    <text x="0" y="34" fill="#c8cdca" font-size="19">锁背整根受力最结实；受力一旦跑到锁门那侧，强度掉到三分之一。</text>
+
+    <!-- 锁：梨形 -->
+    <g transform="translate(60,70)">
+      <!-- 锁身：梨形（窄上宽下） -->
+      <path d="M120,10 C60,14 22,58 26,120 C30,190 78,300 150,352 C222,300 270,190 274,120 C278,58 240,14 180,10 C160,8 140,8 120,10 Z"
+            fill="none" stroke="#3a3d44" stroke-width="26" stroke-linejoin="round"/>
+      <path d="M120,10 C60,14 22,58 26,120 C30,190 78,300 150,352 C222,300 270,190 274,120 C278,58 240,14 180,10 C160,8 140,8 120,10 Z"
+            fill="none" stroke="#8b9199" stroke-width="16" stroke-linejoin="round"/>
+      <!-- 锁门 -->
+      <line x1="150" y1="352" x2="150" y2="18" stroke="#b8bec6" stroke-width="14" stroke-linecap="round"/>
+      <line x1="150" y1="352" x2="150" y2="18" stroke="#4a4f57" stroke-width="4" stroke-linecap="round"/>
+      <!-- 丝扣段 -->
+      <rect x="136" y="262" width="28" height="58" rx="6" fill="#c9ced6" stroke="#4a4f57" stroke-width="2"/>
+      <line x1="136" y1="276" x2="164" y2="276" stroke="#4a4f57" stroke-width="2"/>
+      <line x1="136" y1="290" x2="164" y2="290" stroke="#4a4f57" stroke-width="2"/>
+      <line x1="136" y1="304" x2="164" y2="304" stroke="#4a4f57" stroke-width="2"/>
+
+      <!-- 主轴箭头 -->
+      <line x1="150" y1="392" x2="150" y2="452" stroke="#ffc72c" stroke-width="7"/>
+      <polygon points="150,466 138,444 162,444" fill="#ffc72c"/>
+      <line x1="150" y1="-22" x2="150" y2="-82" stroke="#ffc72c" stroke-width="7"/>
+      <polygon points="150,-96 138,-74 162,-74" fill="#ffc72c"/>
+      <text x="178" y="440" fill="#ffc72c" font-size="24" font-weight="700">主轴 20 kN</text>
+      <text x="178" y="472" fill="#8c9294" font-size="18">锁背 + 锁门一起扛，最结实</text>
+
+      <!-- 次轴箭头（横向） -->
+      <line x1="-36" y1="180" x2="-96" y2="180" stroke="#5ad1a0" stroke-width="7"/>
+      <polygon points="-110,180 -88,168 -88,192" fill="#5ad1a0"/>
+      <line x1="336" y1="180" x2="396" y2="180" stroke="#5ad1a0" stroke-width="7"/>
+      <polygon points="410,180 388,168 388,192" fill="#5ad1a0"/>
+      <text x="-40" y="146" fill="#5ad1a0" font-size="24" font-weight="700">次轴 7 kN</text>
+      <text x="-40" y="220" fill="#8c9294" font-size="18">横着拉，只剩三分之一</text>
+
+      <!-- 锁门打开标注 -->
+      <text x="176" y="120" fill="#ff6b5a" font-size="20" font-weight="700">锁门打开</text>
+      <text x="176" y="148" fill="#ff6b5a" font-size="20" font-weight="700">7 kN → 门开只剩 6 kN</text>
+      <line x1="172" y1="132" x2="160" y2="190" stroke="#ff6b5a" stroke-width="2" stroke-dasharray="6 5"/>
+    </g>
+  </g>
+
+  <!-- ========== 图 B：为什么梨形 ========== -->
+  <g transform="translate(700,190)">
+    <text x="0" y="0" fill="#ffc72c" font-size="26" font-weight="700">二、为什么是梨形</text>
+    <text x="0" y="34" fill="#c8cdca" font-size="19">上面窄、下面宽 + 圆底大篮。</text>
+
+    <g transform="translate(40,64)">
+      <!-- 窄口：小锁/绳 -->
+      <circle cx="120" cy="26" r="20" fill="none" stroke="#5ad1a0" stroke-width="6"/>
+      <text x="160" y="34" fill="#5ad1a0" font-size="19">上窄：挂绳/设备，不会左右串</text>
+
+      <!-- 宽篮 -->
+      <path d="M60,90 C40,130 40,210 90,262 C140,300 200,262 200,190 C200,140 170,100 150,92"
+            fill="none" stroke="#ffc72c" stroke-width="7" stroke-linejoin="round" stroke-dasharray="0"/>
+      <text x="216" y="210" fill="#ffc72c" font-size="19">下宽：大篮</text>
+      <text x="216" y="238" fill="#8c9294" font-size="18">绳能顺畅滑过</text>
+
+      <!-- 三点受力 -->
+      <circle cx="120" cy="26" r="7" fill="#ff6b5a"/>
+      <circle cx="62" cy="180" r="7" fill="#ff6b5a"/>
+      <circle cx="170" cy="270" r="7" fill="#ff6b5a"/>
+      <text x="-4" y="330" fill="#c8cdca" font-size="19">三个受力点尽量分开 →</text>
+      <text x="-4" y="358" fill="#c8cdca" font-size="19">力才不会全挤在锁门上</text>
+    </g>
+  </g>
+
+  <!-- ========== 图 C：三种状态 ========== -->
+  <g transform="translate(70,1000)">
+    <text x="0" y="0" fill="#ffc72c" font-size="26" font-weight="700">三、同一个梨形锁，三种受力状态</text>
+
+    <!-- 状态 1 正确 -->
+    <g transform="translate(0,40)">
+      <rect x="0" y="0" width="330" height="250" rx="14" fill="#15181e" stroke="#26282e"/>
+      <text x="22" y="38" fill="#5ad1a0" font-size="22" font-weight="700">① 正确：大篮朝下</text>
+      <g transform="translate(60,60)">
+        <path d="M105,10 C70,14 55,50 58,95 C62,140 85,180 105,190 C125,180 148,140 152,95 C155,50 140,14 105,10 Z"
+              fill="none" stroke="#8b9199" stroke-width="13"/>
+        <line x1="105" y1="190" x2="105" y2="12" stroke="#b8bec6" stroke-width="9"/>
+        <line x1="105" y1="150" x2="105" y2="192" stroke="#ffc72c" stroke-width="6"/>
+        <polygon points="105,204 95,188 115,188" fill="#ffc72c"/>
+      </g>
+      <text x="200" y="120" fill="#c8cdca" font-size="18">受力点在宽篮，</text>
+      <text x="200" y="148" fill="#c8cdca" font-size="18">沿锁背走</text>
+      <text x="200" y="176" fill="#5ad1a0" font-size="18">→ 主方向</text>
+    </g>
+
+    <!-- 状态 2 颠倒 -->
+    <g transform="translate(350,40)">
+      <rect x="0" y="0" width="330" height="250" rx="14" fill="#15181e" stroke="#26282e"/>
+      <text x="22" y="38" fill="#ff6b5a" font-size="22" font-weight="700">② 颠倒：窄头朝下</text>
+      <g transform="translate(60,60)">
+        <path d="M105,10 C70,14 55,50 58,95 C62,140 85,180 105,190 C125,180 148,140 152,95 C155,50 140,14 105,10 Z"
+              fill="none" stroke="#8b9199" stroke-width="13"/>
+        <line x1="105" y1="190" x2="105" y2="12" stroke="#b8bec6" stroke-width="9"/>
+        <line x1="60" y1="30" x2="30" y2="30" stroke="#ff6b5a" stroke-width="6"/>
+        <polygon points="16,30 38,20 38,40" fill="#ff6b5a"/>
+        <line x1="150" y1="30" x2="180" y2="30" stroke="#ff6b5a" stroke-width="6"/>
+        <polygon points="194,30 172,20 172,40" fill="#ff6b5a"/>
+      </g>
+      <text x="200" y="120" fill="#c8cdca" font-size="18">窄头卡住设备，</text>
+      <text x="200" y="148" fill="#c8cdca" font-size="18">力挤到锁门上</text>
+      <text x="200" y="176" fill="#ff6b5a" font-size="18">→ 横向受力</text>
+    </g>
+
+    <!-- 状态 3 横载 -->
+    <g transform="translate(700,40)">
+      <rect x="0" y="0" width="330" height="250" rx="14" fill="#15181e" stroke="#26282e"/>
+      <text x="22" y="38" fill="#ff6b5a" font-size="22" font-weight="700">③ 横载：锁横过来</text>
+      <g transform="translate(60,70)">
+        <path d="M10,90 C14,55 50,40 95,43 C140,47 180,70 190,90 C180,110 140,133 95,137 C50,140 14,125 10,90 Z"
+              fill="none" stroke="#8b9199" stroke-width="13"/>
+        <line x1="10" y1="90" x2="190" y2="90" stroke="#b8bec6" stroke-width="9"/>
+        <line x1="-14" y1="90" x2="-44" y2="90" stroke="#ff6b5a" stroke-width="6"/>
+        <polygon points="-58,90 -36,80 -36,100" fill="#ff6b5a"/>
+        <line x1="214" y1="90" x2="244" y2="90" stroke="#ff6b5a" stroke-width="6"/>
+        <polygon points="258,90 236,80 236,100" fill="#ff6b5a"/>
+      </g>
+      <text x="200" y="120" fill="#c8cdca" font-size="18">最常见的事故形态</text>
+      <text x="200" y="148" fill="#c8cdca" font-size="18">锁门被拉、锁背空着</text>
+      <text x="200" y="176" fill="#ff6b5a" font-size="18">→ 只剩 7 kN</text>
+    </g>
+  </g>
+
+  <!-- ========== 底部数字 ========== -->
+  <g transform="translate(70,1330)">
+    <line x1="0" y1="0" x2="1060" y2="0" stroke="#26282e" stroke-width="2"/>
+    <text x="0" y="42" fill="#8c9294" font-size="19">UIAA 121 规定的最低头开强度</text>
+
+    <text x="0" y="86" fill="#ffc72c" font-size="26" font-weight="700">主轴</text>
+    <text x="0" y="128" fill="#e8e8e4" font-size="40" font-weight="700">20 kN</text>
+    <text x="0" y="156" fill="#8c9294" font-size="16">B / T / H 型统一 20 kN</text>
+
+    <text x="270" y="86" fill="#5ad1a0" font-size="26" font-weight="700">次轴</text>
+    <text x="270" y="128" fill="#e8e8e4" font-size="40" font-weight="700">7 kN</text>
+    <text x="270" y="156" fill="#8c9294" font-size="16">B / H / K / X / T 全部 7 kN</text>
+
+    <text x="540" y="86" fill="#ff6b5a" font-size="26" font-weight="700">门开</text>
+    <text x="540" y="128" fill="#e8e8e4" font-size="40" font-weight="700">6 kN</text>
+    <text x="540" y="156" fill="#8c9294" font-size="16">H 型 6 kN（B/T 型 7 kN）</text>
+
+    <text x="810" y="86" fill="#c8cdca" font-size="26" font-weight="700">锁自动锁死</text>
+    <text x="810" y="124" fill="#8c9294" font-size="17">10 N 压 60 秒后仍能锁</text>
+    <text x="810" y="150" fill="#8c9294" font-size="17">1.5 kN 压 60 秒后仍能锁</text>
+  </g>
+
+  <text x="70" y="1470" fill="#5b616a" font-size="16">来源：UIAA 121 / EN 12275：2013 官方图示（theuiaa.org）· 骄峰 · 2026-11-17</text>
+</svg>

@@ -1,0 +1,74 @@
+﻿À quoi correspond la force de choc d'une corde ?
+Performance et information produits
+Avertissement
+Avertissement
+Lisez attentivement les notices techniques des produits utilisés dans ce conseil avant de le consulter. Vous devez avoir compris les informations de la notice technique pour pouvoir comprendre ce complément d’informations.
+Maîtriser ces techniques nécessite une formation et un entraînement spécifique. Validez avec un professionnel votre capacité à refaire la manipulation, seul, en toute sécurité, avant de la reproduire en autonomie.
+Nous donnons des exemples de techniques liées à votre activité. Il peut en exister d’autres que nous ne décrivons pas ici.
+La force de choc d’une corde est l’effort transmis par la corde à une masse sur le test de norme. On mesure l’effort sur la masse qui chute, côté grimpeur. Cette force de choc n’est pas représentative des efforts réellement rencontrés sur une chute en escalade. Le test dynamique de la norme est un test extrême, car il simule sur une chute facteur 1,77 avec une masse métallique, la corde étant attachée sur un point fixe.
+Dans la pratique, de nombreux facteurs sont susceptibles de limiter ces efforts : l’absorption d’une partie de l’énergie à travers le corps du grimpeur et de l’assureur, le glissement de la corde dans l’appareil d’assurage, le déplacement du corps de l’assureur, la déformation du harnais...
+Type de corde
+Masse d’essai
+Force de choc max.
+Nombre de chutes
+Corde à simple
+80 kg
+12 kN
+Corde jumelée (sur 2 brins)
+80 kg
+12 kN
+12
+Corde à double (sur 1 brin)
+55 kg
+8 kN
+Type de corde
+Masse d’essai
+Force de choc max.
+Nombre de chutes
+Corde à simple
+80 kg
+12 kN
+Corde jumelée (sur 2 brins)
+80 kg
+12 kN
+12
+Corde à double (sur 1 brin)
+55 kg
+8 kN
+Explication du tableau
+La corde à simple sur un seul brin doit résister à 5 chutes successives. La force de choc lors du premier essai ne doit pas dépasser 12 kN.
+Conseils techniques - Escalade en salle et en falaise
+Quand remplacer sa corde ?
+Quand remplacer sa corde ?
+Force de choc - normes
+Force de choc - normes
+Comment retirer les aimants des boucles aimantées de la jugulaire de votre casque ?
+Comment retirer les aimants des boucles aimantées de la jugulaire de votre casque ?
+Comportement des cordes neuves
+Comportement des cordes neuves
+Longueur de ma corde neuve et milieu de corde
+Longueur de ma corde neuve et milieu de corde
+En cours de consultation
+À quoi correspond la force de choc d'une corde ?
+À quoi correspond la force de choc d'une corde ?
+Comparaison chutes avec masse rigide/humain
+Comparaison chutes avec masse rigide/humain
+Efforts en jeu lors d'une chute
+Efforts en jeu lors d'une chute
+Comment a été déterminée la force de choc max. à 12kN ?
+Comment a été déterminée la force de choc max. à 12kN ?
+Vidéo - Comment nettoyer et entretenir mon NEOX
+Vidéo - Comment nettoyer et entretenir mon NEOX
+STRING, montage et précautions
+STRING, montage et précautions
+Élongation
+Élongation
+Auto-assurage non autorisé avec GRIGRI, GRIGRI + et NEOX
+Auto-assurage non autorisé avec GRIGRI, GRIGRI + et NEOX
+Influence de l'appareil d'assurage
+Influence de l'appareil d'assurage
+Utilisation des poulies avec des cordes ou cordelettes de petit diamètre
+Utilisation des poulies avec des cordes ou cordelettes de petit diamètre
+Diapositive précédente
+Diapositive suivante
+<div class="carousel-wrapper" data-ga4-list-id="pdp-products-recos" data-ga4-list-name="

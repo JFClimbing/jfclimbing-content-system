@@ -1,0 +1,130 @@
+KNOTS BY ACTIVITY
+All Knots   
+Arborist
+Boating
+Climbing
+Decorative
+Fishing
+Horse & Farm
+Household
+Neckties
+Rope Care
+Scouting
+Search & Rescue
+Surgical
+KNOTS BY TYPE
+All Knots   
+Basic
+Bends
+End Loops
+Hitches
+Mats
+Mid Loops
+Quick Release
+Slide & Grip
+Splicing
+Stoppers
+TECHNICAL
+Safety
+Terminology
+Rope Properties
+Rope Materials
+Which Rope?
+References
+OUR APPS
+Prusik Knot
+Symmetrical 3-turn slide and grip (friction) knot.
+				
+  8 
+	
+	
+	
+	
+
+To Step use Arrow Keys (). Set Speed using 1 – 5.
+
+Use a piece of cord formed into a loop. Pass the knot around the rope three times inside the loop. Make sure the turns lie neatly beside each other and pull the knot tight.
+PRUSIK KNOT DETAILS
+
+FOUND IN: ARBORIST, CLIMBING, HITCHES, SEARCH & RESCUE, SLIDE & GRIP
+
+ALSO KNOWN AS: Triple Sliding Hitch
+
+History: The Prusik Knot was developed in 1931 by Dr.Karl Prusik (sometime president of the Austrian Mountaineering Club and often misspelled “Prussik”.) It appears to be identical in structure to a knot described by Ashley for hoisting a spar. (ABOK # 1763, p 300), but Ashley did not name this knot and did not describe the slide and grip feature. The knot requires a “Prusik Loop”.
+
+Making Prusik Loops: Prusik loops may be constructed by joining together the two ends of an accessory cord (5 or 6 mm) using a Double Fisherman’s Bend (or a Triple Fisherman’s Bend).
+
+Uses: The principal use of a Prusik Knot is allowing a rope to be climbed – ascending or “Prusiking“. Two Prusik loops are alternately slid up the static rope: a long Prusik loop reaches the climber’s foot – to allow leg power for ascending, and a second short Prusik loop is attached to the harness – to allow sitting. In rescue work, if a climber has to be pulled up, a Prusik loop can hold a pulley block purchase system on a climbing rope.
+
+Choosing a length: Many factors govern the length of rope used to make a Prusik Loop; what it will be used for; the number of wraps that will used in the Prusik Knot; the diameters of the ropes; and, the height of the user. As a rough guide, the lengths of cord used to make a pair of loops will likely start in the range: 5 ft (1.5 meters) for the shorter one and 6 ft (1.83 meters) for the longer one.
+
+Other Slide and Grip Knots: Because the Prusik Knot is a symmetrical slide and grip knot, it is useful if a load might need to be applied in either direction. Other knots below are useful when the strain is applied only in one direction.
+
+The Schwabisch Knot
+
+Asymmetrical Prusik (Schwabisch): Prusik knots may also be tied with different numbers of turns above and below where the ropes exit. Climbers should experiment near the ground to determine how many wraps suit them and their choice of ropes.
+
+The Klemheist
+
+The Klemheist (Machard) is somewhat similar to the Prusik. Wind the loop around the climbing rope three times and then pass one end of the loop through the other. Warning: Gripping the turns allows the Klemheist to slip: doing this when loaded may be dangerous and will generate heat.
+
+
+
+The Bachmann Knot
+
+The Bachmann incorporates a carabiner in the turns. Warning: The risk here is that gripping and applying load to the carabiner tends to loosen the turns and may result in rapid slipping and, again if loaded, will generate heat.
+
+
+
+The Valdotain-Tresse
+
+The Valdotain Tresse starts with several turns at the top followed by a lacing or braid below (tresse is French for ‘braid’).
+
+
+
+Valdotain-Tresse XT
+
+There are several variations depending on the number of turns at the top and the number of lacing turns.
+
+The Valdotain Tresse XT is similar to the Valdotain Tresse but after the turns at the top, the two ends cross over each other (“X”) to reverse direction.
+
+ 
+
+
+
+VIDEO
+SUBSCRIBE TO OUR CHANNEL
+Climbing Knots
+Slide & Grip Knots
+MOST POPULAR KNOTS
+EXPLORE
+Home
+Grog’s Blog
+References
+Acknowledgements
+Press Reviews
+Testimonials
+FAQ
+Grog Story
+VISIT
+Animated Napkins
+Unicode Table
+Acid-Base Tutorial
+Magic Squares
+Grog’s Stereo Art
+Night Navigation Lights
+FOLLOW
+APPS
+
+CONTACT
+General Questions
+Press
+Advertising
+
+Better to know a knot and not need it, than need a knot and not know it.
+
+© 1996 – Present, Grog LLC.  All Rights Reserved
+Copyright & Privacy
+(v10.0)
+
+DISCLAIMER: Any activity that involves ropes is potentially hazardous. Lives may be at risk – possibly your own. Considerable attention and effort have been made to ensure that these descriptions are accurate. However, many critical factors cannot be controlled, including: the choice of materials; the age, size, and condition of ropes; and the accuracy with which these descriptions have been followed. No responsibility is accepted for incidents arising from the use of this material.

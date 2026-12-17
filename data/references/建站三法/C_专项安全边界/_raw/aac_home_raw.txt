@@ -1,0 +1,40 @@
+URL: https://publications.americanalpineclub.org/
+HTTP: 200
+LEN_HTML: 9474
+LEN_TXT: 555
+=== TEXT ===
+AAC Publications
+The AAJ 
+Accidents 
+Buy the Books 
+Support Us 
+Login
+Donate 
+Hello, Climbers What are you looking for? 
+AAJ 
+Accidents 
+Show advanced search options 
+Publication Year 
+ Author Last Name 
+ Article Type 
+ Climbs And Expeditions 
+ Club Activities 
+ Feature Article 
+ Notes 
+ In Memoriam 
+ Book Reviews 
+ Editorials And Prefaces 
+ Accident Reports 
+ Accident Tables 
+ International Grade Comparison Chart 
+ Match Keyword Phrase 
+ Reset 
+AAJ 
+ Accidents 
+Featured Content Results Most Relevant 
+ Newest 
+ Oldest 
+Login 
+× 
+* Email 
+ * Password

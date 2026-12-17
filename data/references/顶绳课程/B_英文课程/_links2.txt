@@ -1,0 +1,9 @@
+======================================================================
+URL: ﻿https://www.pcia.us/climbing-resources
+FAIL: URLError: <urlopen error unknown url type: ﻿https>
+======================================================================
+URL: https://www.pcia.us/find-a-course
+STATUS: 200
+TITLE: General  2 — PCIA, Professional Climbing Instructors Association, AMGA
+  HREF: /find-a-course  ||  Find a Course
+  HREF: /climbing-resources  ||  Climbing Resources

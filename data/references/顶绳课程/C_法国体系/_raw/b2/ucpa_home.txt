@@ -1,0 +1,1256 @@
+SOURCE_URL: https://www.ucpa.com/
+FINAL_URL: https://www.ucpa.com/
+HTTP_STATUS: 200
+FETCHED: 2026-10-14
+=====
+UCPA - Vacances et colos sportives, séjours et week-ends sportifs depuis 1965
+Vous êtes connecté pour le compte de: {{ auth.user.firstname }} {{ auth.user.lastname }} sur le site SPEEDBOAT Déconnexion
+Activités
+Retour
+MONTAGNE
+Retour
+Escalade
+Kayak de rivière
+Multi-activités Montagne
+Trek-randonnée pédestre
+<b>NEIGE</b>
+Biathlon
+Ski Alpin
+Snowboard
+Ski hors-piste
+Snowboard hors-piste
+Snowkite
+Ski de randonnée
+Ski freestyle
+Ski nordique
+Snowboard freestyle
+Splitboard
+Cascade de glace
+Raquettes
+MER
+Retour
+Apnée
+Kayak de mer
+Multiactivités mer
+Plongée
+Stand up paddle
+Surf
+Wakeboard
+VENT
+Retour
+Catamaran
+Croisière voilier
+Kitesurf
+Optimist
+Windsurf / Planche à voile
+Wingfoil
+Wingsurf
+VOYAGES D'AVENTURE/SPORT TROTTER
+Retour
+Découverte pays
+Multi-activités
+Voyage à Vélo
+Randonnée équestre
+Trek-randonnée pédestre
+AUTRES ACTIVITES
+Retour
+Danse
+Golf
+Équitation
+Escrime
+Fitness et bien-être
+Handisport
+Karting
+Multisports
+Padel
+Parkour
+Parachute
+Pêche
+Séjours découverte pays
+Skateboard
+Tennis
+Yoga
+TOUTES LES Activités
+Destinations
+Retour
+DESTINATIONS BORD DE MER
+Retour
+Bretagne
+Cap Croisette
+Corse
+Guadeloupe
+Lacanau Océan
+Martinique
+Port Camargue Ecole de Mer
+Provence
+Sormiou
+DESTINATIONS MONTAGNE
+Retour
+Alsace-Vosges
+Argentière - Vallée du Mont Blanc
+Belledonne
+Beaufortain
+Bois-le-Roi
+Bouloc en Quercy
+Chamonix
+Ecrins
+Flaine les Lindars
+Jura
+La Plagne Le France
+La Plagne 1800
+Le Verdon
+Les Arcs
+Les Contamines Pays du Mont Blanc
+Les Deux Alpes
+Les Ecrins
+Les Orres
+Massif Central
+Mercantour
+Orpierre
+Pralognan
+Queyras
+Saint Lary - Pyrénées
+Serre Chevalier
+Tignes
+Valloire
+Val Cenis
+Val d'Isère
+Val Thorens
+Vercors
+DESTINATIONS COLOS
+Retour
+Argentière
+Bois-le-Roi
+Bombannes
+Chamonix
+Flaine Altaïr
+Guchen
+Hyères
+La Plagne 1800
+Le Chesnoy
+Les Arcs
+Les Orres
+Pontoise
+Pralognan
+Saint-Cyprien
+Saint-Cyr-sur-Mer
+Saint-Quentin-en-Yvelines
+Saint-Lary
+Séné
+Serre Chevalier
+Soustons
+Tignes
+Val Cenis
+Val Thorens
+Valmeinier
+DESTINATIONS MONDE
+Retour
+Açores
+Afrique du Sud
+Brésil
+Bulgarie
+Cambodge
+Canada
+Canaries
+Cap Vert
+Costa Rica
+Chemin de Compostelle
+Crète
+Croatie
+Egypte
+Grèce
+Guatemala
+Inde
+Indonésie
+Île Maurice
+Italie
+Jordanie
+Kenya
+Madère
+Maroc
+Mexique
+Népal
+Nicaragua
+Norvège
+Ouzbekistan
+Pérou
+Portugal
+Réunion
+Sénégal
+Sicile
+Suède
+Sri Lanka
+Tanzanie
+Thaïlande
+Tunisie
+Turquie
+Vietnam
+TOUTES LES Destinations
+ADULTES
+COLOS
+EN FAMILLE
+INSPIRATIONS
+BONS PLANS
+Retour
+BONS PLANS ADULTES
+Retour
+💐 OFFRES SPÉCIALES FRANCE: Jusqu'à -12%* sur une sélection de séjours en France
+⛷️Les Fresh Fresh Weeks séjours 18-30 ans dès 629 €
+🎇 Noël et Nouvel An UCPA en mode sport !
+🥥 OFFRES SPÉCIALES ANTILLES: Jusqu'à -10%* sur une sélection de séjours
+WEEK-ENDS & BREAKS : profite d'une vraie pause cet hiver !
+⚓ OFFRES SPÉCIALES CROISIÈRES: Jusqu'à -10%* sur une sélection de séjours
+Parrainage : -75€ pour toi et ton filleul
+Voir tous les voyages en BONS PLANS ADULTES
+BONS PLANS ADULTES ÉTRANGER
+Retour
+🌎 DESTINATION DU MOIS : Les Caraïbes
+⌛ LAST MINUTE AVENTURE : Jusqu’à -15% sur une sélection de séjours d’aventure
+🎊 Noël & Nouvel An : cap sur l’aventure pour finir l’année autrement
+🌞 OFFRES SPÉCIALES ETRANGER: Jusqu'à -10%* sur une sélection de séjours
+❄️ Aventures en terres nordiques
+👍 Départs garantis à l'étranger
+Voir tous les voyages en BONS PLANS ADULTES ÉTRANGER
+COLOS 6-17 ans
+Retour
+🚨-10%* LAST MINUTE COLOS AUTOMNE
+⛄ -10%* OFFRE SPECIALE COLOS VACANCES NOËL / NOUVEL AN
+❄️ Colos vacances d'hiver
+⭐ Nouveautés colos
+🎁 Colos vacances de Noël : 5 jours au ski et Noël en famille
+🍁 Colos vacances d'automne
+💰 PASS'COLO : Jusqu'à 350€ d'aide
+📍 Colos près de chez vous
+👫 Colos en fratrie
+✊ Pour une première colo
+🌎 Colos à l'étranger
+Parrainage : -75€ pour vous et votre filleul
+Voir tous les voyages en COLOS 6-17 ans
+FAMILLE
+Retour
+☃️ -10% Offre spéciale ski famille Noël / Nouvel an
+Voir tous les voyages en FAMILLE
+UCPA Sport Trotter
+Carte-Cadeau UCPA
+18-30 ans
+le sport au quotidien
+l'association
+Le blog
+Nos formations
+Aide
+UCPA Sport Trotter
+Carte-Cadeau UCPA
+18-30 ans
+le sport au quotidien
+l'association
+Le blog
+Nos formations
+Aide
+Mon compte
+Mon compte
+Activités MONTAGNE Escalade
+Kayak de rivière
+Multi-activités Montagne
+Trek-randonnée pédestre
+NEIGE
+Biathlon
+Ski Alpin
+Snowboard
+Ski hors-piste
+Snowboard hors-piste
+Snowkite
+Ski de randonnée
+Ski freestyle
+Ski nordique
+Snowboard freestyle
+Splitboard
+Cascade de glace
+Raquettes
+MER Apnée
+Kayak de mer
+Multiactivités mer
+Plongée
+Stand up paddle
+Surf
+Wakeboard
+VENT Catamaran
+Croisière voilier
+Kitesurf
+Optimist
+Windsurf / Planche à voile
+Wingfoil
+Wingsurf
+VOYAGES D'AVENTURE/SPORT TROTTER Découverte pays
+Multi-activités
+Voyage à Vélo
+Randonnée équestre
+Trek-randonnée pédestre
+AUTRES ACTIVITES Danse
+Golf
+Équitation
+Escrime
+Fitness et bien-être
+Handisport
+Karting
+Multisports
+Padel
+Parkour
+Parachute
+Pêche
+Séjours découverte pays
+Skateboard
+Tennis
+Yoga
+TOUTES LES ACTIVITÉS
+Destinations DESTINATIONS BORD DE MER Bretagne
+Cap Croisette
+Corse
+Guadeloupe
+Lacanau Océan
+Martinique
+Port Camargue Ecole de Mer
+Provence
+Sormiou
+DESTINATIONS MONTAGNE Alsace-Vosges
+Argentière - Vallée du Mont Blanc
+Belledonne
+Beaufortain
+Bois-le-Roi
+Bouloc en Quercy
+Chamonix
+Ecrins
+Flaine les Lindars
+Jura
+La Plagne Le France
+La Plagne 1800
+Le Verdon
+Les Arcs
+Les Contamines Pays du Mont Blanc
+Les Deux Alpes
+Les Ecrins
+Les Orres
+Massif Central
+Mercantour
+Orpierre
+Pralognan
+Queyras
+Saint Lary - Pyrénées
+Serre Chevalier
+Tignes
+Valloire
+Val Cenis
+Val d'Isère
+Val Thorens
+Vercors
+DESTINATIONS COLOS Argentière
+Bois-le-Roi
+Bombannes
+Chamonix
+Flaine Altaïr
+Guchen
+Hyères
+La Plagne 1800
+Le Chesnoy
+Les Arcs
+Les Orres
+Pontoise
+Pralognan
+Saint-Cyprien
+Saint-Cyr-sur-Mer
+Saint-Quentin-en-Yvelines
+Saint-Lary
+Séné
+Serre Chevalier
+Soustons
+Tignes
+Val Cenis
+Val Thorens
+Valmeinier
+DESTINATIONS MONDE Açores
+Afrique du Sud
+Brésil
+Bulgarie
+Cambodge
+Canada
+Canaries
+Cap Vert
+Costa Rica
+Chemin de Compostelle
+Crète
+Croatie
+Egypte
+Grèce
+Guatemala
+Inde
+Indonésie
+Île Maurice
+Italie
+Jordanie
+Kenya
+Madère
+Maroc
+Mexique
+Népal
+Nicaragua
+Norvège
+Ouzbekistan
+Pérou
+Portugal
+Réunion
+Sénégal
+Sicile
+Suède
+Sri Lanka
+Tanzanie
+Thaïlande
+Tunisie
+Turquie
+Vietnam
+TOUTES LES DESTINATIONS
+ADULTES
+COLOS
+EN FAMILLE
+INSPIRATIONS
+BONS PLANS
+BONS PLANS ADULTES
+BONS PLANS ADULTES ÉTRANGER
+COLOS 6-17 ans
+FAMILLE
+💐 OFFRES SPÉCIALES FRANCE: Jusqu'à -12%* sur une sélection de séjours en France
+⛷️Les Fresh Fresh Weeks séjours 18-30 ans dès 629 €
+🎇 Noël et Nouvel An UCPA en mode sport !
+🥥 OFFRES SPÉCIALES ANTILLES: Jusqu'à -10%* sur une sélection de séjours
+WEEK-ENDS & BREAKS : profite d'une vraie pause cet hiver !
+⚓ OFFRES SPÉCIALES CROISIÈRES: Jusqu'à -10%* sur une sélection de séjours
+Parrainage : -75€ pour toi et ton filleul
+Voir tous les voyages en BONS PLANS ADULTES
+🌎 DESTINATION DU MOIS : Les Caraïbes
+⌛ LAST MINUTE AVENTURE : Jusqu’à -15% sur une sélection de séjours d’aventure
+🎊 Noël & Nouvel An : cap sur l’aventure pour finir l’année autrement
+🌞 OFFRES SPÉCIALES ETRANGER: Jusqu'à -10%* sur une sélection de séjours
+❄️ Aventures en terres nordiques
+👍 Départs garantis à l'étranger
+Voir tous les voyages en BONS PLANS ADULTES ÉTRANGER
+🚨-10%* LAST MINUTE COLOS AUTOMNE
+⛄ -10%* OFFRE SPECIALE COLOS VACANCES NOËL / NOUVEL AN
+❄️ Colos vacances d'hiver
+⭐ Nouveautés colos
+🎁 Colos vacances de Noël : 5 jours au ski et Noël en famille
+🍁 Colos vacances d'automne
+💰 PASS'COLO : Jusqu'à 350€ d'aide
+📍 Colos près de chez vous
+👫 Colos en fratrie
+✊ Pour une première colo
+🌎 Colos à l'étranger
+Parrainage : -75€ pour vous et votre filleul
+Voir tous les voyages en COLOS 6-17 ans
+☃️ -10% Offre spéciale ski famille Noël / Nouvel an
+Voir tous les voyages en FAMILLE
+Mon Compte
+Déconnexion
+UCPA Sport Trotter
+Carte-Cadeau UCPA
+18-30 ans
+le sport au quotidien
+l'association
+Le blog
+Nos formations
+Aide
+Mon compte
+Mon compte
+Activités MONTAGNE Escalade
+Kayak de rivière
+Multi-activités Montagne
+Trek-randonnée pédestre
+NEIGE
+Biathlon
+Ski Alpin
+Snowboard
+Ski hors-piste
+Snowboard hors-piste
+Snowkite
+Ski de randonnée
+Ski freestyle
+Ski nordique
+Snowboard freestyle
+Splitboard
+Cascade de glace
+Raquettes
+MER Apnée
+Kayak de mer
+Multiactivités mer
+Plongée
+Stand up paddle
+Surf
+Wakeboard
+VENT Catamaran
+Croisière voilier
+Kitesurf
+Optimist
+Windsurf / Planche à voile
+Wingfoil
+Wingsurf
+VOYAGES D'AVENTURE/SPORT TROTTER Découverte pays
+Multi-activités
+Voyage à Vélo
+Randonnée équestre
+Trek-randonnée pédestre
+AUTRES ACTIVITES Danse
+Golf
+Équitation
+Escrime
+Fitness et bien-être
+Handisport
+Karting
+Multisports
+Padel
+Parkour
+Parachute
+Pêche
+Séjours découverte pays
+Skateboard
+Tennis
+Yoga
+TOUTES LES ACTIVITÉS
+Destinations DESTINATIONS BORD DE MER Bretagne
+Cap Croisette
+Corse
+Guadeloupe
+Lacanau Océan
+Martinique
+Port Camargue Ecole de Mer
+Provence
+Sormiou
+DESTINATIONS MONTAGNE Alsace-Vosges
+Argentière - Vallée du Mont Blanc
+Belledonne
+Beaufortain
+Bois-le-Roi
+Bouloc en Quercy
+Chamonix
+Ecrins
+Flaine les Lindars
+Jura
+La Plagne Le France
+La Plagne 1800
+Le Verdon
+Les Arcs
+Les Contamines Pays du Mont Blanc
+Les Deux Alpes
+Les Ecrins
+Les Orres
+Massif Central
+Mercantour
+Orpierre
+Pralognan
+Queyras
+Saint Lary - Pyrénées
+Serre Chevalier
+Tignes
+Valloire
+Val Cenis
+Val d'Isère
+Val Thorens
+Vercors
+DESTINATIONS COLOS Argentière
+Bois-le-Roi
+Bombannes
+Chamonix
+Flaine Altaïr
+Guchen
+Hyères
+La Plagne 1800
+Le Chesnoy
+Les Arcs
+Les Orres
+Pontoise
+Pralognan
+Saint-Cyprien
+Saint-Cyr-sur-Mer
+Saint-Quentin-en-Yvelines
+Saint-Lary
+Séné
+Serre Chevalier
+Soustons
+Tignes
+Val Cenis
+Val Thorens
+Valmeinier
+DESTINATIONS MONDE Açores
+Afrique du Sud
+Brésil
+Bulgarie
+Cambodge
+Canada
+Canaries
+Cap Vert
+Costa Rica
+Chemin de Compostelle
+Crète
+Croatie
+Egypte
+Grèce
+Guatemala
+Inde
+Indonésie
+Île Maurice
+Italie
+Jordanie
+Kenya
+Madère
+Maroc
+Mexique
+Népal
+Nicaragua
+Norvège
+Ouzbekistan
+Pérou
+Portugal
+Réunion
+Sénégal
+Sicile
+Suède
+Sri Lanka
+Tanzanie
+Thaïlande
+Tunisie
+Turquie
+Vietnam
+TOUTES LES DESTINATIONS
+ADULTES
+COLOS
+EN FAMILLE
+INSPIRATIONS
+BONS PLANS
+BONS PLANS ADULTES
+BONS PLANS ADULTES ÉTRANGER
+COLOS 6-17 ans
+FAMILLE
+💐 OFFRES SPÉCIALES FRANCE: Jusqu'à -12%* sur une sélection de séjours en France
+⛷️Les Fresh Fresh Weeks séjours 18-30 ans dès 629 €
+🎇 Noël et Nouvel An UCPA en mode sport !
+🥥 OFFRES SPÉCIALES ANTILLES: Jusqu'à -10%* sur une sélection de séjours
+WEEK-ENDS & BREAKS : profite d'une vraie pause cet hiver !
+⚓ OFFRES SPÉCIALES CROISIÈRES: Jusqu'à -10%* sur une sélection de séjours
+Parrainage : -75€ pour toi et ton filleul
+Voir tous les voyages en BONS PLANS ADULTES
+🌎 DESTINATION DU MOIS : Les Caraïbes
+⌛ LAST MINUTE AVENTURE : Jusqu’à -15% sur une sélection de séjours d’aventure
+🎊 Noël & Nouvel An : cap sur l’aventure pour finir l’année autrement
+🌞 OFFRES SPÉCIALES ETRANGER: Jusqu'à -10%* sur une sélection de séjours
+❄️ Aventures en terres nordiques
+👍 Départs garantis à l'étranger
+Voir tous les voyages en BONS PLANS ADULTES ÉTRANGER
+🚨-10%* LAST MINUTE COLOS AUTOMNE
+⛄ -10%* OFFRE SPECIALE COLOS VACANCES NOËL / NOUVEL AN
+❄️ Colos vacances d'hiver
+⭐ Nouveautés colos
+🎁 Colos vacances de Noël : 5 jours au ski et Noël en famille
+🍁 Colos vacances d'automne
+💰 PASS'COLO : Jusqu'à 350€ d'aide
+📍 Colos près de chez vous
+👫 Colos en fratrie
+✊ Pour une première colo
+🌎 Colos à l'étranger
+Parrainage : -75€ pour vous et votre filleul
+Voir tous les voyages en COLOS 6-17 ans
+☃️ -10% Offre spéciale ski famille Noël / Nouvel an
+Voir tous les voyages en FAMILLE
+Mon Compte
+Déconnexion
+Bouger ensemble
+Activités x Spots
+{{value}}
+Activités
+{{value}}
+toutes les activités
+Destinations
+{{value}}
+toutes les destinations
+Séjours
+{{ value }} {{ activity_description }} {{#nb_sessions}} ({{ nb_sessions }} séances) {{/nb_sessions}}
+{{#price}} à partir de {{ price }}€/pers {{/price}}
+Les bons plans du moment
+Noël et Nouvel An UCPA
+-10%* sur nos colos hiver et printemps
+Fresh Fresh Week : 18-30 ans !
+Rechercher un séjour, une activité, une destination...
+0 || (date.date != null && date.date != '')">Date de départ & durée 0 && !departureDate && !calendarDate)" data-amp-bind-text="duration.join(', ')">
+rechercher
+Appliquer une période
+Quand souhaitez vous partir ?
+Au mois de
+Mois
+Janvier Février Mars Avril Mai Juin Juillet Août Septembre Octobre Novembre Décembre
+Pendant les vacances de
+Vacances
+Eté Hiver Noël Printemps Toussaint
+Durant la saison de
+Saison
+Automne Été Hiver Printemps
+N'importe quand
+Calendrier
+Quand souhaitez vous partir ?
+Le départ peut varier de +/- 3 jours.
+Pour combien de temps ?
+week-end
+break
+semaine
+long séjour
+Pour un voyage garanti ?
+N'afficher que les départs garantis
+APPLIQUER
+Date de départ & durée
+Appliquer une période
+Quand souhaitez vous partir ?
+Au mois de
+Mois
+Janvier Février Mars Avril Mai Juin Juillet Août Septembre Octobre Novembre Décembre
+Pendant les vacances de
+Vacances
+Eté Hiver Noël Printemps Toussaint
+Durant la saison de
+Saison
+Automne Été Hiver Printemps
+N'importe quand
+Calendrier
+Quand souhaitez vous partir ?
+Le départ peut varier de +/- 3 jours.
+Pour combien de temps ?
+week-end
+break
+semaine
+long séjour
+Pour un voyage garanti ?
+N'afficher que les départs garantis
+Appliquer
+Âges des participants
+ans
+>Appliquer
+Participants et âges
+Âges des participants
+ans
+Appliquer
+Activités x Spots
+{{value}}
+Activités
+{{value}}
+toutes les activités
+Destinations
+{{value}}
+toutes les destinations
+Séjours
+{{ value }} {{ activity_description }} {{#nb_sessions}} ({{ nb_sessions }} séances) {{/nb_sessions}}
+{{#price}} à partir de {{ price }}€/pers {{/price}}
+Les bons plans du moment
+Noël et Nouvel An UCPA
+-10%* sur nos colos hiver et printemps
+Fresh Fresh Week : 18-30 ans !
+Séjours adultes
+Colonies de vacances
+Séjours découverte sport et culture
+UCPA Sport Trotter : Voyages d'aventure
+Le Spot : Les Antilles
+Séjours en famille
+Séjours en groupe
+Faire du sport au quotidien
+Formations BAFA
+Séjours adultes
+Séjours adultes
+Colonies de vacances
+Séjours découverte sport et culture
+UCPA Sport Trotter : Voyages d'aventure
+Le Spot : Les Antilles
+Séjours en famille
+Séjours en groupe
+Faire du sport au quotidien
+Formations BAFA
+Formations BAFA
+Faire du sport au quotidien
+Séjours en groupe
+Séjours en famille
+Le Spot : Les Antilles
+UCPA Sport Trotter : Voyages d'aventure
+Séjours découverte sport et culture
+Colonies de vacances
+Séjours adultes
+Séjours adultes
+Colonies de vacances
+Séjours découverte sport et culture
+UCPA Sport Trotter : Voyages d'aventure
+Le Spot : Les Antilles
+Séjours en famille
+Séjours en groupe
+Faire du sport au quotidien
+Formations BAFA
+Nouveauté
+Le séjour en bref
+Infos pratiques
+NIVEAU
+Intensité Physique
+Trustpilot
+à partir de hors transport
+Ce séjour n'est
+pas disponible
+Bouhhh
+... C’est complet !
+*Offre soumise à condition
+réserver
+voir le détail voir les séjours équivalents
+LES SÉJOURS POUR LES 18 ANS ET +
+UCPA Sport Nature, le meilleur moyen de vivre ses rêves de sport, le meilleur des aventures, en France et au bout du monde !
+En formule tout compris : hébergement, matériel, repas, cours encadrés et forfait inclus.
+vue rapide
+Ski Pack Mi-temps
+18-40 ans
+Ski Pack Mi-temps
+France - Les Arcs Portes de la Vanoise - Alpes du Nord
+à partir de 750 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Escalade sur les plus beaux spots du Luberon
+18-55 ans
+Escalade sur les plus beaux spots du Luberon
+Provence-Alpes-Côte d'Azur - Provence
+-10%
+à partir de
+695,00 € 625,50 € /pers hors transport 5 jours 4 nuits
+Noël et Nouvel An UCPA
+Noël et Nouvel An UCPA
+Envie de finir l’année en beauté ? Découvre tous nos séjours sportifs pour les fêtes !
+vue rapide
+Kitesurf spécial débutant
+18-55 ans
+Kitesurf spécial débutant
+Tunisie - Tunisie - Site de Djerba - Afrique du Nord et Moyen Orient
+-10%
+à partir de
+1190 € 1101 € /pers Transport Inclus 8 jours 7 nuits
+vue rapide
+Ski Coaching
+18-55 ans
+Ski Coaching
+France - La Plagne 1800 - Alpes du Nord
+à partir de 1199 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Découverte du grand sud
+18-55 ans
+Découverte du grand sud
+Maroc - Itinérances - Afrique du Nord et Moyen Orient
+à partir de 1140 € /pers Transport Inclus 8 jours 7 nuits
+vue rapide
+Ski Pack Mi-temps
+18-40 ans
+Ski Pack Mi-temps
+France - Saint-Lary Soulan - Pyrénées
+à partir de 555 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Surf trip 8 jours
+18-55 ans
+Surf trip 8 jours
+Les Antilles - Guadeloupe Le Moule - Les Iles
+à partir de 969 € /pers hors transport 8 jours 7 nuits
+vue rapide
+Plongée exploration
+18-55 ans
+Plongée exploration
+Mexique - Mexique - site de Playa Del Carmen - Amérique latine
+à partir de 2050 € /pers Transport Inclus 9 jours 7 nuits
+vue rapide
+Apprendre le snowboard en 7 jours
+18-40 ans
+Apprendre le snowboard en 7 jours
+France - Val Thorens - Alpes du Nord
+à partir de 930 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Surf et Découverte
+18-55 ans
+Surf et Découverte
+Sénégal - Sénégal-Site de La Somone - Afrique
+-13%
+à partir de
+1530,00 € 1429,90 € /pers Transport Inclus 8 jours 7 nuits
+vue rapide
+Ski hors-piste All Mountain
+18-55 ans
+Ski hors-piste All Mountain
+France - Grand Serre Chevalier - Alpes du Sud
+à partir de 1280 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Découverte Sport & Culture
+18-55 ans
+Découverte Sport & Culture
+Afrique du Sud - Afrique du Sud - site de Cape Town - Afrique
+à partir de 1880 € /pers Transport Inclus 10 jours 7 nuits
+vue rapide
+Ski Pack Mi-temps
+18-40 ans
+Ski Pack Mi-temps
+France - Les Arcs Portes de la Vanoise - Alpes du Nord
+à partir de 750 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Escalade sur les plus beaux spots du Luberon
+18-55 ans
+Escalade sur les plus beaux spots du Luberon
+Provence-Alpes-Côte d'Azur - Provence
+-10%
+à partir de
+695,00 € 625,50 € /pers hors transport 5 jours 4 nuits
+Noël et Nouvel An UCPA
+Noël et Nouvel An UCPA
+Envie de finir l’année en beauté ? Découvre tous nos séjours sportifs pour les fêtes !
+vue rapide
+Kitesurf spécial débutant
+18-55 ans
+Kitesurf spécial débutant
+Tunisie - Tunisie - Site de Djerba - Afrique du Nord et Moyen Orient
+-10%
+à partir de
+1190 € 1101 € /pers Transport Inclus 8 jours 7 nuits
+vue rapide
+Ski Coaching
+18-55 ans
+Ski Coaching
+France - La Plagne 1800 - Alpes du Nord
+à partir de 1199 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Découverte du grand sud
+18-55 ans
+Découverte du grand sud
+Maroc - Itinérances - Afrique du Nord et Moyen Orient
+à partir de 1140 € /pers Transport Inclus 8 jours 7 nuits
+vue rapide
+Ski Pack Mi-temps
+18-40 ans
+Ski Pack Mi-temps
+France - Saint-Lary Soulan - Pyrénées
+à partir de 555 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Surf trip 8 jours
+18-55 ans
+Surf trip 8 jours
+Les Antilles - Guadeloupe Le Moule - Les Iles
+à partir de 969 € /pers hors transport 8 jours 7 nuits
+vue rapide
+Plongée exploration
+18-55 ans
+Plongée exploration
+Mexique - Mexique - site de Playa Del Carmen - Amérique latine
+à partir de 2050 € /pers Transport Inclus 9 jours 7 nuits
+vue rapide
+Apprendre le snowboard en 7 jours
+18-40 ans
+Apprendre le snowboard en 7 jours
+France - Val Thorens - Alpes du Nord
+à partir de 930 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Surf et Découverte
+18-55 ans
+Surf et Découverte
+Sénégal - Sénégal-Site de La Somone - Afrique
+-13%
+à partir de
+1530,00 € 1429,90 € /pers Transport Inclus 8 jours 7 nuits
+vue rapide
+Ski hors-piste All Mountain
+18-55 ans
+Ski hors-piste All Mountain
+France - Grand Serre Chevalier - Alpes du Sud
+à partir de 1280 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Découverte Sport & Culture
+18-55 ans
+Découverte Sport & Culture
+Afrique du Sud - Afrique du Sud - site de Cape Town - Afrique
+à partir de 1880 € /pers Transport Inclus 10 jours 7 nuits
+Découvrir Tous les séjours 18-55 ans
+Nouveauté
+Le séjour en bref
+Infos pratiques
+NIVEAU
+Intensité Physique
+Trustpilot
+à partir de hors transport
+Ce séjour n'est
+pas disponible
+Bouhhh
+... C’est complet !
+*Offre soumise à condition
+réserver
+voir le détail voir les séjours équivalents
+Les colonies de vacances pour les enfants de 6-17 ans
+Des séjours pour les enfants de 6 à 17 ans, en France et à l'international. Au cœur de l'expérience : le vivre ensemble et faire ensemble, le bien-être en s'amusant et les responsabilités pour bien grandir et s'émanciper.
+vue rapide
+Full ski spécial débutant
+11-17 ans
+Full ski spécial débutant
+France - Flaine Altaïr - Alpes du Nord
+-10%
+à partir de
+780 € 702 € /pers hors transport 7 jours 6 nuits
+Colos d'automne -10%
+-10% *
+Colos d'automne -10%
+Un max d'activités au meilleur prix
+* voir conditions
+vue rapide
+Full Ski
+9-11 ans
+Full Ski
+France - Val Cenis - Alpes du Nord
+-10%
+à partir de
+840 € 756 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Immersion suédoise
+14-17 ans
+Immersion suédoise
+Suède Stockholm mineurs - Europe du Nord
+à partir de 1665 € /pers Transport Inclus 7 jours 6 nuits
+vue rapide
+Sensations nature
+7-11 ans
+Sensations nature
+France - Saint-Quentin-en-Yvelines - Paris - Ile de France
+à partir de 665 € /pers hors transport 7 jours 6 nuits
+Colos Noël / Nouvel an
+-10% *
+Colos Noël / Nouvel an
+-10%* sur la neige jusqu'au 02/11
+* voir conditions
+vue rapide
+Full Snowboard
+15-17 ans
+Full Snowboard
+France - Tignes - Alpes du Nord
+à partir de 799 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Full Ski ou snowboard
+13-17 ans
+Full Ski ou snowboard
+France - Les Arcs Portes de la Vanoise - Alpes du Nord
+à partir de 1070 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Tennis-Padel / Multisports
+11-15 ans
+Tennis-Padel / Multisports
+France - Saint-Cyprien - Occitanie - Méditerranée
+-10%
+à partir de
+650 € 585 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Full Ski
+9-11 ans
+Full Ski
+France - Guchen - Vallée de Saint-Lary - Pyrénées
+-10%
+à partir de
+799,00 € 719,10 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Full ski spécial débutant
+11-17 ans
+Full ski spécial débutant
+France - Flaine Altaïr - Alpes du Nord
+-10%
+à partir de
+780 € 702 € /pers hors transport 7 jours 6 nuits
+Colos d'automne -10%
+-10% *
+Colos d'automne -10%
+Un max d'activités au meilleur prix
+* Voir conditions
+vue rapide
+Full Ski
+9-11 ans
+Full Ski
+France - Val Cenis - Alpes du Nord
+-10%
+à partir de
+840 € 756 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Immersion suédoise
+14-17 ans
+Immersion suédoise
+Suède Stockholm mineurs - Europe du Nord
+à partir de 1665 € /pers Transport Inclus 7 jours 6 nuits
+vue rapide
+Sensations nature
+7-11 ans
+Sensations nature
+France - Saint-Quentin-en-Yvelines - Paris - Ile de France
+à partir de 665 € /pers hors transport 7 jours 6 nuits
+Colos Noël / Nouvel an
+-10% *
+Colos Noël / Nouvel an
+-10%* sur la neige jusqu'au 02/11
+* voir conditions
+vue rapide
+Full Snowboard
+15-17 ans
+Full Snowboard
+France - Tignes - Alpes du Nord
+à partir de 799 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Full Ski ou snowboard
+13-17 ans
+Full Ski ou snowboard
+France - Les Arcs Portes de la Vanoise - Alpes du Nord
+à partir de 1070 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Tennis-Padel / Multisports
+11-15 ans
+Tennis-Padel / Multisports
+France - Saint-Cyprien - Occitanie - Méditerranée
+-10%
+à partir de
+650 € 585 € /pers hors transport 7 jours 6 nuits
+vue rapide
+Full Ski
+9-11 ans
+Full Ski
+France - Guchen - Vallée de Saint-Lary - Pyrénées
+-10%
+à partir de
+799,00 € 719,10 € /pers hors transport 7 jours 6 nuits
+Découvrir toutes nos colos
+Nos colos à l'étranger
+En savoir plus sur nos colos
+DÉCOUVERTE SPORT & CULTURE
+Avec nos séjours Découverte Sport & Culture, découvre une région ou un pays autrement. Entre activités sportives, rencontres et découvertes culturelles, vis une immersion authentique au cœur de ta destination, dans l'esprit convivial de l'UCPA.
+Tous les séjours découverte sport & culture
+UCPA sport trotter : VOYAGES D'AVENTURES
+Avec UCPA Sport Trotter, pars en solo , rejoins un petit groupe et et explore les plus beaux horizons de France et du monde.
+Plus de 250 voyages t’attendent : des paysages grandioses, loin de la foule, guidés par des experts passionnés.
+Découvre les paysages enneigés du Queyras, entre forêts, crêtes et villages de montagne.
+Vis la magie de l’hiver en Suède ou profite du soleil du Cap-Vert pour une escapade ressourçant.
+À pied, à vélo ou sur l’eau, chaque voyage UCPA Sport Trotter est une aventure unique .
+Aucune charge mentale : on s’occupe de tout, tu n’as plus qu’à préparer ton sac et te laisser porter.
+A Toi l'aventure !
+📍Spot : Les antilles
+Du Vauclin à Saint-Pierre en Martinique, jusqu’aux Saintes et au Moule en Guadeloupe, profite de spots tropicaux entre eaux turquoise, soleil et alizés.
+Au programme :
+🪁 Kitesurf et activités nautiques
+🌊 Eaux chaudes, lagons et plages paradisiaques
+🏝️ Découverte des îles et paysages tropicaux
+☀️ Soleil, alizés et températures douces
+🌴 Du sport, de la détente et du temps libre pour explorer
+Le combo parfait entre glisse, évasion et découverte des Antilles.
+Tous nos séjours aux Antilles
+📍Spot : Les antilles
+Du Vauclin à Saint-Pierre en Martinique, jusqu’aux Saintes et au Moule en Guadeloupe, profite de spots tropicaux entre eaux turquoise, soleil et alizés.
+Au programme :
+🪁 Kitesurf et activités nautiques
+🌊 Eaux chaudes, lagons et plages paradisiaques
+🏝️ Découverte des îles et paysages tropicaux
+☀️ Soleil, alizés et températures douces
+🌴 Du sport, de la détente et du temps libre pour explorer
+Le combo parfait entre glisse, évasion et découverte des Antilles.
+Tous nos séjours aux Antilles
+Séjours en famille
+Parce que l’UCPA a une grande expertise de l’organisation de séjours pour les enfants et les adultes et que nous proposons un encadrement sportif de haute qualité depuis plus de 50 ans, nous avons imaginé des vacances sportives à partager en famille.
+En ce moment, profitez de -10 %* sur vos séjours ski tout compris en famille à Noël et au Nouvel An , et partagez des fêtes de fin d’année magiques à la montagne !
+Je découvre les séjours ucpa en famille
+Les séjours famille vous sont proposés par :
+ET SI VOUS PARTIEZ EN GROUPE CETTE ANNÉE ?
+À partir de 10 personnes , profitez d’avantages exclusifs sur l’ensemble des séjours UCPA : tarifs réduits, logistique simplifiée et bons moments garantis.
+Que ce soit pour se retrouver entre potes, entre collègues, ou en famille, découvrez notre espace dédié aux groupes !
+Réduction de 5 à 10 % • Organisation sur-mesure • Offre valable sur tous les séjours.
+Séjours UCPA en groupe
+TROUVEZ UN CENTRE PRÈS DE CHEZ VOUS
+ENVIE DE SPORT AU QUOTIDIEN ?
+Continuez votre aventure UCPA dans l'un de nos centres sportifs à proximité de chez vous !
+Je découvre
+LES FORMATIONS BAFA
+Découvrez toutes les formations BAFA et BAFD à l'UCPA : Formation générale, approfondissement ou qualification.
+Découvrir Toutes les formations BAFA
+Le meilleur moyen de vivre ses rêves de sport
+Pleine nature, amitiés et activités sportives
+Le sport au quotidien, à côté de chez soi
+Les formations aux métiers du sport et de l'animation
+Accéder au site associatif
+VOUS AIMEREZ AUSSI :
+Séjours Wingfoil
+Séjours découverte pays
+Séjours Windsurf
+Séjours vélo de randonnée
+Séjours voilier journée
+Paiement sécurisé
+Responsabilité civile incluse
+Recevez nos actus S'ABONNER À LA NEWSLETTER
+Rejoignez l'UCPA
+Tops activités Ski alpin
+Surf
+Snowboard
+Ski hors-piste
+Plongée
+Escalade
+Catamaran
+Ecole d'équitation
+Parkour
+Kitesurf
+Raquettes
+Fitness bien-être
+Trek-Randonnée pédestre
+Parapente
+Plongée
+TOUTES LES ACTIVITÉS
+Tops destinations Grand Serre Chevalier
+Grosbois
+Val d'Isère
+Guadeloupe Les Saintes
+Valloire
+Martinique Le Vauclin
+Tignes
+Les Contamines
+Niolon
+Séné
+Croatie
+Hyères Presqu’île
+Plagne 1800
+Bombannes
+Saint-Cyprien
+Argentière-Vallée de Chamonix
+Grèce
+TOUTES LES DESTINATIONS
+Avant de partir Préparez votre départ
+Infos transport
+Assurances
+Infos santé
+Besoin d'aide? FAQ
+Contact & points de vente
+UCPA pour tous Vacances et handicap
+La Formation
+UCPA Evénements
+Réserver en groupe
+Hostel Paris 19
+Carte-cadeau UCPA
+UCPA & vous Catalogues
+Espace recrutement
+En savoir plus Crédits photos
+Mentions légales
+CGI
+Paiement sécurisé
+Partenaires
+Avant de partir
+Préparez votre départ
+Infos transport
+Assurances
+Infos santé
+Besoin d'aide?
+FAQ
+Contact & points de vente
+UCPA pour tous
+Vacances et handicap
+La Formation
+UCPA Evénements
+Réserver en groupe
+Hostel Paris 19
+Carte-cadeau UCPA
+UCPA & vous
+Catalogues
+Espace recrutement
+En savoir plus
+Crédits photos
+Mentions légales
+CGI
+Paiement sécurisé
+Partenaires

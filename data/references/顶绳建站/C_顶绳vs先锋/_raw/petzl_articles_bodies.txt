@@ -1,0 +1,935 @@
+﻿=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/how-to-clean-the-anchor/Escalade-falaise-Comment-installer-une-moulinette_SPO_a77w0000000Kyn3AAC.html
+=================================================================
+Indoor and Outdoor Climbing
+How to clean the anchor
+How to clean the anchor
+Basic Techniques
+Setting up the rope for lowering from the top of a route is one of the basic techniques first learned in rock climbing. Even if it eventually becomes routine, it is important to keep in mind that at 30 to 40 m above the ground, an error can quickly have serious consequences.
+So stay focused when climbing and belaying!
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+Regardless of the technique used, the belayer must continue to belay the climber throughout the entire sequence, never letting go of the brake side of the rope.
+You may encounter different belay station configurations.
+Case 1: belay station with points connected by a chain
+Example:
+Technique 1: climber stays tied in during the entire sequence and is lowered on a carabiner
+Technique 2: lowering on a tie-in knot
+Case 2: belay station with unconnected points
+Example:
+1. Connect to both points with your lanyard:
+2. For the next steps, use one of the techniques previously described, running the rope through both points of the belay station:
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/building-a-belay-anchor-and-belaying-on-a-bolted-multi-pitch-route/Relais-grande-voie_SPO_a77Tx000000E3MEIA0.html
+=================================================================
+Multi-Pitch Climbing
+Building a belay anchor and belaying on a bolted multi-pitch route
+Building a belay anchor and belaying on a bolted multi-pitch route
+Basic Techniques
+Anchor building is a key step in multi-pitch climbing. A strong, reliable, and efficiently built anchor is critical to the safety of the climbers. An anchor can be built in different ways depending on the situation and the terrain.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+This tech tip only covers belay anchors on bolted multi-pitch routes (e.g. expansion bolts, glue-in bolts or pitons). On traditional routes, some of the concepts covered here may not apply, particularly when using removable protection (e.g. nuts or cams) or natural anchor points (e.g. trees or rocks).
+Review: basic principles of a belay anchor
+A belay anchor must consist of at least two anchor points linked together, to address the possible failure of one anchor point (redundancy principle).
+The concepts of fall factor and impact force are crucial factors for the risk assessment involved in building a belay anchor. The tech tips: "Forces at work in a real fall" and "Fall factor and impact force - Theory", address key elements included in this tech tip.
+Contents
+1. Forces involved at the belay anchor 1a. Forces involved: climbers tethered to the belay anchor
+1b. Forces involved: belaying the second
+1c. Maximum forces involved: belaying the leader
+1d. Conclusion of the tests: two main risks in a lead fall
+2. Decision tree and belay anchor types 2a. Mono-directional equalized belay anchor
+2b. Quad
+2c. Semi-directional equalized belay anchor
+2d. Fixed-point belay anchor
+3. Techniques for belaying the leader 3a. Belay system attached to the harness
+3b. Belaying from a fixed-point belay anchor
+3c. Decision tree
+1. Forces involved at the belay anchor
+Various field and laboratory tests are used to determine the magnitude of the forces involved in a fall. See below for the key values and for more details see the tech tip "Forces at work in a real fall".
+1a. Forces involved: climbers tethered to the belay anchor
+When the climbers are tethered, only their body weight is applied to the belay anchor (static force). This force cannot cause reliable anchor points to fail.
+Note that these forces can be exceeded in the event of a fall on the lanyard (dynamic load).
+Keeping the lanyard under tension and staying below the anchor reduces this risk.
+1b. Forces involved: belaying the second
+When belaying the second, there are two possible scenarios.
+In the case of a belay with no loop of slack, a fall by the second produces a very low impact force, and the load on the belay anchor will be about the same as if the climber were tethered to the anchor.
+In the case of a less-precise belay, a loop of slack can form in front of the climber. The fall factor and impact force produced remain limited.
+1c. Maximum forces involved: belaying the leader
+A lead fall is the situation which can generate the highest loads on the belay anchor.
+The loads involved are even higher at the start of the pitch:
+less rope length
+high fall factor
+less friction in the quickdraws for helping dissipate the fall energy
+Here are some examples of forces obtained in various situations.
+More details on these values can be found in the tech tip, "Forces at work in a real fall".
+Example of a factor 0.3 fall
+(2 m fall on 7 m of rope, belaying off the harness)
+Example of a factor 0.7 fall
+(2 m fall on 3 m of rope, belaying off the harness)
+Example of a factor 0.8 fall when leaving the belay
+(4 m fall on 5 m of rope, belaying off the harness Test conducted with 80 kg dummies)
+Example of a factor 1.74 fall when leaving the belay
+(4 m fall on 2.3 m of rope, belaying off the anchor with a GRIGRI. Test conducted with an 80 kg dummy)
+Belay situation not recommended for field use
+1d. Conclusion of the tests: two main risks in a lead fall
+Risk n° 1: overloading the redirect point
+The forces generated by a lead fall with a significant fall factor can exceed the strength of less-reliable anchors, especially at the redirect point (pulley effect).
+Although it is made up of several anchor points (redundancy), a belay with one anchor point pulled out could quickly endanger the climbers.
+Risk n° 2: belayer pulled
+In the event of a lead fall, the belayer can be pulled into the rock and/or risks letting go of the rope.
+This risk increases with a significant fall factor or a major weight difference between climber and belayer.
+Belayer pulled into the rock when belaying under an overhang
+Belayer pulled into the belay anchor in a traversing start
+The structure of the belay anchor, as well as the lead-belay method, can be adapted to mitigate the risk in these situations.
+2. Types of belay anchors
+The list of belay anchors below is non-exhaustive. Variants of these belay anchors, as well as other types of belay anchors also exist, each with their own advantages and disadvantages.
+2a. Mono-directional equalized belay anchor
+No shock load in the event of anchor-point failure.
+Versatile, suitable for use on a variety of anchors.
+Poor load distribution in the event of a lateral pull.
+This type of belay anchor eliminates shock loads in the event of anchor-point failure, making it an option for use with less-reliable anchor points.
+This type of belay anchor can also be built using the climbing rope(s), with no need for additional equipment. However, the climber will be tied to the belay anchor and will not be able to free themselves in order to perform a rescue operation, for example. Belay transitions will also be more complicated if not swapping leads.
+If the anchor points allow it, a quickdraw clipped to the top point provides a pre-clipping point for the leader when starting the next pitch.
+2b. Quad
+The load is always well distributed between the two anchor points, even if the direction of pull changes.
+The master loop can be separated into two independent loops, offering more space and convenience for clipping multiple carabiners (e.g. multiple parties at the belay, equipment organization).
+The belay anchor can be pulled in two different directions simultaneously.
+If an anchor point fails, the equalization point falls to the end of the loop causing a shock-load on the second anchor point.
+A long length of cord or webbing is required for widely-spaced anchor points.
+Greater spacing between the knots allows more lateral movement, but increases the impact force in the event of an anchor-point failure.
+Depending on the position of the belay anchor points, the position of the knots in the sling can be readjusted.
+The carabiner must be clipped into two of the four strands between the two knots.
+The quad can be made with a 180 cm sling, like the PUR’ANNEAU (light and compact) or 7 mm cord (bulkier but more versatile).
+Be sure to position the webbing stitching or cord knot outside the master point (between the knot and the anchor).
+2c. Semi-directional equalized belay anchor
+The load is always well distributed between the two anchor points, even with a lateral pull.
+If an anchor point fails, the equalization point falls to the end of the loop causing a shock-load on the second anchor point.
+Unlike the quad, a twist is required in one of the two webbing strands to ensure the sling captures the carabiner in the event that one of the anchor points fails.
+Requires the use of a master point carabiner for all connections to the belay anchor. Make sure this carabiner is correctly positioned and locked the entire time the belay anchor is in use, and limit the number of connections to this carabiner.
+Greater spacing between the knots allows more lateral movement, but increases the impact force in the event of an anchor-point failure.
+2d. Fixed-point belay anchor
+Suitable for lead belaying with the belay system on the anchor.
+This type of belay anchor allows the master point to be positioned closer to the anchor points, compared to other types of belay anchors. This can help improve the ergonomics of belaying the second, in the event the anchors are positioned close to a ledge, for example.
+No load sharing between the two anchor points.
+Considering the loads the belay anchor may sustain, this non-equalized construction is best used on solid, reliable fixed anchors.
+The master point is built on the lower of the two anchor points, in a sling-loop or directly on the carabiner. Using a bowline on a bight to form the master loop in the sling allows it be easily untied.
+The tensioned sling between the two anchor points reduces the risk of a shock-load at the end of the sling, in the event of failure of the primary bolt. The clove hitch allows adjustment of the sling length between the two anchor points, but other knots may also be used (e.g. overhand knot).
+The webbing master loop allows good freedom of movement between carabiners, especially when the leader is belayed directly from the belay anchor.
+Consequences of equalization angles
+The angle of the equalization affects the load distribution on the anchor points: the smaller the angle, the lower the load is on the anchors.
+The 90° angle, easy to remember and identify, is a good upper limit for the equalization angle.
+3. Techniques for belaying the leader
+Depending on the situation, different belaying methods can be used.
+3a. Belay system attached to the harness
+Smooth, precise belaying.
+Versatile method: works on all belay anchor types
+Belayer displacement cushions the fall.
+Risk of the belayer being pulled if there is a large weight difference and/or a high-energy fall.
+If the terrain allows it, tethering farther from the belay anchor (e.g. using a clove hitch in the rope) gives the belayer more room to move for dynamic belaying, thus reducing the risk of hitting the belay anchor or the wall.
+If anchor quality is dubious, put the redirect point on the equalization point of the belay anchor.
+3b. Belaying from a fixed-point belay anchor
+Putting the belay system on the belay anchor avoids the risk of pulling the belayer in a lead fall. This technique is for use when the anchors are unquestionably solid. The fixed-point belay anchor is suitable for this technique, as it reduces the length of sling that will flip over when the fall is stopped.
+No risk of the belayer being pulled when the leader falls: no risk of hitting the rock or belay station and less risk of letting go of the rope.
+Suitable when there is a significant weight difference between climber and belayer.
+Suitable for traversing starts (lateral loading) or for belaying under an overhang.
+Lead belaying is ergonomic if the belay anchors are positioned low (approximately at the belayer’s chest height).
+Belaying is less smooth and precise: not suitable for working a route.
+Unsuitable for belays with less-reliable anchors, especially because of the change in pull direction during a fall and the lack of equalization.
+Complicated dynamic belaying (possible only by letting the rope slip in the belay system, belay gloves recommended).
+3c. Decision tree
+The choice of belay anchor type and belay method depends on your assessment of the situation, taking into account such factors as the anchor quality or the risk of a lead fall.
+The decision tree below provides a guide for reflecting on the various points explored in this tech tip.
+It is your responsibility to carry out your own risk assessment. This tech tip is no substitute for training and experience acquired in the field.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/fall-factor-and-impact-force---theory/CORDES-chute-theorie_SPO_a77w0000000KywUAAS.html
+=================================================================
+Multi-Pitch Climbing
+Fall factor and impact force - theory
+Fall factor and impact force - theory
+Basic Techniques
+Fall factor and impact force are two important concepts in the physics of climbing falls.
+To understand a climbing fall, it is important to recall a basic law of physics: when an object falls, it stores energy.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+Impact force
+During fall arrest, this energy is dissipated by elongation of the rope, displacement of the belayer, the climber's body... Energy is transmitted to the belay chain in the form of force. This is the impact force. For the climber, it's the impact experienced during fall arrest.
+We are often interested in the impact force transmitted to the climber, the belayer, and the redirect point.
+This value relates to all of the important factors in energy absorption: rope elongation, belayer displacement, the climber's body, rope sliding through the device...
+The impact force indicated on a rope corresponds to the maximum force measured on a metal mass (a climber) in the standard test conditions (see Impact force-standards).
+Theoretical fall factor
+The fall factor is often used to quantify the severity of a climbing fall.
+It can have a value between 0 and 2 in climbing.
+F th =
+Fall length
+Rope length
+F th = theoretical fall factor
+Fall length = length of the climber's fall
+Rope length = length of rope between belayer and climber
+The fall factor is the ratio of fall length to rope length.
+In climbing the severity of the fall does not depend on the fall length, as the longer the rope, the more energy it can absorb.
+In these two cases, the severity of the fall increases. The free fall length is the same. There is the same amount of energy to absorb, but the system is less dynamic.
+Case 1
+rope length = 10 m, fall length = 4 m so fall factor = 4/10 = 0.4.
+The rope length is significant, so the absorption capacity is significant. The severity is low, so the impact force is low.
+Case 2
+rope length = 2 m, fall length = 4 m so fall factor = 4/2 = 2.
+The rope length is short, so the absorption capacity is low. The severity is significant.
+To learn more
+In theory, the higher the fall factor, the higher the forces generated. The concept of severity as a function of fall factor is useful only with a dynamic rope. The longer the rope, the more energy it can absorb. The fall factor model is rather simplistic, as it does not take into account important factors such as rope drag, type of belay device, belayer displacement... In the following chapters, we will see the impact of some of these factors.
+Actual fall factor
+The theoretical fall factor does not take into account the rope friction against the rock and in quickdraws. This friction prevents the rope from stretching over its entire length. Thus, only a part of the rope (solid line) will absorb the energy of the fall: this is called effective rope length. It is therefore useful to talk about the actual fall factor. It is clear that if a climber does not take the necessary steps to avoid rope drag, the actual fall factor can quickly increase. In this case, the fall will be more severe for the climber.
+F r =
+Fall length
+Effective rope length
+F a = actual fall factor
+Fall length = length of the climber's fall
+Effective rope length = actual length of rope in play
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/expert-techniques/belaying-a-second-from-above-with-grigri-grigri-and-neox/Neox---Assurer-un-second-depuis-le-haut_SPO_a77Tx00000000MbIAI.html
+=================================================================
+Multi-Pitch Climbing
+Belaying a second from above with GRIGRI, GRIGRI + and NEOX
+Belaying a second from above with GRIGRI, GRIGRI + and NEOX
+Expert Techniques
+GRIGRI, GRIGRI + and NEOX can be used for belaying the second from the belay station on multi-pitch routes.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+Two techniques may be used: belaying with the device on the anchor, or belaying with the device on the harness with the rope redirected. In both cases, the rope must be installed in the device in the same way, respecting the marking indicating the climber side of the rope. The belayer must never let go of the brake side of the rope.
+Advantages:
+Belayer displacement cushions the fall.
+Same belaying technique as for top rope belaying
+Disadvantages:
+Belayer can be pulled into the redirect point in the event of a big fall or great weight difference between belayer and climber.
+Greater load on the anchor due to the pulley effect
+Advantages:
+The belayer is not part of the belay chain.
+Lower load on the anchor
+Disadvantages:
+No cushioning of the fall by belayer displacement
+Greater risk of the cam accidentally pressing against the rock or belay elements
+Greater risk of rope slippage if the belayer does not hold the brake side of the rope.
+Take care to avoid any blocking of the device or any pressure on the cam that could negate the braking action on the rope.
+The belayer must continuously hold the brake side of the rope, even while the climber is stopped.
+WARNING: with NEOX, but also with GRIGRI and GRIGRI +, on thin or new ropes, if the rope isn't held, it will slide through the device under its own weight, creating dangerous slack for the climber. This can happen more easily when belaying with the device on the anchor.
+If the belayer needs to have their hands free, a stopper knot can be tied in the brake side of the rope.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/choosing-the-right-equipment/which-belay-system-should-be-used-to-belay-a-leader-directly-off-the-anchor-on-a-multi-pitch-route-/Demi-cabestan-ou-Reverso-au-relais_SPO_a77Tx000000JWtpIAG.html
+=================================================================
+Multi-Pitch Climbing
+Which belay system should be used to belay a leader directly off the anchor on a multi-pitch route?
+Which belay system should be used to belay a leader directly off the anchor on a multi-pitch route?
+Choosing the Right Equipment
+In specific cases when belaying the leader directly off the anchor (e.g. significant weight difference, risk of falling at the start of the pitch), the Munter hitch is the most commonly used method. The REVERSO may also be used, but requires great vigilance when leaving the belay. This technique should only be used on fixed-point belay anchors.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+To learn more about belaying the leader directly off the anchor, see the technical tip “Building a belay anchor and belaying on a multi-pitch route equipped with fixed anchors.”
+Contents
+1. Munter hitch
+2. REVERSO: vigilance when leaving the belay
+3. GRIGRI, GRIGRI + and NEOX are not designed for this use
+1. Munter hitch
+In the field, the Munter hitch is mainly used. Simple and versatile, it works both when leaving the belay and throughout the pitch.
+When belaying with a Munter hitch, the sleeve on the carabiner can be unscrewed by friction from the rope, if it is in contact with the carabiner gate.
+2. REVERSO: vigilance when leaving the belay
+We note that the REVERSO is also used for this purpose. While it allows for smoother belaying throughout the pitch, great vigilance is required when leaving the belay.
+Special case with the REVERSO, when leaving the belay: mandatory braking carabiner
+The use of a braking carabiner with the REVERSO enables the belayer to stop a lead fall directly onto the belay before the next solid point is clipped. Belaying is less smooth when using a braking carabiner.
+Once one or more solid points have been clipped by the leader, the braking carabiner can be unclipped for smoother belaying.
+In this situation, a quickdraw must NOT be used as a redirect point, as a substitute for a braking carabiner.
+Before a solid point is clipped on the pitch, the belayer cannot stop a lead fall with the REVERSO alone.
+3. GRIGRI, GRIGRI + and NEOX are not designed for this use
+GRIGRI, GRIGRI + and NEOX were not designed for belaying a leader directly off the anchor. The main risks of this use are:
+risk of pressure on the cam when the leader falls (risk of negating the blocking action on the rope),
+no energy absorption due to rope slippage in the belay system (higher loads on the anchor and the climber),
+difficulty in quickly giving slack to the leader with GRIGRI and GRIGRI+.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/rappelling/escalade-grde-voie-rappel_SPO_a77w0000000KypxAAC.html
+=================================================================
+Multi-Pitch Climbing
+Rappelling
+Rappelling
+Basic Techniques
+Rope techniques for a rappel descent require vigilance and organization. All maneuvers at the anchor must be done while directly connected to the anchor.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+1. Installing the rope at the anchor
+Note: Tying a knot at the end of the rope is a necessary precaution in a variety of situations (long rappel, poor visibility, fatigue).
+2. Installing a friction hitch
+A friction hitch holds the user if they need to go hands free during the rappel (e.g. rockfall, knots in rope).
+To make it easier to install the descender, install the friction first and pull rope through to create slack.
+Attach the friction hitch to the belay loop of the harness with a girth hitch to keep from dropping it.
+3. Installing the descender
+Attach the fixed arm of the DUAL CONNECT ADJUST to the descender.
+Install the strands of rope in the descender and remember to lock the carabiner.
+Take up slack between the descender and the anchor, and between the descender and the friction hitch.
+Remove the adjustable arm from the anchor, and you’re ready to rappel.
+Tip: While descending, the adjustable arm of your lanyard is not used. Clip it to the retrieval strand to serve as a reference once you arrive at the next anchor.
+4. Reaching the next anchor
+To more easily reach the anchor, set the adjustable arm of your lanyard to its maximum length.
+Once you have clipped the anchor and are on your feet, adjust the length of your lanyard.
+5. Setting up for the next rappel
+Remove the rope from the descender and friction hitch.
+Attach the two ropes to the anchor so you don’t lose them and to back up the second climber’s descent.
+Remove the knots at the ends of the rope if necessary.
+Take the rope end that you’re going to pull and pass it through the rappel ring.
+6. Recovering the rope
+Once the second climber is directly connected to the anchor, pull the rope.
+To move from one rappel to the next, (with two rope ends of the same diameter), pass the rope through the rappel ring as it is being pulled from the previous rappel: the second pulls the appropriate rope end, while the leader ensures that it runs smoothly through the ring.
+Once the knot reaches the anchor, the lead climber may begin installing their friction hitch and descender.
+Verify that there are stopper knots at the end of each rope.
+Once both rope strands have been recovered, the leader is ready to descend.
+Variation depending on the descent techniques used
+The most common case is rappelling on two identical rope strands, as described above (for example, two half ropes used for climbing).
+But there are many other possible rappelling scenarios that require specific precautions.
+- Rappelling on two ropes of different diameter or different types of rope (for example, a dynamic rope and a RAD LINE cord)
+The difference in friction and elasticity between these two ropes can cause the joining knots to shift at the rappel ring. Warning: be aware if the rappel ring is big enough to allow the knots to pass through.
+- Rappelling on a single strand (for example, if you belayed your climber with a GRIGRI or if your tag line is particularly thin and slippery)
+Reference the Tech Tip: Multi-Pitch Rappelling with a Single Rope.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/product-information-and-specifications/impact-force---standards/CORDES-force-choc_SPO_a77w0000000KyvlAAC.html
+=================================================================
+Indoor and Outdoor Climbing
+Impact force - standards
+Impact force - standards
+Product Information and Specifications
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+The dynamic test in the EN 892 standard consists of dropping a metal mass guided by two vertical rails. All dynamic ropes are subjected to this test.
+The mass is 80 kg, except for half ropes where it is 55 kg. This 80 kg mass represents the weight of an average user with their equipment.
+The fall simulates a factor 1.77 fall on a fixed point.
+The force transmitted to the mass, when the fall is arrested, is limited to:
+12 kN for single ropes (one strand of rope)
+8 kN for half ropes (one strand of rope)
+12 kN for twin ropes (two strands of rope)
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/product-information-and-specifications/what-is-the-impact-force-of-a-rope-/CORDES-force-choc-tableau_SPO_a77w0000000Kyw0AAC.html
+=================================================================
+Indoor and Outdoor Climbing
+What is the impact force of a rope?
+What is the impact force of a rope?
+Product Information and Specifications
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+The impact force of a rope is the force transmitted by the rope to a mass in the standard test. The measurement is made at the falling mass, climber side. This impact force is not representative of actual forces encountered in a climbing fall. The dynamic test of the standard is an extreme test, as it simulates a factor 1.77 fall with a metal mass, with the rope attached to a fixed point.
+In practice, numerous factors can limit these forces: energy absorption by the climber's and belayer's bodies, rope slippage in the belay device, belayer displacement, deformation of the harness...
+Rope type
+Test mass
+Max. impact force
+Number of falls
+Single rope
+80 kg
+12 kN
+5
+Twin rope (on 2 strands)
+80 kg
+12 kN
+12
+Half rope (on 1 strand)
+55 kg
+8 kN
+5
+Rope type
+Test mass
+Max. impact force
+Number of falls
+Single rope
+80 kg
+12 kN
+5
+Twin rope (on 2 strands)
+80 kg
+12 kN
+12
+Half rope (on 1 strand)
+55 kg
+8 kN
+5
+Explanation of table
+The single rope on a single strand must withstand 5 successive falls. The impact force in the first fall cannot exceed 12 kN.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/product-information-and-specifications/forces-at-work-in-a-real-fall/CORDES-chute-efforts_SPO_a77w0000000KywPAAS.html
+=================================================================
+Multi-Pitch Climbing
+Forces at work in a real fall
+Forces at work in a real fall
+Product Information and Specifications
+The values of the forces at work in a climbing fall that one finds in the literature or on the Internet are mostly derived from tests and numerical models based on the standard model (rigid masses, falls on a fixed point…). So reported values are high, as they are the product of harsh tests.
+In order to determine the forces actually encountered in the field, we performed a series of fall tests with the climbers in three configurations, corresponding to higher and higher fall factors.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+The results shown are valid only on the tested configurations and cannot be generalized to all situations. However they help us evaluate falls involving real people. To ensure repeatability of our protocol, each test was repeated at least three times.
+Notes
+Despite our desire for a rigorous protocol, measurement uncertainty related to these results is significant. We can estimate at + or - 0.3 kN. The forces presented are thus the result of the average of the tests, rounded to 0.5 kN.
+We made the choice to focus on the forces on the climber, the belayer, and the redirect point. However, the force value alone does not characterize a fall. Other factors come into play to quantify the severity of a fall, notably the force rise time and the direction of pull. These different factors are not studied here and will be the subject of a future publication.
+Fall factor 0.3
+This first series represents a common climbing situation.
+Test conditions
+Climber: 80 kg
+Belayer: 80 kg
+Rope length: : 6.9 m
+Fall length: 2 m
+Rope: VOLTA 9.2 mm
+Belay device: GRIGRI 2
+To ensure a certain repeatability, the climber always falls from the same position and the belayer is neutral (non-dynamic belay).
+For this test, we chose not to clip the first quickdraw, in order to avoid blocking belayer displacement.
+Results
+Climber
+Impact force ≈ 2.5 kN
+The climber experiences the fall as a soft catch.
+Note the significant climber displacement, despite the short fall distance.
+Belayer
+Impact force ≈ 1.5 kN
+For the belayer, the fall is easy to stop.
+Anchor
+Impact force ≈ 4 kN
+Note:
+Despite the short fall distance, the climber ends up not far from the ground. This significant displacement is explained by two points:
+- the line was straight, with little friction in the quickdraws.
+- the first quickdraw was not clipped, so belayer displacement was not limited.
+This situation is common in the gym, where the main hazard is a ground fall.
+Advice
+Systematically clipping the first quickdraw reduces the chance of a ground fall, by limiting belayer displacement.
+Fall factor 0.7
+This second configuration represents a fall on a multi-pitch climb, at the start of a pitch.
+Test conditions
+Climber: 80 kg
+Belayer: 80 kg
+Rope length: : 3 m
+Fall length: 2 m
+Rope: VOLTA 9.2 mm
+Belay device: GRIGRI 2
+The belayer is tethered to the belay with an 80 cm lanyard. This length was chosen according to the location of the belay station: the belayer is below an arete, the 80 cm lanyard helps limit belayer displacement.
+The belay station has no freedom of movement - it is equivalent to a fixed point. We made this choice to increase the repeatability of the test. A more common belay station gives the belayer more freedom of movement and thus yields lower forces. By contrast, the redirect point has significant freedom of movement; with a shorter anchor, the forces would be higher.
+Results
+Climber
+Impact force ≈ 3 kN
+The fall is impressive for the climber, but not painful.
+Belayer
+Impact force ≈ 2 kN
+The force is not significant, but the belayer is stopped harshly at the belay station. Stopping the fall can be difficult if the belayer is surprised.
+Anchor
+Impact force ≈ 5 kN
+Note:
+An initial series of tests was conducted without a redirect point on the belay. As the first anchor point was offset to the right of the belay, the belayer was pulled sideways in the fall, then stopped harshly by his lanyard. Sustaining such a load is hard on the human body.
+Advice
+A redirect point in-line with the belay (or otherwise on the belay) helps ensure a good direction of pull on the belayer, which makes stopping the fall less painful, and thus easier.
+Fall factor 1
+This configuration represents a fall on a multi-pitch climb when leaving the belay.
+Test conditions
+Climber: 80 kg
+Belayer: 80 kg
+Rope length: : 3.6 m
+Fall length: 3.6 m
+Rope: VOLTA 9.2 mm (Impact force: 8.6 kN)
+Belay device: GRIGRI 2
+The belayer is tethered to the belay with an 80 cm lanyard.
+The belay station has no freedom of movement - it is equivalent to a fixed point.
+Results
+Climber
+Impact force ≈ 4 kN
+Such a fall is impressive for the climber and is rare in the field. However, the force is quite bearable.
+Belayer
+Impact force ≈ 2 kN
+As with the factor 0.7, the belayer is stopped harshly at the belay station: arresting the fall can be painful and difficult.
+Anchor
+Impact force ≈ 6 kN
+Note:
+The force on the anchor is significant.
+Such a pull is no problem for a solid fixed anchor.
+However, it would be critical on a dubious point such as a small wire or bad piton.
+Advice
+Belayer movement helps dissipate the fall energy and thus limits the force. Thus the belayer is advised to have a long tether to allow displacement. Obviously, the length must be suitable for the situation.
+The first point after the belay must be solid.
+Conclusion
+These tests have enabled us to put values on falls involving real people. These values will serve as a basis to study some particular points of the fall.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/product-information-and-specifications/influence-of-the-belay-device/CORDES-chute-influence-appareil_SPO_a77w0000000KywFAAS.html
+=================================================================
+Multi-Pitch Climbing
+Influence of the belay device
+Influence of the belay device
+Product Information and Specifications
+The results presented above correspond to falls belayed on a GRIGRI 2. In order to determine the influence of the belay device, the same falls were redone with a REVERSO 4 replacing the GRIGRI 2.
+The test protocol is unchanged: the only variable is the belay device.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+The results are influenced by slippage in the belay device and therefore by the belayer's grip. Variability is thus high: these results cannot be generalized to all situations and allow us only to quantify, in a broad sense, the influence of the belay device.
+Notes
+Slippage in the REVERSO 4 has the effect of limiting the forces at work. The difference between GRIGRI and REVERSO 4 can be significant: up to 30% less force on the anchor.
+The climber experiences a softer catch with the REVERSO 4 in these configurations.
+The impact on the belayer is reduced, the force is weaker due to rope slippage. However, control of the rope, and thus stopping the fall, remains dependent on the belayer being very alert.
+Advice:
+The belay device should be suited to the situation.
+Slippage in the REVERSO 4 increases climber displacement: one must be especially vigilant where there is a risk of hitting the ground or a ledge. This slippage can make stopping a fall particularly difficult for the belayer: gloves must be used, especially with a new skinny rope.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/product-information-and-specifications/fall-comparison-with-rigid-human-mass/CORDES-chute-masse-rigide_SPO_a77w0000000KywKAAS.html
+=================================================================
+Indoor and Outdoor Climbing
+Fall comparison with rigid/human mass
+Fall comparison with rigid/human mass
+Product Information and Specifications
+The tests presented above were designed to help us evaluate falls involving real people.
+For comparison, we redid the same series of falls based on the standard model: rigid mass with a GRIGRI 2 fixed to the anchor.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+Factor 0.3
+Factor 0.7
+Force on the anchor
+Force on the climber
+These tests revealed very significant differences between the two protocols: the force on the climber increases by up to 70% with a rigid mass.
+These differences are explained by the many factors, other than the rope, that contribute to fall energy dissipation: the absorption of the two bodies, belayer displacement, rope slippage in the device...
+Conclusion
+These tests help us evaluate falls involving real people.
+Such measurements necessarily carry a high degree of uncertainty, but help provide important information:
+The forces at work in a real fall differ greatly from the results of standard testing.
+In practice, factors other than the rope contribute to dissipating the energy of a fall.
+To understand a fall, one must take into account all of these factors and not focus only on the rope.
+It is difficult to control all of the factors that dissipate fall energy. However, it is easy to influence the potential for belayer displacement. Belayer displacement helps dissipate a significant part of the energy and thus limits the forces at work. On the ground, it is essential to allow displacement to occur for a dynamic belay. At the belay station, it is wise to use a long tether, when the situation allows it, to allow displacement to occur.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/product-information-and-specifications/elongation/CORDES-elongations_SPO_a77w0000000Kyw5AAC.html
+=================================================================
+Indoor and Outdoor Climbing
+Elongation
+Elongation
+Product Information and Specifications
+Two types of elongation are measured in the standard testing.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+Static elongation
+Static elongation is the amount of rope stretch under an 80 kg load. The test is done on one strand for single and half rope, two strands for twin rope.
+It is limited to:
+10 % for single ropes (one strand of rope)
+12 % for half ropes (one strand of rope)
+10 % for twin ropes (two strands of rope)
+In use, static elongation is important mainly in a slingshot top-rope situation. When working a route, less stretch can be more convenient, to avoid finding yourself below the spot you want to work!
+A low static elongation also helps avoid ground falls at the start of the climb.
+Dynamic elongation
+Dynamic elongation is the amount of rope stretch produced by the standard dynamic test. It must be less than 40%. As this test is extreme, it should be assumed that this is the maximum elongation. This maximum value will always be less in the field.
+For a climbing fall, the dynamic elongation of the rope is between 10 and 40%.
+A large dynamic elongation increases the risk of falling to the ground or on a ledge.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/consequences-of-poor-rope-drag-management-in-a-common-fall/CORDES-chute-tirage_SPO_a77w0000000KywZAAS.html
+=================================================================
+Multi-Pitch Climbing
+Consequences of poor rope drag management in a common fall
+Consequences of poor rope drag management in a common fall
+Basic Techniques
+The first series of tests represent configurations with very little friction (protection points aligned). This configuration is common in the gym, but it is rare to find aligned points on single or multi-pitch climbs, where poor rope management can create significant drag.
+It thus seems important to study the influence of drag on a common fall. We did a series of falls with different rope paths.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+Only the drag was changed, the other parameters were constant.
+The belayer was gradually raised to keep the same rope length regardless of the rope path.
+It is important to note that the drag is greatly exaggerated, in order to highlight its influence. In practice, it is rare to face such significant drag.
+Force on the anchor
+Force on the climber
+Force on the belayer
+Notes
+• Significant drag prevents the full length of the rope from absorbing the energy of the fall. Only the last section of rope stretches, the actual fall factor increases.
+• The effective rope length being shorter, the climber has the sensation of getting a hard catch when the fall is arrested.
+• The belayer is pulled less (or not at all) during the fall: his displacement does not contribute to dissipating a part of the energy in play.
+• The effect is to slightly increase the forces on the climber and the redirect point.
+Advice
+Anticipating the rope path and extending offset anchor points helps avoid situations with high rope drag.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/multi-pitch-rappelling-with-a-single-rope/Descendre-en-grande-voie-sur-corde-a-simple_SPO_a775I000000L1ZfQAK.html
+=================================================================
+Multi-Pitch Climbing
+Multi-pitch rappelling with a single rope
+Multi-pitch rappelling with a single rope
+Basic Techniques
+Depending on the rappel lengths, descending a few pitches can be accomplished with just the single rope, or with blocked rappels using a single rope and retrieval cord. For long rappel sequences, half or twin ropes are more efficient and help reduce the chance of user error.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+Go directly to
+Rappelling on a doubled rope
+Rappelling on a rope with a knot block at the anchor + rope retrieval cord
+Rappelling on a doubled rope
+When the rappel length does not exceed half the rope’s total length, it is possible to rappel using just the single rope.
+With a REVERSO type descender + friction hitch
+Thread the rope through the rappel ring and even-up the two strands coming out of the anchor. Rappel as you would with half ropes.
+With a GRIGRI
+With a GRIGRI, it is not possible to rappel on the two strands coming out of the anchor. So one must rappel on a single strand, blocked at the rappel ring by a knot attached to a locking carabiner.
+Rappel only on the strand opposite the knot block; the other strand is used only for retrieving the rope.
+WARNING: the knot should be bigger than the rappel ring. If the knot goes through the ring, the fall will be stopped, but rope retrieval will be complicated.
+Note: the knot slightly reduces the amount of available rope, and thus the maximum rappel length.
+Note: A knot at the end of the rope is a necessary precaution in a variety of situations (e.g. long rappel, poor visibility, fatigue).
+Petzl recommends that the rappel setup always be secured with a locking carabiner clipped to the rope, to back up the knot block.
+There is a risk of the knot passing through the ring, even if the block seems secure.
+Rappelling on a rope with a knot block at the anchor + rope retrieval cord
+When the rappel length exceeds half the rope’s total length, a rope retrieval cord must be used.
+In this configuration, the rappel is done only on the single rope with the GRIGRI or REVERSO (with backup device or friction hitch).
+The rope must be rigged to the anchor with a blocking technique (knot block at the rappel ring attached to a locking carabiner) and attached to a retrieval cord.
+Do not descend on the retrieval cord; it is only used to retrieve the rope.
+1. Setting up the rappel
+Each of the techniques below has advantages and disadvantages. Each user must adapt their technique depending on the terrain, their equipment and their own risk assessment.
+Examples of blocking the rope
+Blocked on a small ring with backup. If the knot goes through the ring, the fall will be stopped, but rope retrieval will be complicated.
+The next rappel cannot be set up until the rope has been fully retrieved.
+Bulky: more likely to get the rope stuck
+Blocked without a rope-joining knot, with auto-locking carabiner. If the knot goes through the ring, the fall will be stopped, but rope retrieval will be complicated.
+The next rappel can be set up without threading the rope through the ring.
+With a large ring, risk of poor carabiner positioning and/or stuck rope.
+Note: A knot at the end of the rope is a necessary precaution in a variety of situations (e.g. long rappel, poor visibility, fatigue).
+Petzl recommends that the rappel setup always be secured with a locking carabiner clipped to the rope, to back up the knot block. There is a risk of the knot passing through the ring, even if the block seems secure.
+Warning:
+The difference in diameter between the ropes may require a special joining knot (e.g. flat overhand bend with stopper knot). See the Instructions for Use.
+Blocking techniques are cumbersome; beware of sticking the rope: if the single rope gets stuck out of reach, the retrieval cord can not be used to belay for the recovery.
+The techniques presented above are not suitable for the rapid execution of a long series of rappels, as they require threading the entire rope through the rappel ring after it has been retrieved, or retying knots.
+2. Rappelling and rope retrieval
+Before un-tethering from the anchor, put your body weight on your rappel system and verify that it is properly set up.
+Take care to rappel on the correct strand. Do not rappel on the cord.
+The retrieval cord is used to retrieve the rope. So it’s important to keep it with you at all times during the descent.
+To keep the wind from taking it, or to prevent it from getting out of reach on an offset rappel:
+With a GRIGRI: clip the cord to your belay loop with a quickdraw.
+With a REVERSO: pass the cord through the second rope slot.
+Rope retrieval is done using the cord.
+In the event of difficulty pulling on the cord (small diameter, friction...), use an ascender for better grip (BASIC, ASCENSION, TIBLOC).
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/knot-for-joining-rappel-ropes/Noeud-de-jonction_SPO_a7768000000CaWHAA0.html
+=================================================================
+Multi-Pitch Climbing
+Knot for joining rappel ropes
+Knot for joining rappel ropes
+Basic Techniques
+Various knots are currently used for joining two rappel ropes. There are many discussions on this topic and some people find it difficult to make a choice. To help with this, we present here the advantages and limitations of the three main knots used (flat overhand bend, figure-eight and flat overhand bend with stopper knot).
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+We provide the results of a series of tests done on each knot.
+The tests were done using two new pieces of PASO GUIDE 7.7 mm rope.
+A slow pull of 150 mm/min is done on the joining knot. 5 tests were done for each configuration. 30 cm of tail is left on each knot.
+Flat overhand bend correctly tied but poorly tightened:
+First capsize between 2.5 and 4 kN.
+13 capsizes on average.
+Tail remaining at end of test: 0 cm.
+Release at around 10 kN.
+Flat overhand bend correctly tied and tightened:
+First capsize between 4 and 7 kN.
+14 capsizes on average.
+Tail remaining at end of test: 0 cm.
+Release at around 11 kN.
+Advantages:
+- Easy to tie
+- Fairly easy to untie
+- Reduced risk of jamming during rope retrieval
+Limitations:
+- Does not work with ropes of different diameters. For ropes of different diameters (PUR LINE and VOLTA GUIDE), capsizing starts at around 3 kN with a well-tightened knot.
+Figure-eight knot correctly tied but poorly tightened:
+First capsize between 0.6 and 1.2 kN.
+4 capsizes on average.
+Tail remaining at end of test: between 5 and 10 cm.
+Breakage at around 17 kN.
+Figure-eight knot correctly tied and tightened:
+First capsize between 3 and 5 kN.
+3 capsizes on average.
+Tail remaining at end of test: between 15 and 20 cm.
+Breakage at around 17 kN.
+Advantage:
+- Fairly easy to tie
+Limitations:
+- Risk of capsizing at very low loads when not correctly tightened. Capsizing "consumes" the tails and the knot can come untied
+- Does not work for ropes of different diameters. Begins to capsize at around 1.5 kN (PUR LINE and VOLTA GUIDE)
+Flat overhand bend with stopper knot correctly tied but poorly tightened:
+The stopper knot does not capsize
+Tail remaining at end of test: 30 cm.
+Breakage at around 15 kN.
+Flat overhand bend with stopper knot correctly tied and tightened:
+The stopper knot does not capsize
+Tail remaining at end of test: 30 cm.
+Breakage at around 15 kN.
+Advantages:
+- Works with ropes of different diameters
+- The knot does not capsize
+Limitations:
+- Somewhat greater risk of jamming during rope retrieval
+Finally, it is essential to remember that whichever knot is chosen, it must be correctly tightened while leaving at least 30 cm of tail. Simply pulling on the two strands together on each side of the knot is insufficient. The 4 strands must be individually tightened.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/expert-techniques/video---how-to-make-and-use-an-extendable-quickdraw-/Tips---degaine-a-rallonge_SPO_a7768000000CabgAAC.html
+=================================================================
+Indoor and Outdoor Climbing
+Video - How to make and use an extendable quickdraw?
+Video - How to make and use an extendable quickdraw?
+Expert Techniques
+This video shows how to make an extendable quickdraw from a 60 cm sling and two non-locking carabiners.
+Extendable quickdraws help prevent rope drag on a pitch, for example if the route wanders, or when passing a roof.
+Never use a STRING on an extended quickdraw.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/good-practices-for-belaying-a-lead-climber/Escalade---bonnes-pratiques-pour-assurer-en-tete_SPO_a77w0000000GnbNAAS.html
+=================================================================
+Indoor and Outdoor Climbing
+Good practices for belaying a lead climber
+Good practices for belaying a lead climber
+Basic Techniques
+A good belayer should be dedicated to the climber's safety. Here is a reminder of essential practices, valid with any equipment.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+1. Do a partner check before each climb.
+After choosing a route, the climber verifies that the rope length is suitable. He/she also verifies that the climber/belayer weight difference is not excessive. Before climbing, belayer and climber check each other's equipment setup: the partner check.
+For more info: see the Partner Check technical tip.
+2. Spotting a climber before the first protection point.
+Spotting can help reduce the consequences of a fall in the first few meters of a climb, before the climber has clipped the first protection point. Spotting is not about catching the climber, but helping avoid the consequences of a bad fall: it's about guiding the fall so that the climber lands correctly in a good location and does not flip over backwards.
+For more info: see the technical tip on Spotting and belaying at the start of a route.
+3. Universal technique for correct use of a belay device
+For more info: see the technical tip on Universal technique for correct use of a belay device.
+This hand position is valid regardless of the device used: tube, GRIGRI, REVERSO...
+Your hand must never let go of the brake-side rope.
+4. Vigilance, anticipation and mobility
+The belayer's role is not limited to giving slack quickly and at the right time. By staying focused on the climber, the belayer can recognize the stressful moments that require the greatest precision and responsiveness.
+For more info: see the technical tip on Belaying a lead climber - vigilance, anticipation mobility.
+5. Stopping a fall
+In case of a fall, hold the brake-side rope firmly, while pulling it downward. Whatever the device used, the act of gripping the brake-side rope with your hand increases the rope friction in the device, allowing the fall to be stopped.
+For more info: see the technical tip on Belaying a climber - stopping a fall.
+6. Communicating after a fall and before lowering
+Communication should allow the two partners to avoid being surprised by the movements of the other, to avoid any error. It's not effective to have long discussions, it's better to use terms agreed upon in advance, such as "ok", "go", "take", "climb"...
+For more info: see the technical tip on Belaying a climber - communicating.
+7. Lowering
+When the climber is ready to be lowered, after the agreed-upon signal, s/he is lowered on the rope and has no way of controlling the descent. All responsibility for this operation is on the belayer, who holds the climber's life in his hands.
+For more info: see the technical tip on Belaying a climber - lowering.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/product-information-and-specifications/self-belaying-is-not-authorized-for-grigri-grigri-and-neox/GRIGRI---Auto-assurage-non-autorise_SPO_a77w0000000KyxXAAS.html
+=================================================================
+Indoor and Outdoor Climbing
+Self-belaying is not authorized for GRIGRI, GRIGRI + and NEOX
+Self-belaying is not authorized for GRIGRI, GRIGRI + and NEOX
+Product Information and Specifications
+Assisted-blocking belay devices are sometimes misused for self-belayed climbing on a fixed rope, despite the poor ergonomics for this use.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+GRIGRI, GRIGRI + and NEOX are designed for belaying and lowering. These devices are not designed for self-belayed climbing; they are not effective for this use, for at least the following two reasons:
+- The climber must continuously hold the brake side of the rope
+Slack must be taken up for each move, because these devices do not move freely enough on the rope to enable climbing without creating slack between the device and the anchor.
+Notes:
+- For self-belayed climbing on a fixed rope, see the solutions presented in the Self-belaying technical tip at Petzl.com.
+- For lead self-belaying, there are techniques that require modifying the device to improve rope feed. Petzl does not authorize this use. Reminder: any modification of PPE outside of Petzl facilities is prohibited.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/expert-techniques/self-belay--solo-climbing-with-one-or-two-fixed-ropes/auto-assurage-2023_SPO_a77Tx00000000KzIAI.html
+=================================================================
+Indoor and Outdoor Climbing
+Self-belay: solo climbing with one or two fixed ropes
+Self-belay: solo climbing with one or two fixed ropes
+Expert Techniques
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+Important:
+In climbing or mountaineering, climbing with a partner or in a team offers the highest level of safety.
+Solo climbing is not recommended: climbing with a partner remains the best solution, which allows partners to check each other (partner check).
+This page presents equipment solutions for self-belayed progression. Many other skills are essential for this activity: e.g. installing ropes, upward and downward self-rescue.
+This page deals with climbing with a fixed belay rope, without loading the rope (except to rest). Ascending on the rope (caving, big wall, crevasse rescue, mountaineering) is not addressed here.
+If an accident results in unconsciousness (e.g. climber fall, impact from rockfall), rescue will be difficult. Do not climb solo without informing a person of your destination and expected return time.
+No solution is universal; you must be able to adapt our proposed technical solutions to your chosen terrain.
+A good understanding of the solutions proposed in this supplementary information requires that you have read, understood and assimilated the Instructions for Use for all devices involved.
+In climbing or mountaineering, climbing with a partner or in a team offers the highest level of safety.
+Nevertheless, fixed-rope solo climbing is an option that un number of climbers have taken, experimenting with a variety of technical solutions.
+Petzl has not developed a device for this activity, but certain ascenders may be used for it by experts.
+The following characteristics are essential for any self-belay system:
+Effective and immediate blocking in all situations.
+Easy sliding along the rope while climbing.
+Redundancy of the belay.
+Comfort and ease of use.
+A continuous belay during climbing and all operations.
+Among the technical decisions to be made by the climber in each situation, one is essential: the appropriate level of redundancy. This level of redundancy will impact both the complexity and the reliability of the belay system.
+Introduction to the principle of redundancy of the belay
+Considering the possible failure of a single belay system (e.g. in the event of an accident, or error during installation or use), Petzl recommends the use of two systems.
+The second system is redundant, it is installed as a backup to help ensure continuous protection, even in the event one of the systems fails.
+For maximum effectiveness, the two systems must be completely independent, so that a potential cause of failure in one system cannot simultaneously affect the other system. Any interference between the two systems must be avoided.
+It is a good idea to use two different systems, to reduce the risk of repeating the same mistake twice (for example, twice forgetting to activate a MICRO TRAXION’s cam: better to use a NANO TRAXION and a MICRO TRAXION than two MICRO TRAXIONs).
+Petzl does not recommend using a single ascender for self-belaying
+Using a single ascender is technically feasible; however, accidents have been reported.
+The risks are real in the field, so Petzl recommends using a redundant belay system.
+This is because:
+You are climbing alone, at height.
+Error is always possible.
+Ascenders are not designed for self-belayed climbing.
+Notes:
+It is important to always carry a descender (GRIGRI) and a foot loop/ascender combo (TIBLOC + ANNEAU) for progression on the rope in case of failure to complete the climb.
+Roofs and traverses complicate the system: they require numerous directional points and additional precautions. Carry out another risk analysis for these particular cases.
+Proper rope installation is crucial for climber safety and comfort. It must be carried out with care, especially by minimizing rope friction against the rock (using intermediate anchors or deviations), by selecting reliable anchors in line with the route, by making sure the rope length is correct, and by limiting exposure to risk while accessing the climb.
+Setting up a self-belay system on two ropes with two ascenders:
+Each ascender is installed on a different rope.
+Advantages:
+Better protection in case of potential rope damage
+Comfortable: just a sit harness may be worn (no shoulder straps)
+The system slides easily on the ropes
+Makes it easy to switch from ascent to descent mode, by slackening one of the two ropes to install the GRIGRI before disconnecting the two progress-capture pulleys
+Disadvantages:
+Requires twice as much rope
+No carabiner redundancy: great care must be taken when installing, closing and locking them. Having just one carabiner, right in front of you, makes it easier to monitor as you climb. Only the ATTACHE BAR is recommended for this use, as its bar reduces the risk of incorrect closure and locking
+May only be used with NANO TRAXION or MICRO TRAXION, as these compact pulleys have smooth side plates and will not interfere with each other
+Notes:
+For the sake of redundancy, each progress-capture pulley can be attached to an independent carabiner (taking care to install the locking sleeves opposite each other). However, this can increase interference between the two devices, and make visual monitoring more difficult.
+Installation on one single rope with two ascenders
+Redundancy is achieved only with respect to the ascenders, and rope installation must be perfect (especially: no rope friction, anchor quality, no exposure to rockfall).
+Advantages:
+Reduces weight for long approaches (only one length of rope)
+The system slides easily on the rope, without rope drag
+Disadvantages:
+Requires the use of shoulder straps to properly tow the upper ascender
+The redundancy principle is not followed with respect to the belay rope. WARNING: repeated rubbing against the rock can quickly cut your only rope (see video)
+Notes:
+The quickdraw helps avoid collisions between the devices, but should not reduce comfort: select a length that prevents the straps from pulling on the neck during a rest or fall.
+Example of premature wear on a fixed rope:
+Examples of devices to never be used for self-belaying
+To date, no Petzl device has been specifically designed for self-belayed climbing. The devices below should never be used for self-belaying (non-exhaustive list).
+SHUNT
+Never use for self-belaying.
+Increased risk on overhanging or sloping terrain where the climber’s body can press against the device and prevent blocking. The device will not block if the user grabs it during a fall. Risk of inversion, leading to the possibility of releasing the rope.
+RESCUCENDER
+Never use for self-belaying.
+Increased risk on overhanging or sloping terrain where the climber’s body can press against the device and prevent blocking. The device will not block if the user grabs it during a fall.
+GRIGRI
+Never use for self-belaying.
+The device will not slide along the rope without manual operation by the user. The user must keep their hand on the rope at all times, which means they cannot climb.
+NEOX
+Never use for self-belaying.
+The user must keep their hand on the rope at all times, which means they cannot climb.
+Supplement: introduction to risk assessment
+The risks vary according to the situation: carry out your own assessment!
+Examples of installation-related risks:
+Access from above presents a risk of falling before the rope is installed, be vigilant when approaching the anchor.
+Beware of rockfall while accessing the route from above, and when the rope is moving.
+Anchor or rope failure: adapt your installation to the site, choose a solid anchor on two equalized points, avoiding rub points against edges or protruding rock. A rope protector may be required.
+Passing the belay anchor and factor 2 fall. Always stay below the belay anchor: make sure your setup allows for this during access and egress.
+Risk of groundfall: in the first few meters of the climb, even with a properly installed system, you can hit the ground in the event of a fall, due to rope stretch. The elongation of a rope under load is around 10%. If your route is 50 m, there is a risk of groundfall on the first 5 meters of the climb, even from simply resting on the rope.
+Examples of handling-related risks:
+Device failure: improper attachment, disabling of the cam, or a side plate opening during use (rubbing, interference from foreign objects).
+Dropping a device when changing the system from ascent to descent.
+Rope loss: do not detach yourself completely from the rope while performing maneuvers, a slight overhang can pendulum the rope out of reach.
+Slack rope: if the rope is not sufficiently weighted from below, the system cannot slide fast enough to keep pace with your climbing, creating slack between you and the anchor. This increases the fall distance.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/video---how-to-manage-the-rope-at-the-belay-/tips---gerer-sa-corde-au-relais_SPO_a7768000000CabbAAC.html
+=================================================================
+Multi-Pitch Climbing
+Video - How to manage the rope at the belay?
+Video - How to manage the rope at the belay?
+Basic Techniques
+This video presents an example of rope management at the belay.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/belaying-with-the-reverso/Escalade-falaise-VIDEO-Assurer-avec-le-REVERSO_SPO_a77w0000000KymtAAC.html
+=================================================================
+Mountaineering
+Belaying with the REVERSO
+Belaying with the REVERSO
+Basic Techniques
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+In climbing and mountaineering, proper use of belay devices is the cornerstone of the belay chain. The belayer holds the life of their partner in their hands. This task requires as much attention as it does training. The climber's confidence in their belayer has a major effect on their performance. It is important to remember that a good climber should also be a good belayer.
+Belaying with the REVERSO
+The REVERSO is a belay/rappel device that uses a standardized series of movements associated with most tube-type belay devices. This video therefore shows a belay technique common to all Petzl devices of this kind (VERSO, REVERSO and UNIREVERSO).
+
+=================================================================
+SOURCE URL: https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/partner-check/PARTNER-CHECK_SPO_a77w0000000PBmDAAW.html
+=================================================================
+Indoor and Outdoor Climbing
+PARTNER CHECK
+PARTNER CHECK
+Basic Techniques
+A moment of inattention, an instant of fatigue, excessive confidence: moments of absence in which one can quickly forget to make a knot in the end of the rope, lock a carabiner, finish the tie-in knot... oversights that often pass without notice until the day an accident happens... To help avoid this, one can adopt a simple habit, the PARTNER CHECK: a mutual checking between climber and belayer before starting each pitch.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+Before starting each pitch, the climber and the belayer must each check 4 key areas to ensure climber safety:
+Belay system setup:
+rope installed in the proper direction (belay device function check)
+carabiner connected to the correct place on the harness
+carabiner is locked
+Harness:
+harness waistbelt above the hips
+harness adjusted to fit snugly
+Tie-in knot:
+tied-in to the right place on the harness
+the correct knot
+knot finished and tightened
+Rope:
+knot tied at the end of rope.
+Remember that before using your equipment, you must have read and understood the supplied Instructions for Use.
+

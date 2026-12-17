@@ -1,0 +1,217 @@
+URL: https://www.alpinesavvy.com/blog/debunking-anchor/climbing-myths-part-1
+HTTP: 200
+LEN_HTML: 196619
+LEN_TXT: 12415
+=== TEXT ===
+Debunking anchor/climbing myths, Part 1 — Alpinesavvy 
+0 
+Skip to Content
+Get skilled
+Newest Posts
+Popular Posts
+Tips Trailhead
+Anchors
+Big Wall
+Backcountry Skills
+Belay
+DIY - Gear Making & Modification
+Do This, Not That
+First Aid
+First Steps
+Gearhead's Delight
+General Mountaineering
+How Strong Is It?
+Innovative Gear
+Knots
+Mechanical Advantage
+Rappel
+Rock Climbing
+Snow & Ice Climbing
+Trip Planning
+What's in my Pack
+Wilderness Navigation
+Stay Found
+Climbing Routes - GPX Tracks
+Climbing Routes - Google Earth KML file
+Map - NW climbing peaks
+Map - Portland rock climbs and bouldering
+Maps - "Highest 100"
+Learn Wilderness Navigation
+Wilderness Navigation Challenge
+Trip Reports & Beta Photos
+Pacific NW Long Hiking Routes - GPX Tracks
+Base Camp
+Freeee
+Quotes
+Mountain Photos
+Tutorial Videos
+About
+Contact
+Newsletter
+Go Premium
+Premium Membership
+Premium Member Bonus Articles
+Premium Member Expert Videos
+Premium Member Gear Giveaways
+Premium Member Discounts 
+Premium Member Login Help
+Premium Member Signup
+Search 
+Login 
+ Account 
+Open Menu 
+ Close Menu 
+Get skilled
+Newest Posts
+Popular Posts
+Tips Trailhead
+Anchors
+Big Wall
+Backcountry Skills
+Belay
+DIY - Gear Making & Modification
+Do This, Not That
+First Aid
+First Steps
+Gearhead's Delight
+General Mountaineering
+How Strong Is It?
+Innovative Gear
+Knots
+Mechanical Advantage
+Rappel
+Rock Climbing
+Snow & Ice Climbing
+Trip Planning
+What's in my Pack
+Wilderness Navigation
+Stay Found
+Climbing Routes - GPX Tracks
+Climbing Routes - Google Earth KML file
+Map - NW climbing peaks
+Map - Portland rock climbs and bouldering
+Maps - "Highest 100"
+Learn Wilderness Navigation
+Wilderness Navigation Challenge
+Trip Reports & Beta Photos
+Pacific NW Long Hiking Routes - GPX Tracks
+Base Camp
+Freeee
+Quotes
+Mountain Photos
+Tutorial Videos
+About
+Contact
+Newsletter
+Go Premium
+Premium Membership
+Premium Member Bonus Articles
+Premium Member Expert Videos
+Premium Member Gear Giveaways
+Premium Member Discounts 
+Premium Member Login Help
+Premium Member Signup
+Search 
+Login 
+ Account 
+Open Menu 
+ Close Menu 
+Folder: 
+ Get skilled 
+Back 
+Newest Posts
+Popular Posts
+Tips Trailhead
+Anchors
+Big Wall
+Backcountry Skills
+Belay
+DIY - Gear Making & Modification
+Do This, Not That
+First Aid
+First Steps
+Gearhead's Delight
+General Mountaineering
+How Strong Is It?
+Innovative Gear
+Knots
+Mechanical Advantage
+Rappel
+Rock Climbing
+Snow & Ice Climbing
+Trip Planning
+What's in my Pack
+Wilderness Navigation
+Folder: 
+ Stay Found 
+Back 
+Climbing Routes - GPX Tracks
+Climbing Routes - Google Earth KML file
+Map - NW climbing peaks
+Map - Portland rock climbs and bouldering
+Maps - "Highest 100"
+Learn Wilderness Navigation
+Wilderness Navigation Challenge
+Trip Reports & Beta Photos
+Pacific NW Long Hiking Routes - GPX Tracks
+Folder: 
+ Base Camp 
+Back 
+Freeee
+Quotes
+Mountain Photos
+Tutorial Videos
+About
+Contact
+Newsletter
+Folder: 
+ Go Premium 
+Back 
+Premium Membership
+Premium Member Bonus Articles
+Premium Member Expert Videos
+Premium Member Gear Giveaways
+Premium Member Discounts 
+Premium Member Login Help
+Premium Member Signup
+Search 
+Login 
+ Account 
+Debunking anchor/climbing myths, Part 1 
+General Mountaineering 2 Popular 
+Feb 21 
+Written By John Godino 
+The anchor example below is from Dale Remsberg , a n IFMGA Certified Guide and Technical Director of the American Mountain Guides Association (AMGA). Dale posts a lot of great climbing and anchor photos that make you really think about rigging! Follow Dale on Instagram and Facebook to keep your anchor brain engaged. (Photo used with Dale’s permission.) 
+Here's a good rule of thumb when talking about different climbing techniques - Use the words “never” and “always” with restraint. If a technique is unfamiliar, it doesn’t necessarily mean that it's incorrect. Conversely, a technique you’re familiar with (and may have been using for a long time) isn’t necessarily the only valid approach - and may actually not be the best practice. Let's have a look at some long-running misunderstandings, myths, and hearsay, mostly related to anchor building. Maybe we can put some of these well meaning but perhaps misinformed ideas to rest. 
+There’s a lot going on with Dale’s anchor. Let’s dive in. 
+image: Dale Remsberg, https://www.instagram.com/p/B1ll_DZDtEi/ 
+1 - “You should NEVER clip carabiners or other gear into the rings/quicklinks you rappel from. Doing this can cause a nick / burr / damage on the rappel hardware, which could then damage someone’s rope.” Almost all recreational climbers use aluminum carabiners. Almost all anchor hardware is made of steel. Aluminum is a softer metal than steel, so your aluminum carabiner is never going to cause any damage to steel anchor hardware. It's like cleaning your icy car windshield with a plastic scraper; the plastic will never scratch the glass. However, the opposite can be true - a sharp edged steel bolt hanger can definitely put some nicks in an aluminum carabiner. That's one of the reasons why sport climbing quickdraws are designed to have one carabiner that always clips in the bolt, and one carabiner to clip the rope. (If you’re taking a lot of falls onto a quick draw, check the top carabiner and retire it if it's getting chewed up.) Usually, it’s also okay to clip the bolt hangers. But, this can depend on the size and configuration of the hardware. Sometimes, clipping the bolt hanger can result in the carabiner possibly being loaded over an edge of a chain link or other non-optimal manner. If you clip the bottom ring, the carabiner is almost always going to hang free and in the correct orientation.   Photo: Blue and gold carabiners clipped directly to the rappel rings. 
+image: Dale Remsberg, https://www.instagram.com/p/B1ll_DZDtEi/ 
+2 - “You should NEVER clip one carabiner to another.” (aka, metal on metal is bad) In certain situations, like chaining together several non-locking carabiners, this is correct. However, if they’re locking carabiners, and you’re right there to monitor them so they don't get loaded in a weird way, clipping one carabiner to another is fine. Big wall climbers do this all the time; a large HMS “pearabiner” gets clipped to each belay bolt, and then many subsequent carabiners may get added onto that first one. Photo: One locking carabiner as the master point, and two more locking carabiners clipped into that. 
+image: Dale Remsberg, https://www.instagram.com/p/B1ll_DZDtEi/ 
+3 - “You should ALWAYS use locking carabiners everywhere when building anchors.” The carabiners clipped to the individual pieces of protection in an anchor do not need to be lockers. It’s nice to have your master point carabiner be a locker, but if you don't have one, two regular carabiners clipped opposite and opposed is okay also. Key point: use a locking carabiner (or at least two opposite and opposed standard carabiners) at any sort of critical link, if the failure of that link would be YGD (Yer Gonna Die). If you’re in an instructional setting, and building a top rope anchor that’s going to have multiple climbers, you’re probably not going to be there to regularly inspect it. In this case, many people will choose to use locking carabiners everywhere, and that's fine. ﻿ Hey, and even on a multi pitch anchor like this, if it gives you greater peace of mind, and you have gear to do so (5 lockers) it's completely fine if you want to put lockers on every component of the anchor. But also know that it's fine if you want to rig it as shown. Photo: The blue and gold carabiners clipped into the rappel rings are not locking. This is okay, because it's not a critical link. 
+image: Dale Remsberg, https://www.instagram.com/p/B1ll_DZDtEi/ 
+4 - “A statically equalized, cordelette style anchor should ALWAYS have an overhand or figure 8 knot to make the master point.” This has been the standard approach for a long time. But depending on your circumstances, there might be better options. You can use a clove hitch or a girth hitch at the master point also. Why do this? Uses less sling material, so it works when you might only have a single length runner Easier to untie after it's been loaded Easier to untie if hands are sore and/or cold, or if you’re wearing gloves Keeps the master point carabiner properly oriented; it can never spin and become cross loaded Photo: girth hitch at the master point. 
+image: Dale Remsberg, https://www.instagram.com/p/B1ll_DZDtEi/ 
+5 - “There's something wrong with an anchor if it doesn’t have a shelf.” A shelf on a “cordelette style” anchor is a convenience, not a requirement. Strength of the placements and load distribution can be considered the most important components of an anchor. A shelf is optional. There are lots of acceptable anchors, like this one, that don’t have a shelf. Photo: A girth hitch or clove hitch at the master point doesn’t provide a ready-made shelf. That’s okay. 
+image: Dale Remsberg, https://www.instagram.com/p/B1ll_DZDtEi/ 
+6 - “You should ALWAYS use a tether / leash / PAS / Purcell prusik as your primary attachment to the anchor.” Well, fortunately this concept is not nearly as widespread as a few years ago, which is a fine thing. Whenever possible, you should use the climbing rope to attach yourself to the anchor. The rope is the strongest and most dynamic / stretchy part of your climbing gear, so use it! Only use a tether / leash / PAS for those times when you can’t use the rope, such as when you’re rappelling, when you’re part of a larger team and using the rope is maybe not practical, or when you're big wall climbing and the rope is otherwise occupied. Photo: The clove hitch on the bottom right carabiner directly connects the climber to the anchor master point with the rope. 
+image: Dale Remsberg, https://www.instagram.com/p/B1ll_DZDtEi/ 
+7 - “All parts of an anchor ALWAYS need to be redundant.” Redundancy in anchors can be thought of as: if one single component fails, entire anchor does not fail. This is generally a good policy, but it doesn't always apply to every component. In the photo, several parts of the anchor are not redundant - each of the 3 gold locking carabiners, and the rope. At some point, you need to have some faith in your gear. One locking carabiner in good condition, with the gate securely closed? Like the three lockers in the bottom half of the anchor? Good to go. A locking carabiner in good condition, made by a reputable manufacturer, tested to the highest requirements, and properly locked and loaded along the spine has never failed in the history of climbing, as far as I've heard. So, it's something you can rely upon as a single non-redundant connection. Here's a complete article on the issue of redundancy in anchors , if you want to take a deeper dive. 
+John Godino 
+Previous 
+ Previous 
+What angle is best for ice screws? 
+Next 
+ Next 
+Debunking anchor/climbing myths, Part 2 
+Join my email - get a Premium Article sampler 
+Newsletter Block 
+This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab.
+I’d like to send you a special link to nine of the most popular articles on my Premium Member pages, AND a short weekly email with a few quick tips to help you climb better, safer and smarter. Sound good? Schweeeeeeet! ( Please add “ climb@alpinesavvy.com ” to your Contacts, so my emails land in your Inbox and not the spam / promotions folder.) Enter your email below. Thanks! I respect your privacy. I'll never sell your personal info. Unless you get really famous. Then I might. We can talk then. =^) Privacy Policy 
+First Name 
+Last Name 
+Email Address 
+Sign Up 
+Thank you joining my email list. Here’s a link to the Premium Member article sampler. I hope you find these useful. 
+Warning: Climbing is dangerous. This website offers information and ideas (not advice) intended to reduce your risk when climbing. Many of the tips here are appropriate only for those with prior experience. All climbers need proper training and equipment, and to take personal responsibility for their choices. In-person training from a qualified instructor is strongly recommended for any technique that, if you do it wrong, could result in serious injury or death. If you use any of the ideas or information presented here, you acknowledge that the technique may be inaccurate or out of date, and you agree that Alpinesavvy LLC is not responsible or liable for any injury (or worse) that might result from you using the techniques presented here.

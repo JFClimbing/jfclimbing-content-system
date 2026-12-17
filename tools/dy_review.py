@@ -91,8 +91,19 @@ def parse(cards):
 
 
 def num(v):
+    """解析抖音数值：'1599' / '3.3万' / '1.2w' / '55.32%'
+
+    ⚠️ 旧实现是 str(v).replace("万", "0000")，会把 '3.3万' 变成 '3.30000' → 3.3，
+    相差 10000 倍，导致区间判定、偏差百分比、中位/最高/最低汇总全部失真。
+    """
     try:
-        return float(str(v).replace("%", "").replace(",", "").replace("万", "0000"))
+        s = str(v).strip().replace("%", "").replace(",", "")
+        mult = 1.0
+        for suffix, m in (("亿", 1e8), ("万", 1e4), ("w", 1e4), ("W", 1e4)):
+            if s.endswith(suffix):
+                mult, s = m, s[: -len(suffix)]
+                break
+        return float(s) * mult
     except Exception:
         return None
 
@@ -149,6 +160,7 @@ def print_diff(old, new):
 def auto_check(posts, force=False):
     """扫登记表，把到期/已到期的预测与实测对比"""
     if not os.path.exists(REG):
+        print(f"⚠️ 找不到预测登记表，跳过自动对答案：{REG}")
         return
     reg = json.load(open(REG, encoding="utf-8"))
     today = datetime.date.today().isoformat()
@@ -162,17 +174,22 @@ def auto_check(posts, force=False):
     print("🎯 自动对答案")
     print("=" * 72)
     for it in due:
-        hit = None
-        for p in posts:
-            if it["match"] in p["title"]:
-                hit = p
-                break
+        hits = [p for p in posts if it["match"] in p["title"]]
+        if len(hits) > 1:
+            # match 写宽了会命中别的集（例如 "快挂" 命中扁带那条）。对错集的
+            # 数据比不对答案更糟：取标题最短的一条，并提示把 match 改精确。
+            hits.sort(key=lambda p: len(p["title"]))
+            print(f"⚠️ {it['title']} 的 match「{it['match']}」命中 {len(hits)} 条作品，"
+                  f"已取最精确的一条：{hits[0]['title'][:30]}")
+            print(f"   请到 data/prediction_registry.json 把该条 match 改长、改唯一。")
+        hit = hits[0] if hits else None
         if not hit:
             print(f"\n⏳ {it['title']}  —— 还没发（计划 {it['published']}）")
             continue
         print(f"\n📌 {it['title']}   （对答案日 {it['check_at']}）")
         for mk, pred in it["metrics"].items():
-            act = hit["raw"].get(mk, "-")
+            # 优先取已解析好的 num，raw 只作兜底，避免再踩 "3.3万" 换算
+            act = (hit.get("num") or {}).get(mk, hit.get("raw", {}).get(mk, "-"))
             rng = (it.get("range") or {}).get(mk)
             ok = ""
             an = num(act)

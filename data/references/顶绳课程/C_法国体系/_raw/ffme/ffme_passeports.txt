@@ -1,0 +1,705 @@
+SOURCE_URL: https://www.ffme.fr/escalade/formation-escalade/passeports/
+FINAL_URL: https://www.ffme.fr/escalade/formation-escalade/passeports/
+HTTP_STATUS: 200
+FETCHED: 2026-10-14
+=====
+Passeports escalade - FFME
+Escalade
+Ski-alpinisme
+Montagne/canyon
+Loisir et stages
+FFME
+Emploi / Formation
+Partenaires
+Médias
+Mes Espaces
+Menu
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation compétitions escalade
+Equipe de France d’escalade
+Roc aventure programme
+Sites naturels
+Sites naturels d’escalade
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+Assistance à Maîtrise d’Ouvrage
+P’tits grimpeurs
+Stages
+Fiches techniques
+Ski-alpinisme
+Montagne / Canyon
+Loisir et stages
+FFME
+Fédération
+Présentation
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Santé
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Contact
+Formation
+Organisation
+Présentation de l’organisme de formation de la FFME
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires emploi
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Partenaires
+Médias
+FFME.SHOP
+Le Centre de Formation par Apprentissage (CFA)
+Présentation
+Se développer
+Compétitions et haut niveau
+Escalade
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Ski-Alpinisme
+Accueil
+Présentation
+Compétition
+Calendrier national
+Résultats
+Coupe de France
+Organiser
+Officiels
+Les équipes jeunes
+Textes et règlements
+Equipe de France
+Stages
+Fiches techniques
+Montagne/Canyon
+Accueil
+Alpinisme
+Equipes nationales
+Expéditions
+Stages
+Fiches techniques
+Canyon
+Pratiquer
+Canyon attitude
+CCI
+Stages
+Sites de pratique
+Fiches techniques et normes
+La Commission nationale canyonisme
+Randonnée montagne
+Raquette à neige
+Ski de randonnée
+FFME
+La fédération
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Fiches médicales
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations / Prestation de service
+FFME.SHOP
+Mes Espaces
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Formation
+Organisation
+Présentation de l’organisme de formation
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Médias
+Presse
+Chiffres clefs
+Photos
+Loisir et stages
+Présentation
+Promouvoir les activités
+Agenda loisir
+Stages montagne et escalade
+Passeports escalade
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Se licencier
+FFME.SHOP Pratiquer
+Passeports Escalade
+Transition du catalogue vers myFFME
+Depuis le 01/07/2026, le catalogue des formations fédérales (toutes sessions et tous territoires confondus) est disponible sur myFFME : https://www.myffme.fr/passeports
+Les sessions de formation qui avaient été ouvertes avant le 01/07/2026 restent accessibles sur cette page. Si vous ne trouvez pas de session sur cette page, pensez à vérifier le catalogue myFFME avant de contacter la structure organisatrice.
+La FFME gère des activités qui s’apprennent dans un milieu riche, quelquefois incertain, qu’il convient de connaître et de respecter.
+La formation du pratiquant en matière de sécurité ou de préservation de ce milieu se fait dans les clubs.
+La progression proposée par les passeports vise à structurer ces apprentissages. Elle s’intègre à tous les programmes d’animation, qu’ils soient à destination des licenciés ou des pratiquants occasionnels.
+Passeport blanc
+3a 4b
+Toujours calme et concentré quand je réalise une manip'
+Je grimpe en haut du mur, je redescends en m’amusant et j’invente des blocs difficiles pour mes partenaires
+Module sécurité blanc
+Adopté une attitude "sécu-compatible"
+Rester concentré et vigilant quand je réalise une technique de sécurité
+Ne pas distraire un grimpeur réalisant une manoeuvre de sécurité
+Communiquer avec mon assureur en utilisant un vocabulaire adapté
+Mesurer l’importance de mon rôle d’assureur
+ME PRÉPARER À GRIMPER
+Mettre correctement mon harnais (ajusté, par-dessus les vêtements)
+Passer ma corde aux points d’encordement, tresser le noeud en huit en serrant les passants et le sécuriser par un noeud d’arrêt
+Vérifier mon équipement et mon encordement et les faire vérifier par mon assureur
+Attendre le feu vert du moniteur pour grimper
+Communiquer avec l’assureur en haut de voie ou en cas de problème
+ASSURER
+Installer correctement la corde dans le frein d’assurage, placer ce dernier sur le pontet et verrouiller le mousqueton de sécurité
+Vérifier mon système d’assurage et le faire vérifier par le grimpeur et le moniteur
+Me positionner proche de la SAE mais hors de la zone de chute de grimpeurs
+Manipuler la corde sans hésitation et de manière à toujours conserver une main derrière le frein
+Assurer la montée du grimpeur en moulinette en conservant la corde tendue, mais sans le treuiller
+Descendre mon partenaire à vitesse modérée
+Bloquer le grimpeur à sa demande, en cas de chute et en fin de voie sans être déséquilibré
+Module éco-responsabilité blanc
+Porter une tenue correcte, adaptée à l’escalade
+Respecter
+mon moniteur
+l’activité de mes camarades (ne pas les distraire)
+les installations et les autres utilisateurs de la salle
+les consignes et les règles
+Rester attentif pendant les explications
+Module difficulté blanc
+PROGRESSER
+Grimper des voies aux profils variés en utilisant des poussées
+de jambes (et non des tractions)
+PRENDRE CONFIANCE
+Me déplacer de plus en plus haut en maîtrisant mon appréhension
+M’asseoir dans le baudrier, relâché, après avoir vérifié que l’assureur m’a pris en charge
+Redescendre en moulinette équilibré et relâché
+Module bloc blanc
+PROGRESSER
+Me déplacer dans toutes les directions (montée, oblique, traversée) en utilisant des solutions variées
+Grimper des passages aux profils variés en valorisant les poussées de jambes
+Choisir un itinéraire de descente facile et descendre relâché
+ME PROTEGER
+Dans l’attente de mon tour, ne pas stationner sous les grimpeurs
+Ne pas grimper au-dessus d’autres grimpeurs
+Vérifier que la surface de réception n’est pas encombrée
+Amortir la réception d’un petit saut ou d’une petite chute
+Ne pas courir sur les tapis
+Discipline
+Session passeport
+Date
+Lieu
+Prix
+Pas de session proposée en ce moment
+Passeport jaune
+4a 5b
+La poubelle, c'est pas pour la déco !
+Je progresse : je grimpe en tête et j'installe la corde en moulinette.
+Module sécurité jaune
+ME PREPARER A GRIMPER
+- Vérifier l’agencement des tapis en pied de voie
+- Ne jamais laisser ma corde derrière la jambe lorsque je grimpe
+- Trouver une position confortable pour mousquetonner ma corde
+- La passer dans toutes les dégaines, dans le bon sens
+- Placer correctement ma corde dans un système d’assurage de descente libre en haut de voie
+- Me réceptionner lors d’une chute de faible hauteur, en moulinette corde molle
+ASSURER
+- Préparer correctement la corde pour qu’elle "file" sans noeud et sécuriser le brin libre
+- Bien me positionner pour assurer, afin de voir et entendre le grimpeur
+- Donner de la corde et en reprendre en fonction des actions du grimpeur, sans le gêner
+- Arrêter une petite chute
+Module éco-responsabilité jaune
+La poubelle, c’est pas pour la déco !
+- Préserver la propreté et l’intégrité de la salle
+- Éviter tout gaspillage
+- Prendre soin du matériel confié et le ranger, lover une corde
+- Entretenir mes chaussons
+- Respecter les consignes et les règles
+Module difficulté jaune
+"Je progresse : je grimpe en tête et j’installe la corde en moulinette."
+PROGRESSER
+- Repérer le cheminement général d’une voie
+- Utiliser des solutions variées telles que pousser sur une jambe,
+- changer de pied, croiser les mains, attraper une prise au vol…
+PRENDRE CONFIANCE
+- Me déplacer avec aisance en hauteur
+- Me confier à la corde après avoir vérifié que l’assureur m’a pris en charge (communication)
+- Ne pas me laisser impressionner par le risque de chute
+Module bloc jaune
+PROGRESSER
+- Utiliser une prise oblique et aller chercher une prise de main un peu éloignée
+- Repérer et utiliser des solutions telles que pousser sur une ou deux jambes, changer de pied ou de main, croiser les mains, attraper une prise au vol…
+ME PROTEGER
+- Circuler dans la salle sans passer sous les grimpeurs
+- Vérifier l’agencement des tapis
+- Apprécier les hauteurs à ne pas dépasser
+- Anticiper la manière dont je risque de chuter et vérifier la qualité de la zone de réception
+- Demander au moniteur une parade si j’en éprouve le besoin
+- Privilégier la désescalade, si possible par un itinéraire de descente
+- Amortir de manière tonique la réception d’un saut et en SAE, enchaîner avec une chute arrière ou un roulé-boulé
+Discipline
+Session passeport
+Date
+Lieu
+Prix
+Pas de session proposée en ce moment
+Passeport orange
+4c 5c
+Renouveler les blocs et les voies, c’est renouveler le plaisir de grimper.
+Module sécurité orange
+ADOPTER UNE ATTITUDE "SÉCU-COMPATIBLE"
+Avoir un comportement compatible avec une gestion
+autonome de la sécurité
+GRIMPER
+- Me réceptionner lors d’une chute de faible amplitude (à un point d’assurage suffisamment haut
+dans la voie pour bénéficier de l’élasticité de la corde et d’une bonne surface de réception)
+ASSURER
+Assurer en anticipant les actions du grimpeur (donner et reprendre de la corde en fonction de ce que va faire le grimpeur)
+- Freiner et arrêter une chute de façon dynamique
+- Assurer à deux (avec un frein autobloquant) un grimpeur en vitesse
+Module éco-responsabilité orange
+- M’échauffer de manière autonome, en augmentant progressivement l’intensité, jusqu’à atteindre celle que je souhaite mettre en oeuvre pendant ma séance
+- M’étirer de manière autonome
+- Maîtriser mes émotions et contrôler mes réactions
+- Participer au rangement de la salle et du matériel collectif
+- et toujours, respecter les consignes et les règles
+Module difficulté orange
+PROGRESSER
+- Réaliser des mouvements obligatoires :
+• oppositions sur des prises de main verticales,
+• mouvements d’amplitude,
+• mouvements d’équilibre,
+• adhérences ponctuelles…
+- Dans des sections de voies athlétiques :
+• repérer un enchaînement de prises de main lors d’une lecture préalable,
+• grimper relâché et m’économiser en grimpant dès que possible bras tendus, de profil…
+- En moulinette dans des voies faciles, grimper de manière dynamique et fluide, de plus en plus vite (introduction à la vitesse)
+PRENDRE CONFIANCE
+- Réaliser, au niveau des amarrages, des pas difficiles
+- Dépasser mon appréhension pour accepter de voler dans le mouvement
+Module bloc orange
+PROGRESSER
+Dans des passages plus raides :
+• réaliser des oppositions sur des prises de main verticales et des prises de pied obliques,
+• réaliser des mouvements d’amplitude,
+• gérer des déséquilibres (portes, déséquilibres latéraux),
+• charger les petites prises de pied
+• explorer les mouvements dynamiques sans les mains (skate mouv’) et les mouvements d’équilibre sur volumes
+- Lire avec attention les passages pour trouver la solution, déjouer les pièges, ne pas m’arrêter au milieu d’un passage athlétique
+• repérer les prises lors d’une lecture préalable du bloc
+• chercher les prises cachées si je ne comprends pas la solution
+• dans un passage très intense , repérer à l’avance une succession de prises de main cohérente
+ME PROTEGER
+- Prévenir les autres de mon essai
+- Parer un grimpeur quand c’est nécessaire
+Discipline
+Session passeport
+Date
+Lieu
+Prix
+Pas de session proposée en ce moment
+Passeport vert
+5a 5c
+Pas si facile de grimper en site naturel, mais quel bonheur d’avoir persévéré, de réussir et de savourer la vue depuis le sommet de la voie !
+Module sécurité vert
+ADOPTER UNE ATTITUDE "SÉCU-COMPATIBLE
+- Faire preuve d’humilité pour me familiariser à ce nouveau terrain de jeu, mais aussi de persévérance
+- Chercher les informations utiles pour ma sécurité dans le topo-guide (difficulté, hauteur de la voie
+par rapport à la longueur de ma corde, nombre de dégaines… )
+- Mesurer l’engagement de la voie et savoir renoncer
+- Faire un contrôle approfondi de mon matériel avant de commencer
+- Toujours porter un casque en site naturel
+ME PRÉPARER À GRIMPER
+- En fonction du cheminement de la voie, placer mes dégaines dans le bon sens
+- Effectuer la manoeuvre de haut de voie sur maillon rapide pour redescendre en moulinette en étant toujours assuré
+- Communiquer avec l’assureur, particulièrement lors de la manoeuvre de haut de voie, mais aussi lors de la descente pour récupérer les dégaines
+ASSURER
+- Protéger ma corde de la poussière pendant l’assurage (sac à corde)
+- À partir du 3ème point, me déplacer éventuellement pour pouvoir suivre la progression du grimpeur tout en conservant ma stabilité
+- Ne jamais lâcher la corde ni relâcher mon attention tant que le grimpeur n’est pas de retour au sol
+- Communiquer avec le grimpeur
+Module éco-responsabilité vert
+- Respecter les accès, les propriétés, ainsi que les réglementations d’accès aux sites naturels d’escalade
+- Ne laisser aucune trace de mon passage en site naturel (ramasser les déchets…)
+- Utiliser les topos-guide
+- Répondre aux besoins du club en fonction de mes capacités (ouverture, encadrement, organisation, compétition, co-voiturage, etc.)
+Module difficulté vert
+ME PROTEGER
+- Résoudre les problèmes posés par les exigences spécifiques des sites naturels :
+• utiliser les reliefs inhabituels : fissures, dièdres, écailles, vires
+• repérer et prendre confiance dans les petits reliefs susceptibles de servir de prises de pieds
+• réaliser tous les mouvements de mon répertoire (mouvements d’amplitude, oppositions, déséquilibres) sur ces petits appuis
+• dans ce nouveau cadre de référence, repérer les prises, reconnaître les mouvements et évaluer leurs exigences
+• repérer le cheminement de la voie, les passages difficiles et la qualité des surfaces de réception
+• réaliser des voies faciles très rapidement pour développer ma coordination et gérer le conflit vitesse/précision (vitesse en moulinette)
+PRENDRE CONFIANCE
+- Apprivoiser la hauteur et l’engagement, plus marqués en SNE qu’en SAE, pour pouvoir évoluer sans stress et me faire plaisir !
+Module bloc vert
+PROGRESSER
+- M’adapter aux exigences des sites de blocs naturels :
+• porter beaucoup d’attention aux reliefs susceptibles de servir de prises de pieds
+• prendre confiance dans ces adhérences, grattons et autres bossettes
+• réaliser tous les mouvements de mon répertoire (mouvements d’amplitude, oppositions, déséquilibres) sur ces petits appuis
+• résoudre les problèmes posés par des reliefs inhabituels tels que fissures, écailles, dièdres, vires…
+• dans ce nouveau cadre de référence, repérer les prises, reconnaître les mouvements et évaluer leurs exigences
+• si je ne comprends pas la solution, repérer les surfaces lisses pouvant servir de prise
+ME PROTEGER
+- Appliquer les mêmes règles de prévention qu’en SAE (s’échauffer, boire, s’étirer…)
+- Repérer l’itinéraire de descente avant de m’engager
+- Utiliser et positionner un (ou plusieurs) crash-pad(s), pour la montée, comme pour la descente
+- Anticiper la zone de chute et vérifier la qualité de la surface de réception
+- Parer un partenaire dans un dévers, à faible hauteur du sol
+Discipline
+Session passeport
+Date
+Lieu
+Prix
+Pas de session proposée en ce moment
+Passeport bleu
+5c 6b
+Module sécurité bleu
+évaluation en SNE.
+"J’apprends et je répète les manoeuvres de relais et de rappel."
+évaluation en SNE.
+PRENDRE CONFIANCE
+- Remonter au dernier point mousquetonné après une chute en dévers ou surplomb
+- Récupérer les dégaines en descendant d’une voie déversante ou désaxée (téléphérique)
+ASSURER MA SECURITE
+- Réaliser la manoeuvre de haut de voie avec dés-encordement puis ré-encordement
+- Effectuer une manoeuvre de réchappe dans une voie déversante ou surplombante
+- Si la descente en moulinette présente des frottements importants :
+• installer un relais de haut de voie sur deux points reliés
+• fermer la cordelette de l’autobloquant par un double noeud de pêcheur
+• réaliser un machard
+• installer sur le relais ma corde en double et descendre en rappel auto-assuré
+• rappeler ma corde dans de bonnes conditions (brins séparés, en limitant les risques d’accrochage)
+- Installer un relais sur deux points reliés pour faire monter mon partenaire
+Module éco-responsabilité bleu
+- Connaître et respecter mes limites pour me préserver
+- M’investir dans les compétitions officielles en tant que compétiteur et/ou officiel
+- Réagir correctement en cas d’accident (rassurer, sécuriser, alerter les secours)
+Module difficulté bleu
+évaluation en SNE.
+PROGRESSER
+Dans les sections raides,
+• coordonner la poussée des jambes avec l’action des bras avec le plus de relâchement possible
+• m’économiser en grimpant dès que possible bras tendus, de profil…
+• éviter de m’arrêter dans une situation éprouvante (pour les bras ou les avant-bras) :
+- repérer une succession de prises de main et les attribuer à chaque main,
+- grimper avec détermination entre deux repos,
+- prendre le temps de bien me placer pour mousquetonner rapidement
+• travailler la rapidité d’exécution des mouvements, lire et mémoriser les passages en escalade de vitesse
+RESTER CONFIANT
+- Rester concentré
+- Ne pas régresser
+- Me battre dans les voies raides, aux difficultés homogènes mais soutenues
+Module bloc bleu
+PROGRESSER
+En extérieur comme en SAE :
+• réaliser des mouvements dynamiques (conduits, jetés)
+• réaliser des mouvements d’amplitude tels que pied-main, bascule sur un genou ...
+• gérer des placements délicats (griffé, spatule, crochet, assis-talon)
+• grimper de manière rythmée dans les enchaînements de mouvements intenses
+• dans les blocs à méthode, analyser le problème pour imaginer une (ou plusieurs) solution(s) avant de tenter un essai
+• grimper à mes limites si les conditions de sécurité sont optimales
+ME PROTEGER
+- Placer le (ou les) crash-pad(s) en fonction du lieu le plus probable de chute et le (ou les) déplacer si besoin
+- Parer aux épaules
+Discipline
+Session passeport
+Date
+Lieu
+Prix
+Pas de session proposée en ce moment
+Passeport Grands espaces
+Pour grimper en grandes voies je dois maitriser de nouvelles techniques
+Pour obtenir un niveau de Passeport Grands espaces, je dois valider ce module en plus du Passeport souhaité (bleu et supérieur)
+Module sécurité
+ECO-RESPONSABILITE
+Conserver de la marge en grandes voies
+Gérer un incident et/ou un accident en grande voie (évaluer la situation pour communiquer de bonnes informations, rester calme, rassurer, sécuriser et alerter les secours)
+Prendre en compte les autres cordées et si besoin s’entre-aider
+ME PREPARER
+Prendre des informations sur l’accès, l’itinéraire et la descente
+M’informer des conditions météo et m’adapter
+Choisir mon itinéraire et prévoir ma logistique en fonction des conditions
+Choisir le matériel adapté, le répartir dans la cordée et l’organiser
+PRENDRE CONFIANCE
+- M’accoutumer à la hauteur et au vide
+- M’engager dans les mouvements malgré l’espacement des points
+ASSURER MA SECURITE
+- M’encorder avec une corde à double et l’utiliser efficacement pour limiter le tirage
+- Évaluer la qualité de l’équipement de ma voie
+- Installer un relais sur deux points d’amarrage reliés pour une progression en réversible et en leader fixe
+- Réaliser un noeud de cabestan pour m’auto-assurer
+- Assurer un ou deux seconds avec un système d’assurage adapté
+- Installer un rappel en reliant deux cordes
+- Enchaîner les rappels
+- Effectuer une manoeuvre de réchappe en paroi en cas de repli
+- Aider un second de cordée
+GERER UNE ESCALADE DE PLUSIEURS LONGUEURS
+- Produire et gérer un effort long
+- Me préserver pour durer (confort, vêtement, boisson, nourriture, etc.)
+Discipline
+Session passeport
+Date
+Lieu
+Prix
+Pas de session proposée en ce moment
+Passeport violet
+6a 6c
+Module éco-responsabilité violet
+"Pour mes déchets et ceux des autres, je n’attends pas la journée clean-up" !
+- Appliquer les gestes "éco-responsables" (choix du moyen de transport, choix d’équipements recyclables, etc.)
+- Grimper à mes limites si les conditions de sécurité le permettent
+- "J’ai participé à au moins une compétition officielle de niveau départemental"
+Module difficulté violet
+" 6b+, 6c, je viens de franchir un cap ! "
+PROGRESSER
+- Dans les sections raides et soutenues, adopter une stratégie de "fainéant" :
+• grimper relâché, souffler
+• optimiser les repos pour me reposer et anticiper la suite,
+• entre les repos, ne pas traîner, toujours avancer…
+- Dans les voies "à vue" :
+• grimper assez concentré et déterminé pour
+- oublier l’engagement,
+- ne pas régresser,
+- ne pas laisser la place au doute.
+- Pour travailler une section de voie :
+• optimiser les solutions des passages qui m’ont posé problème,
+• mémoriser emplacements des prises et solutions,
+• grimper concentré et déterminé…
+- Pour me faire plaisir et me lâcher, pratiquer la vitesse
+- Soutenir la répétition d’efforts importants
+- "J’ai participé à au moins une compétition officielle de niveau départemental."
+Module bloc violet
+PRENDRE CONFIANCE
+- Répéter des bocs difficilement réalisés pour petit à petit banaliser leur difficulté
+PROGRESSER
+- Réaliser des mouvements qui sortent du schéma classique du "pousser-tirer" : tirer sur un talon,
+transformer une prise en appui, réaliser des oppositions complexes, run and jump…)
+- Produire des efforts très intenses sur de brèves durées
+- Affiner placements et trajectoires pour dépasser mes limites physiques
+- Réaliser mes essais concentré, confiant et déterminé
+PROTEGER
+- En extérieur, agencer plusieurs crash-pads pour se protéger de réceptions délicates (ou de chutes de grande hauteur)
+Discipline
+Session passeport
+Date
+Lieu
+Prix
+Pas de session proposée en ce moment
+Passeport rouge
+6b 7a
+Module éco-responsabilité rouge
+- Connaître les diverses mesures de protection des sites
+- Participer à la gestion et à l’entretien des sites
+- Me donner les moyens de progresser dans tous les styles
+Module difficulté rouge
+"J’ai participé à au moins une compétition officielle de niveau régional."
+PROGRESSER
+Dans les sections raides et soutenues :
+• rythmer mon escalade,
+• doser mes efforts en me relâchant après les mouvements intenses
+• récupérer de mes efforts dès que la voie le permet
+• même au taquet, essayez encore un mouvement, puis un autre…
+- Dans les voies à vue :
+• me réorganiser (ou redescendre vers un repos proche) si mon projet échoue
+- Soutenir la répétition d’efforts très intenses
+- Pour me faire plaisir et gagner en célérité et explosivité, continuer la vitesse
+- J’ai réalisé au moins 20 voies du niveau exigé ou supérieur, réparties sur au moins 5 sites sportifs différents (attestation du club)
+PRENDRE CONFIANCE
+Partir dans une voie dans les meilleures conditions possibles (bien échauffé, matériel préparé, après lecture et visualisation, niveau de tonicité adapté, confiance, concentration et détermination)
+Module bloc rouge
+PROGRESSER
+- Réaliser des réponses dans des positions inhabituelles (ex. : corps à l’horizontale),
+- Réaliser des mouvements aux trajectoires complexes,
+- Utiliser les déséquilibres pour progresser,
+- Sortir du cadre pour trouver la solution
+- Optimiser les saisies pour développer plus de force,
+- Toujours affiner placements et trajectoires pour dépasser mes limitations physiques
+- Continuer à charger les pieds malgré de hautes intensités de mouvements
+- Produire des efforts d’intensité maximale sur quelques mouvements
+ME PROTEGER
+En extérieur, combiner les moyens pour sécuriser une chute éventuelle en fonction de la configuration du bloc, de sa hauteur, des mouvements envisagés ou des chutes prévisibles, de la qualité de la zone de réception et d’obstacles éventuels
+Discipline
+Session passeport
+Date
+Lieu
+Prix
+Pas de session proposée en ce moment
+Passeport noir
+7b 8a
+Module bloc noir
+- Avoir un niveau de performance en bloc ou être classé dans les 26 premiers.ières du championnat de France bloc senior
+- Avoir réalisé 10 blocs du niveau exigé ou supérieur
+Module difficulté noir
+- Avoir un niveau de performance en difficulté ou être classé dans les 26 premiers.ières du championnat de France difficulté senior
+- Avoir réalisé 10 voies du niveau exigé ou supérieur
+Module vitesse noir
+Avoir un niveau de performance en vitesse,
+• sur la voie du record (15m) d’un temps d’au plus 13,5 secondes pour les femmes ou 11,5 secondes pour les hommes ;
+• ou sur une voie classique de niveau 6b (d‘une hauteur d’au moins 11m) d’une vitesse supérieure à 0,9m/s pour les femmes ou à 1,1m/s pour les hommes.
+Discipline
+Session passeport
+Date
+Lieu
+Prix
+Pas de session proposée en ce moment
+Et aussi …
+Brevets fédéraux
+Formation professionnelle
+CQP
+DEJEPS
+Les autre formations profesionnelles
+VAE
+Fiches
+Page
+sécurité
+Fiches
+techniques
+Fiches
+santé
+Actus
+08/10/2026
+Bourse SNE
+Bourse SNE 2026 – Candidature jusqu’au 10 novembre 2026
+05/10/2026
+Coupe d'Europe de vitesse jeunes et sénior
+Festival français à Leipzig ce week-end !
+02/10/2026
+Actualités
+Retour vidéo sur le premier rassemblement des équipeurs Occitans
+02/10/2026
+Coupe d'Europe vitesse
+Place à la coupe d’Europe de vitesse à Leipzig
+02/10/2026
+Actualités
+Séminaire des officiels à Valence
+Voir + d'actus
+Grande voix
+Réseaux sociaux
+Vidéos
+Voir + de vidéos
+www.ffme.fr est un site de la fédération française de la montagne et de l'escalade
+© 2019 - FFME 2019 - reproduction interdite - Mentions légales - Crédits - Politique de confidentialité - Nous contacter

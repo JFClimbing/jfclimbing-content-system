@@ -1,0 +1,119 @@
+﻿Descendre en grande voie sur corde à simple
+Les Basiques
+En fonction de la hauteur des rappels, une descente de quelques longueurs peut s’organiser uniquement sur corde à simple ou bien sur rappels bloqués avec une corde à simple et une cordelette permettant la récupération de la corde. Pour les longs enchaînements de rappel, les cordes à double ou jumelées sont plus efficaces et limitent les risques de mauvaises manipulations.
+Avertissement
+Avertissement
+Lisez attentivement les notices techniques des produits utilisés dans ce conseil avant de le consulter. Vous devez avoir compris les informations de la notice technique pour pouvoir comprendre ce complément d’informations.
+Maîtriser ces techniques nécessite une formation et un entraînement spécifique. Validez avec un professionnel votre capacité à refaire la manipulation, seul, en toute sécurité, avant de la reproduire en autonomie.
+Nous donnons des exemples de techniques liées à votre activité. Il peut en exister d’autres que nous ne décrivons pas ici.
+Accès rapide
+Descente sur une corde installée en double
+Descente sur corde avec nœud en buté sur le relais + cordelette de récupération de la corde
+Descente sur une corde installée en double
+Dans le cas où la longueur du rappel ne dépasse pas la moitié de la longueur totale de la corde, il est possible de descendre en utilisant uniquement sa corde à simple.
+Avec un descendeur type REVERSO + autobloquant
+Passez la corde dans le maillon de rappel et équilibrez les deux brins sortant du relais. La descente se passe ensuite comme avec des cordes à double.
+Avec un GRIGRI
+Avec un GRIGRI, il n’est pas possible de descendre sur les deux brins sortant du relais. Il faut donc descendre sur un brin bloqué par un nœud en buté sur le maillon, associé à un mousqueton à verrouillage.
+La descente se fait uniquement sur le brin à l’opposé du nœud en buté, l’autre brin ne servant qu’à rappeler la corde.
+Attention, la taille du nœud doit être plus grande que la taille du maillon du relais. Si le nœud traverse le maillon, la chute sera enrayée, mais la récupération de corde sera compliquée.
+À noter, le nœud réduit légèrement la longueur de corde disponible et donc la longueur maximum du rappel.
+Remarque :
+un nœud en bout de corde est une précaution nécessaire en fonction des situations (par exemple, rappel long, mauvaise visibilité, fatigue).
+Petzl recommande de sécuriser systématiquement l’installation du rappel par un mousqueton à verrouillage relié à la corde pour verrouiller le blocage du nœud.
+Risque de passage du nœud à travers le maillon, même si le blocage semble satisfaisant.
+Descente sur corde avec nœud en buté sur le relais + cordelette de récupération de la corde
+Dans le cas où la longueur du rappel fait plus de la moitié de la longueur de la corde, il faut utiliser en complément une cordelette de récupération de la corde.
+Dans cette configuration, la descente se fait uniquement sur la corde à simple avec le GRIGRI ou le REVERSO (avec appareil ou nœud de contre-assurage).
+La corde doit être installée sur le relais avec une technique de blocage (nœud en butée sur le maillon associé à un mousqueton à verrouillage) et être reliée à une cordelette.
+La cordelette de rappel ne doit pas servir à la descente, son rôle est de permettre la récupération de la corde.
+1. Mise en place du rappel
+Chacune des techniques ci-dessous présente des avantages et des inconvénients. Il appartient à chacun d’adapter sa technique en fonction du terrain, de son matériel et de sa propre analyse des risques.
+Exemples de blocage de la corde
+Blocage sur petit maillon avec contre-assurage. Si le nœud traverse le maillon, la chute sera enrayée, mais la récupération de corde sera compliquée.
+Installation du second rappel uniquement après récupération complète de la corde.
+Ensemble volumineux favorisant les coincements de corde.
+Blocage sans nœud de jonction de corde, avec mousqueton à verrouillage automatique. Si le nœud traverse le maillon, la chute sera enrayée, mais la récupération de corde sera compliquée.
+Installation du second rappel sans faire défiler la corde dans le maillon.
+Sur maillon large, il y a un risque de mauvais positionnement du mousqueton et/ou de blocage des cordes.
+Remarque :
+un nœud en bout de corde est une précaution nécessaire en fonction des situations (par exemple, rappel long, mauvaise visibilité, fatigue).
+Petzl recommande de sécuriser systématiquement l’installation du rappel par un mousqueton à verrouillage relié à la corde pour verrouiller le blocage du nœud. Risque de passage du nœud à travers le maillon, même si le blocage semble satisfaisant.
+Attention :
+La différence de diamètre entre les brins de corde peut imposer un nœud de jonction spécifique (nœud simple avec nœud d’arrêt par exemple). Référez-vous à la notice technique.
+Les solutions de blocage sont encombrantes, attention au coincement de corde : si la corde à simple se coince hors de portée, la cordelette ne permet pas de s’assurer pour la récupération.
+Les techniques présentées ci-dessus ne sont pas adaptées à l’enchaînement rapide de nombreux rappels, car elles nécessitent de repasser toute la corde dans le maillon du relais après avoir rappelé sa corde ou de refaire des nœuds.
+2. Descente en rappel et récupération de la corde
+Avant de vous délonger du relais, mettez-vous en tension sur votre système de descente et vérifiez sa bonne installation.
+Attention à ne pas se tromper de brin. Ne pas descendre sur la cordelette.
+La cordelette de rappel sert à récupérer la corde. Il est donc important de la garder près de soi au cours de la descente et au rappel suivant.
+Pour éviter qu’elle ne s’échappe au vent ou qu’elle ne soit plus accessible lors d’un rappel décalé :
+Avec un GRIGRI : clippez la cordelette à votre anneau d'assurage via une dégaine.
+Avec un REVERSO : passez la cordelette dans la deuxième gorge de freinage.
+La récupération de la corde se fait grâce à la cordelette.
+En cas de difficulté à tirer sur la cordelette (petit diamètre, frottement...), utilisez un bloqueur pour une meilleure prise en main (BASIC, ASCENSION, TIBLOC).
+Conseils techniques - Escalade en grande voie
+Nœuds
+Nœuds
+Vidéo - Rangement d'un nœud autobloquant
+Vidéo - Rangement d'un nœud autobloquant
+Assurer en grande voie sur corde à simple avec un GRIGRI
+Assurer en grande voie sur corde à simple avec un GRIGRI
+Force de choc et facteur de chute - théorie
+Force de choc et facteur de chute - théorie
+Évolution de la longueur de ma corde après usage
+Évolution de la longueur de ma corde après usage
+Vidéo - Assurer avec le REVERSO
+Vidéo - Assurer avec le REVERSO
+Mousqueton à vis bloqué verrouillé
+Mousqueton à vis bloqué verrouillé
+Position mains libres avec GRIGRI, GRIGRI + et NEOX
+Position mains libres avec GRIGRI, GRIGRI + et NEOX
+Nœuds autobloquants
+Nœuds autobloquants
+Anneau d’assurage et points d’encordement : où placer ma longe, mon appareil d’assurage et ma corde ?
+Anneau d’assurage et points d’encordement : où placer ma longe, mon appareil d’assurage et ma corde ?
+Principaux dangers lors de l'utilisation d'une corde
+Principaux dangers lors de l'utilisation d'une corde
+Conséquences d'une mauvaise gestion du tirage sur une chute
+Conséquences d'une mauvaise gestion du tirage sur une chute
+Pitons
+Pitons
+Vérification des ancrages sur rocher, glace ou mixte.
+Vérification des ancrages sur rocher, glace ou mixte.
+Corde trop courte : attention danger !
+Corde trop courte : attention danger !
+Progression en escalade artificielle
+Progression en escalade artificielle
+Descendre en rappel
+Descendre en rappel
+Grimper en réversible
+Grimper en réversible
+Nœud de jonction pour brins de corde de rappel
+Nœud de jonction pour brins de corde de rappel
+Vidéo - Comment gérer sa corde au relais ?
+Vidéo - Comment gérer sa corde au relais ?
+Gestuelle universelle pour bien utiliser un appareil d'assurage
+Gestuelle universelle pour bien utiliser un appareil d'assurage
+Assurage du second avec MICRO TRAXION ou NANO TRAXION, attention à toute chute
+Assurage du second avec MICRO TRAXION ou NANO TRAXION, attention à toute chute
+Vidéo - Comment plier sa corde pour la mettre sur un sac à dos
+Vidéo - Comment plier sa corde pour la mettre sur un sac à dos
+PARTNER CHECK
+PARTNER CHECK
+Construction du relais et assurage en grande voie équipée
+Construction du relais et assurage en grande voie équipée
+Vidéo - Hissage de sac en grande voie avec PUR LINE
+Vidéo - Hissage de sac en grande voie avec PUR LINE
+Comment plier sa corde ?
+Comment plier sa corde ?
+Vidéo - Comment faire un anneau de Prusik pour le rappel ?
+Vidéo - Comment faire un anneau de Prusik pour le rappel ?
+En cours de consultation
+Descendre en grande voie sur corde à simple
+Descendre en grande voie sur corde à simple
+Vidéo - Le plus mauvais assureur du monde
+Vidéo - Le plus mauvais assureur du monde
+Diapositive précédente
+Diapositive suivante
+<div class="carousel-wrapper" data-ga4-list-id="pdp-products-recos" data-ga4-list-name="

@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1200px;background:#F7F7F4;font-family:"Noto Sans SC",system-ui,sans-serif;color:#14161A;padding:34px 36px 30px}
+  .hd{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:3px solid #14161A;padding-bottom:12px;margin-bottom:22px}
+  .hd h1{font-size:31px;font-weight:900;letter-spacing:.5px}
+  .hd h1 span{color:#C98A00}
+  .hd .sub{font-size:13px;color:#6B7078;text-align:right;line-height:1.55}
+  .legend{display:flex;gap:26px;margin-bottom:18px;font-size:12.5px;color:#5E646C;align-items:center}
+  .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+  .stage{margin-bottom:14px;border:1px solid #DCDCD4;border-radius:12px;background:#fff;padding:13px 15px}
+  .stage .top{display:flex;align-items:center;gap:12px;margin-bottom:11px}
+  .stage .tag{font-size:12px;font-weight:800;color:#fff;background:#14161A;border-radius:20px;padding:4px 12px;letter-spacing:.4px}
+  .stage .name{font-size:16.5px;font-weight:800}
+  .stage .goal{font-size:12.5px;color:#6B7078;margin-left:auto}
+  .row{display:flex;gap:10px}
+  .mod{flex:1;border-radius:10px;padding:10px 11px 11px;background:#F2F2ED;border-left:4px solid #9AA0A6}
+  .mod .n{font-size:11px;font-weight:900;color:#8A9095;letter-spacing:.8px}
+  .mod .t{font-size:14.5px;font-weight:900;margin:3px 0 5px;line-height:1.25}
+  .mod .use{font-size:11.5px;color:#5E646C;line-height:1.5}
+  .mod .crit{font-size:11.5px;margin-top:6px;color:#14161A;font-weight:700}
+  .mod .crit b{color:#C98A00}
+  .A{border-left-color:#2F6FED;background:#EFF4FE}
+  .B{border-left-color:#1F9D6B;background:#EDF7F2}
+  .C{border-left-color:#C98A00;background:#FCF5E4}
+  .D{border-left-color:#C0392B;background:#FBEEEC}
+  .wide{flex:2.2}
+  .foot{margin-top:20px;display:flex;gap:22px;border-top:1px solid #DCDCD4;padding-top:14px}
+  .foot .box{flex:1;font-size:11.8px;color:#5E646C;line-height:1.6}
+  .foot .box b{display:block;font-size:12.5px;color:#14161A;margin-bottom:5px;letter-spacing:.3px}
+  .chain{font-size:12px;color:#3C4249;line-height:1.75}
+  .chain em{font-style:normal;font-weight:800;color:#14161A}
+  .arrow{font-size:11px;color:#8A9095;text-align:center;margin:2px 0 6px;letter-spacing:.2px}
+</style></head><body>
+
+<div class="hd">
+  <h1>结组技术分享 · <span>内容架构</span></h1>
+  <div class="sub">能力域 → 模块 → 判据 → 依据<br>2026-11-22 · 骄峰</div>
+</div>
+
+<div class="legend">
+  <span><i style="background:#2F6FED"></i>A 绳结系统</span>
+  <span><i style="background:#1F9D6B"></i>B 站系统</span>
+  <span><i style="background:#C98A00"></i>C 操作与保护</span>
+  <span><i style="background:#C0392B"></i>D 下降与应急</span>
+  <span style="margin-left:auto;color:#8A9095">每个模块只有一条硬判据 —— 写不出判据就不拍</span>
+</div>
+
+<div class="stage">
+  <div class="top"><span class="tag">阶段 0 · 前置</span><span class="name">单段要先会</span><span class="goal">顶绳季已覆盖</span></div>
+  <div class="row">
+    <div class="mod wide"><div class="n">PREREQ</div><div class="t">上绳 → 保护 → 下降</div><div class="use">单段顶绳或先锋上能独立走完一轮；没有这一步，多段的一切都建不稳。</div><div class="crit">判据：<b>独立完成一次完整轮次</b></div></div>
+  </div>
+</div>
+
+<div class="arrow">↓　绳结是后面所有动作的语法</div>
+
+<div class="stage">
+  <div class="top"><span class="tag">阶段 1 · 地面</span><span class="name">三个结 + 一张核对表</span><span class="goal">室内桌面，可立刻开拍</span></div>
+  <div class="row">
+    <div class="mod A"><div class="n">01</div><div class="t">双渔人结</div><div class="use">接绳：双绳绳降、绳不够长时对接</div><div class="crit">判据 <b>≤60 秒 / 结型对称 / 尾长一致</b></div></div>
+    <div class="mod A"><div class="n">02</div><div class="t">蝴蝶结</div><div class="use">绳中隔离点：破损段旁路、中间人挂点</div><div class="crit">判据 <b>两端同时受力不变形</b></div></div>
+    <div class="mod A"><div class="n">03</div><div class="t">抓结</div><div class="use">备份、上升、可调自保、救援抓绳</div><div class="crit">判据 <b>推能上 / 受力锁死 / 不咬死</b></div></div>
+    <div class="mod A"><div class="n">12</div><div class="t">出发前 9 项核对</div><div class="use">把全部技术串成一次检查</div><div class="crit">判据 <b>9 项全过并能复述</b></div></div>
+  </div>
+</div>
+
+<div class="arrow">↓　先会打结，再谈"把绳挂在站上"</div>
+
+<div class="stage">
+  <div class="top"><span class="tag">阶段 2 · 站</span><span class="name">把站搭起来</span><span class="goal">岩馆或挂片板</span></div>
+  <div class="row">
+    <div class="mod B"><div class="n">04</div><div class="t">多段的站</div><div class="use">两挂片连成三点受力，成为整段支点</div><div class="crit">判据 <b>≤10 分钟 / 误差 ≤30cm</b></div></div>
+    <div class="mod B"><div class="n">05</div><div class="t">站上自保</div><div class="use">到站先挂住自己，再腾手做别的</div><div class="crit">判据 <b>双手离开仍挂在站上</b></div></div>
+    <div class="mod B"><div class="n">06</div><div class="t">站上保护</div><div class="use">直接 / 间接 / 半直接：冲击力走站还是走人</div><div class="crit">判据 <b>能画出三种受力路径</b></div></div>
+  </div>
+</div>
+
+<div class="arrow">↓　站稳了，才有"下一段"</div>
+
+<div class="stage">
+  <div class="top"><span class="tag">阶段 3 · 操作</span><span class="name">绳怎么收、人怎么交</span><span class="goal">岩馆可模拟</span></div>
+  <div class="row">
+    <div class="mod C"><div class="n">07</div><div class="t">跟攀收绳</div><div class="use">把绳收回，准备下一段</div><div class="crit">判据 <b>收完能直接给绳不打结</b></div></div>
+    <div class="mod C"><div class="n">08</div><div class="t">交替领攀交接</div><div class="use">装备与绳的转移，换谁领攀</div><div class="crit">判据 <b>6 步不返工</b></div></div>
+    <div class="mod C"><div class="n">10</div><div class="t">双绳系统</div><div class="use">双绳绳降、减小拖拽</div><div class="crit">判据 <b>两绳不扭 / 收放同步</b></div></div>
+  </div>
+</div>
+
+<div class="arrow">↓　最后才是"下得来"</div>
+
+<div class="stage">
+  <div class="top"><span class="tag">阶段 4 · 岩场</span><span class="name">下得来，才叫爬完</span><span class="goal">必须多段线路</span></div>
+  <div class="row">
+    <div class="mod D"><div class="n">09</div><div class="t">绳降</div><div class="use">建点 / 打绳 / 抽绳，下撤或多段下降</div><div class="crit">判据 <b>抽绳一次成功 / 尾端打结</b></div></div>
+    <div class="mod D wide"><div class="n">11</div><div class="t">多段撤退</div><div class="use">天气或时间不够时安全退回，绳要能收回</div><div class="crit">判据 <b>绳完整回收 / 有备份</b></div></div>
+  </div>
+</div>
+
+<div class="foot">
+  <div class="box">
+    <b>为什么是这个顺序</b>
+    <div class="chain">
+      <em>BMC</em>：建站 → 自保 → 保护跟攀<br>
+      <em>PCIA</em>：核对与装备评估是必考，放在最后串<br>
+      <em>DAV</em>：串联建站只适用交替领攀（第 4 期要讲清前提）
+    </div>
+  </div>
+  <div class="box">
+    <b>为什么每期只给一条判据</b>
+    "练熟了"没法验证，"≤10 分钟 / 误差 ≤30cm"（<em>PCIA SPI</em>）可以。<br>
+    判据同时是：视频字幕、图文页、自测表、合集卡——一份内容四用。
+  </div>
+  <div class="box">
+    <b>每一波都收一张卡</b>
+    第 1 波：三个结 + 核对表<br>
+    第 2 波：建站判据卡<br>
+    第 3 波：收绳与交接卡<br>
+    第 4 波：下降与撤退卡<br>
+    <span style="color:#8A9095">卡＝可领取物＝涨粉钩子</span>
+  </div>
+</div>
+
+</body></html>

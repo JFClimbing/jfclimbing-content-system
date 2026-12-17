@@ -1,0 +1,468 @@
+1
+2
+3
+The sharp edges
+We will now focus on rope breakage caused by 
+sharp edges. There are mainly two mechanisms, 
+or types of force, that come into play when the 
+rope is loaded against a sharp edge.Cutting force: When the rope rests against a 
+sharp edge, the edge will assert a normal force 
+(N) perpendicular to the rope. The other force 
+at this point is the tension (cord tension) of the 
+rope (T). For those who listened closely during 
+their physics classes at school, it is obvious that 
+the greater the tension of the rope, the greater 
+the normal force from the sharp edge on the 
+rope will be. See the gure below.
+When the rope breaks
+Fortunately, climbing ropes rarely break. How-
+ever, it has happened often enough that we can 
+form a picture of the different mechanisms that 
+can lead to a rope break. In the 1960s, the safety 
+pioneer Pit Schubert from the Deutscher Alpen-
+verein (DAV)/UIAA Safety Commission started 
+collecting data on rope breaks and their causes. 
+Between 1969 and 2018 (50 years), the DAV col-
+lected information on a total of 53 cases. Add-
+ing data from the American Alpine Journal and 
+other sources, there are 128 cases of known 
+rope breaks in this period, i.e. just over two rope 
+breaks per year on average. The accident causes 
+are distributed as shown in the gure below. In 
+28% of the cases there is not enough information 
+or data to determine the cause. The dominant 
+N
+T
+T
+T
+TS
+S
+taubevegelsetaubevegelse
+Fact box #2: Old sharp edge test - the test that had to be scrapped
+Climbers with good memories who have been climbing for over 20 years may remember that for 
+a short period between 2002 and 2004, ropes were certied according to the UIAAs sharp edge 
+test. This was a test that the UIAA had developed to test the ropes ability to sustain loading over 
+a sharp edge. Ropes could be legally sold without passing the test, as it was a voluntary test that 
+rope manufacturers could apply to prove that their ropes had good sharp edge resistance. How-
+ever, the test soon proved to be unreliable. Identical ropes gave different results when tested at 
+different laboratories. The reason owed to problems with the consistency of the sharp edge that 
+the ropes were to be tested against. In the UIAA 101 drop test the rope is loaded over a 10mm 
+diameter carabiner. In the sharp edge test, this carabiner was replaced with a 90 degree sharp 
+edge. Mathematically, it is easy to describe a 90 degree angle, but in real life the edge consists of 
+metal where the atoms sit in a crystal structure. Exactly how the atoms are arranged in relation to 
+each other at the very tip of the sharp edge determines the actual sharpness. Every single time 
+a rope is tested on this edge, some atoms disappear and make the edge less sharp, even though 
+it still appears to be a perfect 90 degrees. A good analogy here is a sharp knife versus a dull knife 
+- these can rarely be distinguished from each other with the naked eye. This old sharp edge test 
+was also criticized for being unrealistic, as it did not test the ropes strength under lateral load 
+over a sharp edge. As of 1 July, 2004, this standard was scrapped as it was deemed redundant.
+cause is cutting against sharp objects (48%). This 
+can be sharp edges on the rock face, carabiners 
+that are so worn down that sharp edges have 
+formed in the metal, or more exotic causes such 
+as the rope being cut by an ice screw crank that 
+was not tilted up after placement. Rockfalls ac-
+count for 12% of the incidents, and contact with 
+chemicals 9%. Acids, especially battery acid, are 
+very harmful to the rope and such damage can 
+be difcult to see. On the other hand, gasoline, 
+Coca Cola, urine, seawater and UV radiation 
+have little effect on ropes, according to tests car
+-
+ried out by Pit Schubert. After 1982, Germany 
+saw a noticeable decrease in fatal rope breaks as 
+a result of the majority of alpine climbers switch-
+ing to double ropes, which provided redundan-
+cy in the belay system.
+How much lateral movement it will take to ful-
+ly cut the rope in this way will depend on the 
+rope load. Greater load gives greater rope drag 
+which in turn gives greater normal force and 
+thus a shorter sliding distance before the rope 
+is completely cut. Experiments done at Edelrids 
+laboratory show that increasing the rope load 
+from 80kg to 160kg reduces the sliding distance 
+before a cut happens to 1/4. Increasing the rope 
+diameter appears to have some effect on the 
+sliding distance before cutting occurs, but the 
+diameter of the rope matters much less than the 
+rope load.Shear forces: These are internal forces in the 
+rope that act perpendicularly to the length of 
+the rope. In any cross section of the rope, the 
+part of the rope to one side of the cross-section 
+will be subject to shear forces from the part to 
+the other side of the cross section. Again, if you 
+paid close attention during your physics classes 
+at school, you know that Newton said that such 
+forces are equal in magnitude and opposite in 
+direction, and that they act on every part of the 
+rope. A pair of shear forces (S) are shown in the 
+gure where a loaded rope is bent over a cara-
+biner, as happens if you fall or if you are lowered 
+from an anchor.
+If the same point on the rope now moves later
+-
+ally along the sharp edge, the normal forces will 
+make the rock cut into the rope in the same way 
+as when cutting it with a knife.
+Lateral
+movement
+Sharp edge
+Rope movement
+Rope movementT
+TT
+T
+N
+S
+S
+Heat
+Chemicals
+Falling rocks
+Unknown
+Sharp object
+48 %
+28 %
+12 %
+9 %3 %Causes of rope breaking
+Heat
+Chemical
+Falling rocks
+Unknown
+Sharp objects
+4
+5
+Shear forces commonly occur in the belay sys-
+tem, but they become very dangerous if there 
+are sharp edges on the metal that the rope 
+slides over. Especially carabiners that have been 
+in place on a route for a long time will wear from 
+repeated lower-offs. Deep grooves can form 
+in the carabiner material, and sharp edges can 
+be found in these grooves. Such grooves often 
+form in carabiners on the rst and second bolt 
+on the route, or under overhangs where the 
+rope changes direction. Such edges do not nec-
+essarily feel sharp when touched with a nger, 
+but they could be more than sharp enough to 
+damage a rope that is forcefully loaded over the 
+edge. In the worst case, it is cut completely. The 
+carabiner pictured below belonged to a perma-
+nently placed sling that was taken down from 
+the route Aloha on the crag Beachen in 2022. 
+The risk of rope damage or rope cuts on this 
+carabiner is very real.
+Non-rockfall rope cuts
+We will dig into the details of the seven reported 
+rope cuts that were not related to rockfall and 
+take a closer look at what caused each one of 
+these.June 2003, SunnmøreA low stretch rope rigged for a Tyrolean trav-
+erse broke when a teenage student reached 
+the end of the traverse. When the braking rope 
+was about to stop the nal movement, the rope 
+of the Tyrolean bounced a little up and down 
+and broke at the top anchor. The anchor at the 
+top was rigged at an angle so that the rope was 
+not allowed to run freely. Instead it was pressed 
+against the edge of the pulley. At the same time, 
+the telephone pole forming the lower anchor 
+yielded a little and kept swaying back and forth. 
+This led to continuous small tugs on the taut 
+rope while students were being lowered down. 
+At the point of breakage, there were signs of 
+melting 2-3mm into the rope, before the remain-
+ing bres in the core had failed, partly cut off 
+and partly torn. The rope had seemingly been 
+grating against the sharpened edge of the pul-
+ley. Eventually this generated enough frictional 
+heat for the edge of the pulley to melt through 
+the sheath of the rope and into some of the core 
+bres. The rope snapped when the remaining -
+bres could no longer support the load. No one 
+was injured. The pictures on this page show the 
+cut rope and the pulley that was used.
+Rope breakage due to rockfall
+This is the dominant cause of cut climbing ropes 
+in Norway. Rocks that hit the rope are either 
+released by the climbing team itself, by other 
+climbers or by natural causes.
+In many cases, cutting forces and shear forces 
+will occur simultaneously. Both types of forces 
+can contribute to rope cuts when a rope is in 
+contact with sharp edges.
+The accident database at ulykkesdatabasen.no 
+contains 17 cases of complete rope cuts. The 
+causes of these rope breaks are distributed as 
+follows:
+þÿ  
+Rockfall (10 incidents)
+þÿ  
+Load against sharp object (5 incidents)
+þÿ  
+Combination sharp/melting (1 incident)
+þÿ  
+Unknown (1 incident)Rope cut by falling rocks at the Hetta climbing 
+crag in Vaksdal. The picture above shows the 
+cut rope. The picture below shows the rock that 
+came loose when the climber stepped on it.That the rope can be cut by rockfall is quite ob-
+vious (in contrast to ropes that are loaded over 
+edges). If we count the number of rockfalls that 
+have caused damage to ropes without the rope 
+being completely cut, the number is much larger 
+than ten. Rockfalls can of course also cause inju-
+ries to the climbers, and we must do our utmost 
+to avoid them while climbing. For the climbers, 
+this is primarily about assessing handholds and 
+footholds before loading them, as well as mak-
+ing wise route choices on the mountain. For 
+those developing sport climbing routes, it is es-
+sential to do a thorough cleaning job before the 
+climbing route is opened.
+This Tyrolean traverse was improperly rigged, 
+and the rope was repeatedly subjected to ad-
+verse load from the pulley, which weakened the 
+rope and eventually made it snap. A separate 
+report has been prepared about this accident.
+6
+7June 2003, Hornaksla, RomsdalenA climber on the route Philipshave took a con-
+trolled fall on an apparently well placed camming 
+device. The cam came out when it was loaded. 
+One half rope, an almost brand new 8.5mm rope, 
+was loaded against the edge under a small cor
+-
+ner and was cut. Since only this rope was con-
+nected to the top three anchor points, the fall was 
+extended to 15m. The climber tumbled, hit his 
+head on the wall and had his forehead cut. The 
+pictures below show the cut rope.September 2003, FlorøDuring supervised climbing a rope broke when 
+two climbers were abseiling simultaneously, 
+when they were a metre above the ground. The 
+break was triggered by a jerk when they hit a g-
+ure-8 descender left behind on the rope by the 
+previous abseilers. No one was injured.
+This rope break happened when a timid partici-
+pant abseiled together with an instructor on a 
+single xed rope. The abseil went down an over
+-
+hang 10m above the ground. Towards the end, 
+due to the dynamics, the rope was seesawing 
+over a rough edge with crystals on it, above the 
+overhang. The point of failure indicated that the 
+rope was sawn off by the seesawing due to fric-
+tion against the rock. The weight of two persons 
+rather than one on the rope adds to the ropes 
+vulnerability to cuts. Unfortunately, we have not 
+been able to nd any pictures of the rope in this 
+accident.The picture below shows the cut rope at Har-dangerjøkulen
+June 2005, HardangerjøkulenAn 11mm rope broke during a rescue exer
+-
+cise with a 1:3 hoist during a glacier instructor 
+course. The rope was placed over a bag near 
+the crevasse rim to prevent it from digging into 
+the snow. The hauling was heavy, and two peo-
+ple were pulling at the top with all their might 
+when the rope broke sharply. The point of failure 
+was above the crevasse, between the bag and 
+the person standing closest to the crevasse. The 
+person hanging in the crevasse was caught by 
+a separate safety rope and no one was injured. 
+The rope was not in visible contact with any 
+sharp objects where it broke. The bag was ex-
+amined for sharp objects, but none was found. 
+The cause of the rope break remains unknown. 
+The ropes age, history of storage and history of 
+usage could not be determined. There were no 
+visible colour changes or colour variations on 
+its surface around the point of failure. The bro-
+ken section did not appear to have been cut, 
+but looked more like it had been torn. The bre 
+length at the break varied with long bres in the 
+middle and short one towards the outer edge. 
+There was no heat damage to the bres. One 
+hypothesis is that the rope had undetected prior 
+damage, either mechanical or chemical. Another 
+hypothesis is that there was a sharp edge on the 
+bag at the rim, which was either not detected or 
+not considered sharp enough to cause a rope 
+cut when examined.
+The edge that cut the rope was identied af-
+terwards, by a lot of remaining bres from the 
+rope sheath. When pulled taut by the fall, the 
+rope had been dragged across a 30cm long lay-
+back edge. The half ropes had not been put to 
+optimal use, which resulted in the fall being un-
+necessarily prolonged. However, the use of half 
+ropes prevented a more serious outcome. In the 
+climbers opinion the half ropes were too thin.
+8
+9June 2008, VardøA climber on a top rope fell into pendulum swing 
+after a controlled fall. As a consequence the 
+rope was dragged across a sharp edge two or 
+three times and then broke sharply. The climber 
+was two metres above the ground and escaped 
+with no injuries except for a sprained arm.
+Lateral movement and cutting forces applied to 
+a single point on the rope caused the cut. We 
+do not have any pictures of the rope from this 
+accident, but the pictures below show the crag, 
+and the sharp edge is marked with a red ring.January 2021, Jaklefoss, RingkollenDuring drytooling with natural protection, one 
+of the lead climbers half ropes was run over a 
+sharp edge. When the climber fell one half rope 
+was cut. The other half rope prevented a ground 
+fall. The left picture shows the edge that cut the 
+rope and remains of rope bres (green). The 
+right picture shows the cut rope.
+In a video of the fall, we can see the rope moving 
+along the sharp edge and breaking during this 
+movement. The usage of half ropes prevented a 
+more serious fall in this case.
+There is a link to the video on the last page.
+10
+11May 2023, Staup, VossDuring a supervised abseil, the rope breaks 
+sharply as a teenage student jumps off and the 
+rope hits the edge. The tight rope probably 
+moved laterally over a sharp edge and was cut. 
+She fell 12 metres and suffered a broken back, a 
+dislocated collarbone, and a torn knee ligament.
+Jumping over the edge creates a large force 
+on the rope, and when the rope under tension 
+slides sideways against a sharp edge, a clean 
+cut is made. The pictures show the cut rope and 
+some of the sharp edges at the scene (note the 
+remains of rope bres). A separate accident re-
+port has been written about this accident.
+Summary and recommendationsSeven rope cuts that are not due to rockfalls over a 
+period of 21 years is fortunately not a lot, but very 
+dramatic for those involved. Fortunately, there 
+are no fatalities among these seven incidents. We 
+can see from the various images of cut ropes that 
+there are different mechanisms involved in the 
+rope breakages. Cutting by lateral movement at 
+one point of the rope is evident in the images from 
+Staup, Voss (2023). This type of cut was also re-corded in the incident from Vardø (2008). In the 
+images of the broken ropes from Hornaksla (2003) 
+and Jaklefoss, Ringkollen (2021), we can see that 
+the yarns have been cut in different places. This 
+indicates that the rope has been moving over the 
+sharp edge so that the yarns have not been cut in 
+the same place. We have not recorded cuts caused 
+by loading over a ground down carabiner in Nor-way, but we are aware of incidents from abroad.
+It is worth noting that two of the incidents hap-pened during supervised abseiling on a xed 
+single rope. It is therefore timely to question this 
+practice. A similar incident has been recorded in 
+Switzerland where a rope was cut when two per-sons were abseiling on a single rope during a self-
+rescue course for mountain guide training. Two 
+persons and/or bouncing on the rope increases 
+the load, which makes the rope much more vul-nerable to loading over sharp edges.
+Two of the Norwegian incidents occurred dur-ing climbing with double ropes, where one rope 
+broke and the other rope prevented far more seri-ous outcomes.
+To avoid rope cuts, climbers must be aware of the 
+danger and know the different mechanisms that 
+can cause rope breaks. The Norwegian Safety 
+Committee would like to give some simple rec-ommendations to reduce the chance of cut ropes.Advice for abseiling:þÿ  
+Do not use xed single ropes for supervised 
+abseiling. Use two ropes or a rope laid dou-ble (which can often be xed on top). This pro-vides redundancy. If one rope breaks, there is 
+a chance that the other one does not. The load 
+is also halved, making the ropes much more 
+resistant to sharp edges than a single rope 
+would be.
+þÿ  
+Examine the abseiling location, and avoid 
+places where there are sharp edges.
+þÿ  
+If abseiling on a xed single rope (for route de-velopment, maintenance and instructor work), 
+use a low stretch rope and put on rope protec-tors where the rope is in contact with the rock.
+þÿ  
+Avoid bouncing while abseiling, as this creates 
+increased loads making the rope more vulner-able to sharp edges.
+þÿ  
+During self-rescue practice when two persons 
+load the rope, there is a dramatic weakening 
+of the ropes resistance to sharp edges. Again, 
+always use two ropes in combination with rope 
+protectors where needed.Advice for route developers:þÿ  
+Clean the route thoroughly. Knock on all im-aginable and unimaginable holds and remove 
+what sounds loose with your hands, hammer, 
+crowbar or similar. If it is impossible to remove 
+loose material and make the route safe, nd 
+another place to establish a route.
+þÿ  
+When placing bolts, try to analyse and visualise 
+where the rope will go against the rock. Place 
+the bolts in such a way that the rope will run 
+cleanly with minimal rock contact, and in any 
+case make sure that the rope is led away from 
+any sharp edges. A controversial tip is to knock 
+off dangerously sharp edges with a hammer.General adviceþÿ  
+Use half ropes when climbing ice, mixed, al-pine and longer routs in the mountains. This is 
+a good precaution against rope cuts caused by 
+rockfalls and sharp edges.
+þÿ  
+If you consider an edge to be sharp, try using 
+a longer sling to pull the rope away from it in 
+the event of a fall. You can also choose to turn 
+around and climb back down if the risk of fall-ing is high.
+þÿ  
+If there are permanent slings on the route you 
+are going to climb, check if the carabiners are 
+worn, and if so replace them with undamaged 
+carabiners.
+þÿ  
+Take care of your ropes and treat them gently. 
+Store them safely, and make sure they are not 
+in contact with chemicals or acids. Keep them 
+away from batteries as these can leak battery 
+acid.
+þÿ  
+Replace the rope when it becomes visibly worn 
+or, if possible, cut off and discard the worn part 
+of the rope. A worn rope is much more vulner-able to sharp edges than a new rope.
+Although there is currently no formal test for rope 
+resistance to sharp edges, this is a problem that 
+rope manufacturers are working to solve. On this 
+page, there is a link to a couple of video clips from 
+the rope manufacturer Edelrid, which is trying to 
+nd a standardized setup for testing the resistance 
+of ropes to lateral loading against sharp edges.
+1
+Recommended video clips
+Video of the cut rope at Jaklefoss
+https://www.youtube.com/watch?v=V0Zqnjhk8g0
+Michele Caminatis rope breaks as he falls on the Elder Statesman route
+https://www.youtube.com/watch?v=K9Wzx-9JzsI
+Edelrids knowledge base on climbing ropes and cut resistance - Part 1
+https://www.youtube.com/watch?v=WGjvW8_wLuE
+Edelrids knowledge base on climbing ropes and cut resistance - Part 2
+https://www.youtube.com/watch?v=IL2r_f2g4Sw
+Hard is Easy analyses the cut resistance of climbing ropes
+https://www.youtube.com/watch?v=dpmUFQhMdbI
+What is the UIAA Safety Label?
+https://www.youtube.com/watch?v=mfXDLcgZeWs
+Important pages
+https://www.theuiaa.org/safety/
+The work of the UIAA - International Climbing and Mountaineering Federation to improve the 
+safety of climbers and mountaineers.
+https://www.sikresider.no/ 
+Portal for safety-material related to climbing.
+https://www.theuiaa.org/accident-reporting/
+Registration of accidents, near misses and unwanted incidents in climbing/mountaineering in the 
+world. Freely available accident reports.
+https://www.facebook.com/theuiaa
+https://www.instagram.com/uiaa_ofcial/
+Follow the UIAA on social media to get regular news about climbing safety in your feed. 
+https://www.facebook.com/sikresider/
+Follow sikre sider on Facebook to get regular news about climbing safety in your feed. 
+ 
+ 
+ 
+Prepared special reports 
+ 
+Sunnmøre (2003) 
+https://api.ulykkesdatabasen.no/storage/uploads/vooEpNPa0zAWzl9UnHdsvo5VGiNjkTxENNN-
+bTAxi.pdf 
+ 
+Staup, Voss (2023) 
+https://api.ulykkesdatabasen.no/storage/uploads/HSdWkNBbp00WWjM65kVL9ADEcm4Jy1y
+-
+D3cReWR7b.pdf
+.
+Annex

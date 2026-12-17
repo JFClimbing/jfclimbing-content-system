@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head>
+<meta name="publisher" content="TideCMS 9.0">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>跟着攀岩大师去开线，999元开线课程荣耀大礼包_荔枝网新闻</title>   
+    <meta name="keywords" content="课程说明,CMDI,名师团队,阳朔,攀岩鞋,白山,课程内容,大礼包,攀岩运动,岩壁" />
+    <meta name="description" content="经阳朔攀岩节组委会讨论决定：着手清理出阳朔国际知名岩场“白山”右侧一片灌木丛、岩壁混合区域，开辟出以难度系数较低的“简单线路”为主的新区，暂命名为山“新技术开发区”。步：画图记录线路信息，最后规整到攀岩指南（也叫路书，攀岩节期间将首发2017年中英文版攀岩指南《YANGSHUO ROCK》，现场签售，还有优惠哦）。">
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="http://static.jstv.com/ui/litchinews/css/list.css?v=1" type="text/css" charset="utf-8"/>	
+    <link rel="stylesheet" href="http://static.jstv.com/ui/litchinews/css/listFontColorPC.css" type="text/css" charset="utf-8"/>
+    <link rel="stylesheet" href="http://static.jstv.com/ui/jstv/css/reset.css" type="text/css" charset="utf-8"/>
+    <link rel="stylesheet" href="http://static.jstv.com/ui/jstv/css/common.css" type="text/css" id="common" charset="utf-8"/>
+   <script type="text/javascript">
+		//for PC （js代码放在head标签内第一行，保证在title标签之前）
+		var isOnPc = !(/Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent));
+		var urlCurrent = location.href;
+		if(!isOnPc){
+			var urlNew = urlCurrent.replace("http://news.jstv.com/a/","http://news.jstv.com/wap/a/");
+			location.href = urlNew;
+		}
+    </script>
+    <!--<link rel="stylesheet" href="http://static.jstv.com/ui/jstv/css/article.css" type="text/css" charset="utf-8"/>-->
+ <!-- jquery begin -->
+    <script type="text/javascript" src="http://static.jstv.com/ui/jstv/js/jq172.js"></script>   
+    <script src="http://static.jstv.com/ui/litchinews/js/jquery.cookie.js"></script>
+    <!-- jquery end -->
+    <script>
+		var isLitcheePart = "";
+		var oLink = document.createElement('link');
+		if(!!isLitcheePart){
+                        //图片背景加颜色
+		$(document).ready(function(){
+			$(".content img").each(function(i){
+				$(this).css({"max-width":"595px","max-height":"392px"});
+				$(this).parent().css({"display":"block","width": "645px","margin-top":"20px", "text-align":"center","background-color":"#f5f5f5","padding":"23px 0 18px 0"});
+			});
+		});
+			oLink.href = "http://static.jstv.com/ui/jstv/css/article1.css";
+		}else{
+			oLink.href = "http://static.jstv.com/ui/jstv/css/article.css";
+		}
+		oLink.type = "text/css";
+		oLink.rel = "stylesheet";
+		oLink.charset = "utf-8";
+		document.getElementsByTagName("head")[0].appendChild(oLink);
+                
+    </script>
+    <!-- PHPADM Start From PHPAD.CN -->
+    <!-- 请置于所有广告位代码之前 -->
+    <script type='text/javascript' src='http://gp.jstv.com/static_files/ad/PHPADM_STAT.js'></script>
+    <!-- PHPADM End From PHPAD.CN -->
+    <script src="http://static.jstv.com/ui/common/file/baidu-push.js" type="text/javascript" charset="utf-8"></script>
+<script type="text/javascript">var TINGYUN_COOKIE_VALUE=document.cookie;document.cookie="TINGYUN_DATA=; expires=Thu, 01 Jan 1970 00:00:01 GMT;";document.cookie="TINGYUN_DATA=; expires=Thu, 01 Jan 1970 00:00:01 GMT;path=/";(function(d,s,id){if(/(MSIE [0-8].\d+)/.test(navigator.userAgent)){return;}"use strict";var __TINGYUN=function(t){function e(t){return function(e){return"Array"===t&&Array.isArray?Array.isArray(e):Object.prototype.toString.call(e)==="[object "+t+"]"}}function n(t,e,n){if(t&&n&&b(n)){var r=t[e];if(!r||!r._wrapped){var i=n(r,e);return i&&(i._wrapped=!0),t[e]=i,i}}}function r(e,n){return function(r){if(t[h].hook&&t[h].hook.eventCb&&f(r)){var i={originalCallback:e,eventHandlerType:n};return t[h].hook.eventCb.call(this,arguments,i)}return e.apply(this,arguments)}}function i(t,e,n){return n===k?r(t,e):(t.handleEvent=r(t.handleEvent,e),t)}function o(t){return b(t)}function a(t){return L(t)&&b(t.handleEvent)}function u(t){var e;return o(t)?e=k:a(t)&&(e=j),{isValid:t&&e,listenerType:e}}function s(t){return function(){var e=arguments[0],n=arguments[1],r=arguments[2],o=!0;r&&L(r)&&r[y]&&(o=!1);var a=u(n),s=a.isValid,l=a.listenerType;if(o&&O.indexOf(e)>-1&&s){var c;if(n[_]&&n[_][this])c=n[_][this];else{var p=i(n,E,l);l===k&&(n[_]||(n[_]={},n[_][T]=0),n[_][this]={listener:p,options:arguments[2]},n[_][T]++,c=n[_][this])}c&&(c.listener&&(arguments[1]=c.listener),c.options&&(arguments[2]=c.options))}return t&&t.apply(this,arguments)}}function l(t){return function(e,n){var r;try{r=t&&t.apply(this,arguments)}finally{try{if(n&&O.indexOf(e)>-1){var i=n[_];i&&i[this]&&i[this].listener&&(null!=i[this].options?this.removeEventListener(e,i[this].listener,i[this].options):this.removeEventListener(e,i[this].listener),i[this]=null,i[T]--,i[T]<=0&&(n[_]=null,delete n[_]))}}catch(o){}}return r}}function c(){t.EventTarget&&(n(t.EventTarget.prototype,"addEventListener",function(t){return s(t)}),n(t.EventTarget.prototype,"removeEventListener",function(t){return l(t)}))}function p(){Object.getOwnPropertyDescriptor&&Object.defineProperty&&O.forEach(function(e){var n="on"+e,r=Object.getOwnPropertyDescriptor(t.HTMLElement.prototype,n),o=r.get,a=r.set;Object.defineProperty(t.HTMLElement.prototype,n,{get:function(){return o.apply(this,arguments)},set:function(){var t=arguments[0];return t&&(arguments[0]=i(t,d,k)),a&&a.apply(this,arguments)},configurable:!0,enumerable:!0})})}function f(e){return e&&e.target instanceof t.HTMLElement&&e.currentTarget instanceof t.HTMLElement}function v(){return t.HTMLElement&&(c(),p()),t[h].listenerHooked=!0,t[h]}var h="__TINGYUN",y="__ty_event_patch_disable",g="click",m="submit",E="addEventListener",d="onProperty",_="__TY_ELEMENT_CB",T="__TY_CB_COUNTER",b=e("Function"),L=e("Object"),O=[g,m],k=1,j=2;t[h]||(t[h]={}),t[h].hook||(t[h].hook={}),t[h].hook.eventCb=null;var C=v();return C}(window);var js,tjs=d.getElementsByTagName(s)[0];if(d.getElementById(id)){return;}js=d.createElement(s);js.id=id;js.async=true;js.src="//wkbrs1.tingyun.com/js/Cz2kr206LUc.js";tjs.parentNode.insertBefore(js,tjs);})(document,"script","tingyun_agent");</script></head>
+<body>
+<!-- Gridsum begin. -->
+<script type="text/javascript">
+var _gsChannel='/荔枝新闻/体育/';
+var _gsIsWap=0;
+var _gsGlobalId=11711773;
+</script>
+<!--Gridsum end. -->
+<div class="top-nav J-top-bar">
+    <div class="wrap clearfix">
+        <div class="left fL">
+            <ul>
+                <li>
+                    <a href="#" class="txt" rel="nofollow"><i class="ico-sp ico-app "></i>移动客户端<i class="ico-sp ico-arr"></i></a>
+                    <div class="layer mobile-layer">
+                         <a href="http://www.jstv.com/s/lzxw5/" target="_blank"><img src="http://static.jstv.com/ui/news/app_img1.png" alt="荔枝新闻"><span>荔枝新闻</span></a>
+                         <a href="http://www.ourjiangsu.com/app/download/pc.html" target="_blank"><img src="http://static.jstv.com/ui/news/app_wosu.png" alt="我苏"><span>我苏</span></a>
+                         <!--<a href="http://www.jstv.com/mobile/platform/index.shtml#a_wxjs" target="_blank"><img src="http://static.jstv.com/ui/news/app_img3.png" alt="无线江苏"><span>无线江苏</span></a>-->
+                         <!--<a href="http://www.jstv.com/mobile/cjsjt/" target="_blank"><img src="http://static.jstv.com/ui/news/app_img4.png" alt="天翼长江"><span>天翼长江</span></a>-->
+                         <!--<a href="http://www.jstv.com/wojia/download/" target="_blank"><img src="http://static.jstv.com/ui/news/app_wojia.png" alt="沃家视频"><span>沃家视频</span></a>-->
+                         <!--<a href="http://i.jstv.com/" target="_blank"><img src="http://static.jstv.com/ui/news/app_img6.png" alt="荔枝社区"><span>荔枝社区</span></a>-->
+                    </div>
+                </li>
+                <li class="last">
+                    <a href="http://www.jsbc.com/" class="txt" target="_blank">集团网</a>
+                </li>
+                <li class="last">
+                    <a href="http://www.jstv.com/" class="txt">荔枝网</a>
+                </li>
+            </ul>
+        </div> 
+        <div class="con fR">
+            <ul>
+                <li class="">
+                    <a href="#" class="txt" rel="nofollow"><i class="ico-sp ico-mail"></i>邮箱 <i class="ico-sp ico-arr"></i></a>
+                    <div class="layer">
+                         <a rel="nofollow" href="http://mail.jstv.com/" target="_blank">非诚男嘉宾邮箱</a>
+                         <a rel="nofollow" href="https://mail.vip.jsbc.com/" target="_blank">VIP邮箱</a>
+                         <a rel="nofollow" href="http://mail.jstv.com/" target="_blank">JSTV邮箱</a>
+                         <a rel="nofollow" href="http://mail.jsbc.com/" target="_blank">JSBC邮箱</a>
+                    </div>
+                </li>
+                <li class="channel">
+                    <a href="#" class="txt" rel="nofollow"><i class="ico-sp ico-tv"></i>江苏卫视 <i class="ico-sp ico-arr"></i></a>
+                    <div class="layer">
+                         <a href="http://v.jstv.com/ws/" target="_blank">江苏卫视</a>
+                         <a href="http://v.jstv.com/gg/" target="_blank">公共新闻</a>
+                         <a href="http://v.jstv.com/cs/" target="_blank">江苏城市</a>
+                         <a href="http://v.jstv.com/zy/" target="_blank">江苏综艺</a>
+                         <a href="http://v.jstv.com/ys/" target="_blank">江苏影视</a>
+                         <a href="http://v.jstv.com/ym/" target="_blank">优漫卡通</a>
+                         <a href="http://www.jetv.net/" target="_blank">江苏教育</a>
+                         <a href="http://v.jstv.com/ty/" target="_blank">体育休闲</a>
+                         <a href="http://v.jstv.com/gj/" target="_blank">江苏国际</a>
+                         <a href="http://v.jstv.com/lz/" target="_blank">江苏靓妆</a>
+                         <a href="https://www.hao24.com/" target="_blank">好享购物</a>
+                         <a href="http://www.vojs.cn/" target="_blank">网络电台</a>
+                    </div>
+                </li>
+                <li><a href="https://hd3.jstv.com/fcwr/reg.html" class="txt" target="_blank"><i class="ico-sp ico-sign"></i>节目报名</a></li>
+                <!--<li class="last"><a href="http://www.jsbc.com/host/index.shtml" class="txt" target="_blank"><i class="ico-sp ico-hoser"></i>主持人</a></li>-->
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- 顶部广告 start-->
+<div class="adv " style=" width:1000px; margin:0 auto;">
+    <!-- PHPADM Start From PHPAD.CN -->
+    <!--内容页（新版）_顶部通栏-->
+    <script type='text/javascript' src='http://gp.jstv.com/static_files/zones/191/191.js'></script>
+    <!-- PHPADM End From PHPAD.CN -->
+</div>
+<!-- 顶部广告 end-->
+<div class="nav clearfix J-nav">
+    <div class="main-nav clearfix">
+        <div class="wrap">
+            <a href="http://www.jstv.com/" class="logo fL"></a>
+            <div class="fL nav-bread">
+                <a href="http://www.jstv.com">首页</a><span> > </span><a href="/">荔枝新闻</a><span> > </span><a href="/ty/">体育</a>
+            </div>
+            <div class="search fR J-search-wrap">
+                <input type="text">
+                <span class="btn">
+                    <a href="http://www.jstv.com" target="_blank"><i class="ico-sp ico-search"></i></a>
+                </span>
+                <!--
+                <div class="layer hide">
+                    <dl>
+                        <dt>江苏卫视</dt>
+                        <dd class="multi">
+                            <p>
+                                <a class="tit" href="#"><em class="red">非诚勿扰</em>最新一期</a>
+                                <span class="time">5月1日  时长：01:29:28</span>
+                            </p>
+                            <p>
+                                 <a class="tit" href="#"><em class="red">非诚勿扰</em>最新一期</a>
+                                <span class="time">5月1日  时长：01:29:28</span>
+                            </p>
+                        </dd>
+                    </dl>
+                    <dl>
+                        <dt>社区</dt>
+                        <dd>
+                           <p><a class="tit" href="#">网民对 <em class="red">非诚勿扰</em>大讨论</a></p>
+                        </dd>
+                    </dl>
+                    <dl>
+                        <dt>图片</dt>
+                        <dd>
+                           <p><a class="tit" href="#"><em class="red">非诚勿扰</em>高清图集</a></p>
+                        </dd>
+                    </dl>
+                    <dl>
+                        <dt>新闻</dt>
+                        <dd>
+                           <p><a class="tit" href="#"><em class="red">非诚勿扰</em>创收视新高</a></p>
+                        </dd>
+                    </dl>
+                    <a href="#" class="more">查看<em class="red">非诚勿扰</em>的更多搜索结果</a>
+                </div>
+                -->
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div id="J_bodyBd" class="bd clearfix">
+        <div class="main fL">
+            <div class="article">
+                <h3>跟着攀岩大师去开线，999元开线课程荣耀大礼包</h3>
+                <h5></h5>
+                <div class="assist">
+                    <p class="info fL" style=" width:500px;"><span class="time">2017年10月27日 21:47:58 </span> | <span class="source">来源：搜狐体育</span></p>
+                    <p id="J_adjustFontsize" class="adjust fR clearfix">
+                        <a class="bigger fL" href="javascript:void(0);"><span class="enable">字号变大</span></a><i class="fL">|</i>
+                        <a class="smaller fL" href="javascript:void(0);"><span class="enable">字号变小</span></a>
+                    </p>
+                </div>
+                <div class="content">
+                        <p style="text-align:center;">
+                                                                                </p>
+                        <p align="center"><img src="http://static.jstv.com/gather/hl/20171027/78/10355383918383559466.jpg" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/66/9405970884200355946.png" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/18/399458906276343422.png" alt=""></p>
+<p  align="center" class="pictext">攀岩“小白”和国内外攀岩者的福音：</p>
+<p>　　经阳朔攀岩节组委会讨论决定：着手清理出阳朔国际知名岩场“白山”右侧一片灌木丛、岩壁混合区域，开辟出以难度系数较低的“简单线路”为主的新区，暂命名为山“新技术开发区”。已开辟出来的即成线路将为白山岩场倾注新鲜血液和活力，为参与者及后来人营造更丰富多彩的攀登环境和体验。</p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/17/546494024516826797.png" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/4/13789224859450619408.jpg" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/99/3824966809929544763.png" alt=""></p>
+<p>　　同时，<strong>开线团队和工作人员精心为大家预留一小片空白岩壁，在节日期间特别增设“攀岩开线”课程，推出“999元开线大礼包，跟着攀岩大师去开线” 特别活动，赠送299元体验包+10年纪念帽，普及推广攀岩开线知识和技术，现场展示“一条攀岩线路是如何诞生”的“小白”问题，并从技术层面展示如何开发出“一条安全又漂亮的攀岩线路”。</strong></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/10/16405870127508614506.png" alt=""></p>
+<p  align="center" class="pictext">开线课程的意义 </p>
+<p>　　阳朔攀岩节致力于攀岩运动的普及和推广，也是国内外攀岩者及体验者联谊聚会、学习交流的盛大节日。</p>
+<p>　　2017阳朔攀岩节借此契机齐聚来自世界各地的攀岩大师和多名开线导师亲临“白山主会场”科普攀岩开线的“秘密”，从最基础的“钻打岩壁上的第一个螺孔”开始，到一条攀岩线路的诞生，再到后期攀岩指南（路书）的编撰和使用等，全方位现场互动解答每一位“小白”的疑问和有一定攀岩基础的开线技术问题，在安全的前提下保障每一位参与者获得<strong>“零距离、面对面、手把手”</strong>的学习和体验。</p>
+<p>　　亮点</p>
+<p>　　<strong>课程说明</strong></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/22/14617859313766675254.png" alt=""></p>
+<p>　　<strong>包括开线公共装备（绳索、保护点、上升下降器材、电钻、不锈钢膨胀钉、挂片、梅隆锁或顶链、安装工具、清理工具等）、教学费用、</strong><strong>299</strong><strong>元体验包所有服务（免费赠送）。</strong></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/10/7293377170751386506.png" alt=""></p>
+<p  align="center" class="pictext">课程</p>
+<p>　　<strong>日期</strong></p>
+<p>　　2017年11月11日--12日</p>
+<p>　　两天，学时12小时左右</p>
+<p>　　01 </p>
+<p>　　名师阵容 </p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/10/141045341553997002.png" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/93/17863750228461647941.jpg" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/58/1332068636529620966.png" alt=""></p>
+<p  align="center" class="pictext">张勇（校长）</p>
+<p>　　Kailas寻岩中国团队重要成员</p>
+<p>　　阳朔燕村思固青少年营地经营者</p>
+<p>　　丽江石鼓攀岩公园开辟者之一</p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/39/8493622745720387239.png" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/32/3756213553030465556.jpg" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/83/8040726879251439927.png" alt=""></p>
+<p  align="center" class="pictext">覃庆相（杰克）</p>
+<p>　　阳朔大地部落户外探险有限公司经营者</p>
+<p>　　前CMDI讲师</p>
+<p>　　KOLON科隆登山学校讲师</p>
+<p>　　ACDI阿尔卑斯式攀登发展学院发起人之一</p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/17/12639700857660545273.png" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/67/5172829024017878223.jpg" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/65/4059813120540012261.png" alt=""></p>
+<p  align="center" class="pictext">覃巍巍（阿牛）</p>
+<p>　　阳朔黑石攀岩俱乐部经营者</p>
+<p>　　Millet赞助攀岩运动员、Millet登山学校讲师</p>
+<p>　　公益攀登培训讲师</p>
+<p>　　前“The North Face北面”攀岩赞助运动员</p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/0/11966048452098516648.png" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/83/9892939955575465275.jpg" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/80/8760309542933936844.png" alt=""></p>
+<p class="pictext">　　Andrew Hedesh（安祖）</p>
+<p>　　2017年中英文版阳朔攀岩指南《YANGSHUO ROCK》作者</p>
+<p>　　阳朔开线人员杰出贡献者之一</p>
+<p>　　长居阳朔，在可可托海、格凸、大理、黎明、四川、厦门、临安多地开发和首攀线路</p>
+<p>　　02 </p>
+<p>　　课程内容 </p>
+<p>　　一 <strong>白山经典线路介绍和赏析</strong></p>
+<p>　　白山拥有阳朔数量最多、岩壁质量最高的60多条攀岩线路。课程期间将由名师团队带领大家感受经典线路的“来龙去脉”和背后的故事。</p>
+<p>　　<strong>二</strong><strong>开线准备工作</strong></p>
+<p>　　1寻找和发现岩壁；</p>
+<p>　　2岩壁考察规划：根据岩壁的形态、特征，将岩壁划分为不同区域，设计创作不同风格的线路。</p>
+<p>　　<strong>三</strong><strong>开线装备介绍和使用</strong></p>
+<p>　　1 钻孔工具：充电电钻、钻头；</p>
+<p>　　2 保护点：不锈钢膨胀钉、挂片或者不锈钢胶栓、胶水，根据岩石的种类、质量和环境，选择合适的保护点，以及梅隆锁或顶链；</p>
+<p>　　3 安装工具：岩锤、扳手、吹管；</p>
+<p>　　4 攀登装备：动力绳、静力绳、主锁、快挂、扁带、辅绳、上升器、GriGri、保护器、传统攀登装备（岩塞、机械塞等）、器械攀登装备（岩勾、绳梯等）、以及个人攀登装备（头盔、安全带、攀岩鞋、粉袋）。</p>
+<p>　　5 清理工具：撬棍、锯子、镰刀、除锈刷、硬毛刷等；</p>
+<p>　　6 其他辅助工具：拖拽绳、滑轮、绳刀、头灯、吊包、细辅绳等。</p>
+<p>　　<strong>四</strong><strong>开线方式、步骤的介绍和练习</strong></p>
+<p>　　1 开线方式一般有两种：自上而下或者自下而上，我们推崇自上而下的开线方式；</p>
+<p>　　2 步骤：</p>
+<p>　　第一步：找到容易且安全的方式到达岩壁顶部；</p>
+<p>　　第二步：在岩壁顶部设置保护站，架设路绳；</p>
+<p>　　第三步：试攀线路；</p>
+<p>　　第四步：钻孔、安装挂片；</p>
+<p>　　第五步：清理线路；</p>
+<p>　　第六步：画图记录线路信息，最后规整到攀岩指南（也叫路书，攀岩节期间将首发2017年中英文版攀岩指南《YANGSHUO ROCK》，现场签售，还有优惠哦）。</p>
+<p>　　好了，看了这么多节目内容，屏幕前的您是否都记住了我们“开线大礼包”的所有内容呢？作为一名阳朔常驻老岩友，小编多说两段话，就当“课前预习”，恶补一下吧。</p>
+<p>　　<strong>1 攀岩</strong><strong>开线必备的能力和素质</strong></p>
+<p>　　攀岩开线是极具创造力和想象力的工作，需要具备高度的安全意识，丰富的攀爬经验，对岩壁结构的理解，以及强壮的体魄。一条安全又漂亮的攀岩线路会吸引很多攀岩者去尝试和挑战，同时也体现了开线人“德智体美劳”各项指标的全面发展。</p>
+<p>　　<strong>2 </strong><strong>主会场“白山”开线课程历史背景：</strong></p>
+<p>　　阳朔是国际知名“攀岩圣地”，白山乃圣地中的“圣地”，这里是阳朔乃至国内最大最舒适的重量级岩场。公元2004年春节前后，这块绝壁由Paul Collis和谢卫成（阿成）最初发现并震惊了全国乃至世界攀岩界，阳朔早期攀岩者刘涛、韩军和James Murphy、老干妈、刘喜男、Colton Lindeman、Seb Grieve、吕铁鹏（老铁）率先加入了开线团队，诞生了全国岩友熟知的“Aiding and Abetting两面双刀”、“Big Sun大太阳”“China White中国白”“Stone Dog石狗”、“Cave Man山顶洞人”“Devil Sticks魔鬼棒”“Face Route岩面线路”等等脍炙人口的经典热身线路。</p>
+<p>　　2005年，随着阳朔雷劈山岩场的发现和开辟，白山老大哥与雷劈小弟遥相呼应，共同缔造了世界级攀岩运动的“竞技场”，吸引了世界顶级户外品牌及攀岩者Chris Sharma、Ethan Pringle、Alex Honnold、Logan Barber等来到白山，攀爬并开辟出诸如“Spicy Dumpling辣饺子14D”、“Spicy Noodle辣米粉14C”、“Dongzhi冬至14C”、“French Gangster法国流氓14B”、“China Climb中国攀岩14A”等国内顶级高难度线路。</p>
+<p>　　2017年9月1日，阳朔攀岩协会正式落户西街挂牌成立，开始施行各大岩场保护计划。</p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/67/16055240018957296299.jpg" alt=""></p>
+<p align="center"><img src="http://static.jstv.com/gather/hl/20171027/86/17888821526608188866.jpg" alt=""></p>
+<p>　　白山岩场自开辟以来一直苦难重重，村民和攀岩者之间问题不断。2017年初，临近白山岩场的村镇农业开发破坏了右侧简单线路的一小部分保护区域，在前攀岩协会和多方人员的努力协调下叫停，白山岩场得以挽救。2017年“阳朔攀岩节”历经10年风雨，洗尽铅华，希望更多的人参与并体验攀岩这一新兴运动，为备战2020年东京奥运会之中国“攀岩入奥运”鼓掌喝彩，贡献一份力，也恳请更多攀岩者和热心人士参与到白山的开辟和建设维护当中，为后来者营造更丰富多彩的攀登环境和体验。</p>
+<p>　　阳朔攀岩，加油！</p>
+<p>　　中国攀岩，加油！</p>
+                </div>
+				<section class="vote" style="display:none;">
+					<header>
+						<span>投票</span>
+						<span></span>
+					</header>
+					<section class="voteContent">
+						<h3></h3></br>
+						<ul>
+						</ul>
+						<img src="http://static.jstv.com/ui/litchinews/images/submit-btn.png" class="submit" id="submitBtn" style="width:28%"/>
+					</section>
+				</section>
+                <div class="pagination">
+                    <div class="page">
+                                                            </div>
+                </div>
+                <div class="code-box">
+                    <div class="img-wrapper">
+                        <img src="http://static.jstv.com/ui/jstv/images/yc_code_01.png" alt=""/>
+                    </div>
+                    <p class="name"><span>下载荔枝新闻APP客户端，随时随地看新闻！</span></p>
+                </div>
+                <div class="J-share share-box" data-id="" data-title="跟着攀岩大师去开线，999元开线课程荣耀大礼包" data-summary="" data-pic="http://static.jstv.com/img/2017/10/27/201710271509112078312_0_0.jpg" data-url="http://news.jstv.com/a/20171027/1509112078730.shtml">
+                    <ul class="clearfix">
+                        <li class="weibo-share" data-name="sinaminiblog"><a rel="nofollow" href="javascript:void(0);"></a><span>新浪微博</span></li>
+                        <li class="friend-share" data-name="weixin"><a rel="nofollow" href="javascript:void(0);"></a><span>微信朋友圈</span></li>
+                        <li class="weixin-share" data-name="weixin"><a rel="nofollow" href="javascript:void(0);"></a><span>微信好友</span></li>
+                        <li class="qzone-share" data-name="qzone"><a rel="nofollow" href="javascript:void(0);"></a><span>QQ空间</span></li>
+                        <!--<li class="like-share" data-name="like"><a rel="nofollow" href="javascript:void(0);"></a><span>253</span></li>-->
+                    </ul>
+                    <div class="weixin-layer hide">
+                        <img alt="" src="">
+                        <i class="ico-arr"></i>
+                    </div>
+                </div>
+            </div>
+            <!--
+            <div class="related">
+                <h4 class="clearfix"><p class="t fL">相关新闻</p><a class="change fR clearfix" href="javascript:void(0);"><i class="fL">icon</i>换一换</a></h4>
+                <ul class="mix-list">
+                    <li>
+                        <p class="tit"><a href="#" target="_blank">广州欲跳桥男子已在桥上待63小时女警劝说</a></p>
+                        <div class="clearfix">
+                            <a class="img fL" href="#" target="_blank"><img src="http://d5.sina.com.cn/201506/25/1056236.jpg" alt=""/></a>
+                            <p class="word fR">事件起于昨天中午，大量俄罗斯游客疯狂细节了南京夫子庙的小卖部，造成人腿部严重骨折，小卖部房梁被压断。"到中央工作以后，没多久我去过一次吉林，记忆犹新使吉林代表团全体代表如沐春风撤离的救援车辆再次返回一辆消防云梯车搭乘2名救援人员上升...<a class="more" href="#" target="_blank">[详细]</a><span class="time fR">1小时前</span></p>
+                        </div>
+                    </li>
+
+
+                    <li>
+                        <p class="tit"><a href="#" target="_blank">广州欲跳桥男子已在桥上待63小时女警劝说</a></p>
+                        <p>事件起于昨天中午，大量俄罗斯游客疯狂细节了南京夫子庙的小卖部，造成人腿部严重骨折，小卖部房梁被压断。"到中央工作以后，没多久我去过一次吉林，记忆犹新使吉林代表团全体代表如沐春风撤离的救援车辆再次返回一辆消防云梯车搭乘2名救援人员上升...<a class="more" href="#" target="_blank">[详细]</a><span class="time fR">2015-11-12</span></p>
+                    </li>
+                    <li>
+                        <p class="tit"><a href="#" target="_blank">广州欲跳桥男子已在桥上待63小时女警劝说</a></p>
+                        <p>事件起于昨天中午，大量俄罗斯游客疯狂细节了南京夫子庙的小卖部，造成人腿部严重骨折，小卖部房梁被压断。"到中央工作以后，没多久我去过一次吉林，记忆犹新使吉林代表团全体代表如沐春风撤离的救援车辆再次返回一辆消防云梯车搭乘2名救援人员上升...<a class="more" href="#" target="_blank">[详细]</a><span class="time fR">2015-11-12</span></p>
+                    </li>
+                </ul>
+            </div>
+            -->
+            <div class="comment">
+                <h4 class="clearfix"><p class="t fL">我要说两句</p></h4>
+                <div id="SOHUCS" sid="11711773"></div>
+                <!--
+                <form id="J_sayBox" class="say-box">
+                    <textarea name="content">请输入评论内容</textarea>
+                    <p class="clearfix">
+                        <span class="text fL">万水千山总是情，我来这里说两句！</span>
+                        <input class="submit fR" name="submit" type="submit" value="提交"/>
+                    </p>
+                </form>
+                <ul id="J_sayList" class="say-list">
+                    <li>
+                        <p class="info">来自南京的网友<span>1小时前</span></p>
+                        <p>小编你知道巽他海峡与龙目海峡在哪吗？这些海峡能比马六甲和克拉运河更近？脑袋有坑吧。你想在新加坡驻军就能驻军吗，也不想想现在谁在控制马六甲，现在中国能明目张胆和他抢地盘？克拉运河开通，别国的舰队是可以封锁和打到哪里，但是至少中国可以控制，甚至战时驻军派遣舰队。</p>
+                    </li>
+                    <li>
+                        <p class="info">来自南京的网友<span>1小时前</span></p>
+                        <p>小编你知道巽他海峡与龙目海峡在哪吗？这些海峡能比马六甲和克拉运河更近？脑袋有坑吧。你想在新加坡驻军就能驻军吗，也不想想现在谁在控制马六甲，现在中国能明目张胆和他抢地盘？克拉运河开通，别国的舰队是可以封锁和打到哪里，但是至少中国可以控制，甚至战时驻军派遣舰队。</p>
+                    </li>
+                    <li>
+                        <p class="info">来自南京的网友<span>1小时前</span></p>
+                        <p>小编你知道巽他海峡与龙目海峡在哪吗？这些海峡能比马六甲和克拉运河更近？脑袋有坑吧。你想在新加坡驻军就能驻军吗，也不想想现在谁在控制马六甲，现在中国能明目张胆和他抢地盘？克拉运河开通，别国的舰队是可以封锁和打到哪里，但是至少中国可以控制，甚至战时驻军派遣舰队。</p>
+                    </li>
+                    <li>
+                        <p class="info">来自南京的网友<span>1小时前</span></p>
+                        <p>小编你知道巽他海峡与龙目海峡在哪吗？这些海峡能比马六甲和克拉运河更近？脑袋有坑吧。你想在新加坡驻军就能驻军吗，也不想想现在谁在控制马六甲，现在中国能明目张胆和他抢地盘？克拉运河开通，别国的舰队是可以封锁和打到哪里，但是至少中国可以控制，甚至战时驻军派遣舰队。</p>
+                    </li>
+                    <li>
+                        <p class="info">来自南京的网友<span>1小时前</span></p>
+                        <p>小编你知道巽他海峡与龙目海峡在哪吗？这些海峡能比马六甲和克拉运河更近？脑袋有坑吧。你想在新加坡驻军就能驻军吗，也不想想现在谁在控制马六甲，现在中国能明目张胆和他抢地盘？克拉运河开通，别国的舰队是可以封锁和打到哪里，但是至少中国可以控制，甚至战时驻军派遣舰队。</p>
+                    </li>
+                    <li>
+                        <p class="info">来自南京的网友<span>1小时前</span></p>
+                        <p>小编你知道巽他海峡与龙目海峡在哪吗？这些海峡能比马六甲和克拉运河更近？脑袋有坑吧。你想在新加坡驻军就能驻军吗，也不想想现在谁在控制马六甲，现在中国能明目张胆和他抢地盘？克拉运河开通，别国的舰队是可以封锁和打到哪里，但是至少中国可以控制，甚至战时驻军派遣舰队。</p>
+                    </li>
+                </ul>
+                <div id="J_sayMore" class="say-more"><p><a href="javascript:void(0);">显示更多评论</a></p></div>
+                -->
+            </div>
+        </div>
+        <div class="sidebar fR">
+            <div class="con">
+                <h4 class="clearfix"><p class="t fL">今日聚焦</p></h4>
+                                 <ul class="pic-list clearfix">
+                                      <li class="fL">
+                        <a href="http://news.jstv.com/a/20240318/1710741947791.shtml" target="_blank"><img src="https://images.jstv.com/images/2024/03/18/202403181412181710742338644_968_396x223.jpg"/></a>
+                        <a href="http://news.jstv.com/a/20240318/1710741947791.shtml" target="_blank" title="国产AI大模型：从“吟诗作画”到赋能千行百业">国产AI大模型：从“吟诗作画”到赋能千行百业</a>
+                    </li>
+                                      <li class="fL">
+                        <a href="http://news.jstv.com/a/20240318/1710724177640.shtml" target="_blank"><img src="https://images.jstv.com/images/2024/03/18/202403180911521710724312479_889_594x335.jpg"/></a>
+                        <a href="http://news.jstv.com/a/20240318/1710724177640.shtml" target="_blank" title="本周中东部多地气温波动明显 江南等地明起放晴">本周中东部多地气温波动明显 江南等地明起放晴</a>
+                    </li>
+                                      <li class="fL">
+                        <a href="http://news.jstv.com/a/20240318/1710748395516.shtml" target="_blank"><img src="https://images.jstv.com/images/2024/03/18/202403181556181710748578905_822_660x372.jpg"/></a>
+                        <a href="http://news.jstv.com/a/20240318/1710748395516.shtml" target="_blank" title="官方数据显示中国消费在假日经济提振下持续恢复">官方数据显示中国消费在假日经济提振下持续恢复</a>
+                    </li>
+                                      <li class="fL">
+                        <a href="http://news.jstv.com/a/20240318/1710741922629.shtml" target="_blank"><img src="https://images.jstv.com/images/2024/03/18/202403181408321710742112733_170_371x209.jpg"/></a>
+                        <a href="http://news.jstv.com/a/20240318/1710741922629.shtml" target="_blank" title="“春菜”抢“鲜”上市 家门口的菜市场“内涵”升级更便民">“春菜”抢“鲜”上市 家门口的菜市场“内涵”升级更便民</a>
+                    </li>
+                                  </ul>
+            </div>
+            <div class="con ads">
+              <!-- PHPADM Start From PHPAD.CN -->
+              <!--内容页（新版）_按钮1-->
+              <script type='text/javascript' src='http://gp.jstv.com/static_files/zones/192/192.js'></script>
+              <!-- PHPADM End From PHPAD.CN -->
+            </div>
+                        <div class="con">
+                <h4 class="clearfix"><p class="t fL">新闻排行</p></h4>
+                <ul class="link-list">
+                                                            <li class="n01"><i>1</i><a href="http://news.jstv.com/a/20240318/1710746030296.shtml" target="_blank">中国外交部发言人上新</a></li>
+                                                            <li class="n02"><i>2</i><a href="http://news.jstv.com/a/20240318/1710746481594.shtml" target="_blank">3月18日国内成品油价格按机制不作调整</a></li>
+                                                            <li class="n03"><i>3</i><a href="http://news.jstv.com/a/20240318/1710714822532.shtml" target="_blank">普京赢得俄总统选举</a></li>
+                                                            <li><i>4</i><a href="http://news.jstv.com/a/20240318/1710742927415.shtml" target="_blank">冰雪元素成“顶流” 感受消费热潮把“国韵”“国潮”带回家</a></li>
+                                                            <li><i>5</i><a href="http://news.jstv.com/a/20240318/1710729172591.shtml" target="_blank">“两高”首次将签订“阴阳合同”明确列举为逃税手段</a></li>
+                                    </ul>
+            </div>
+        </div>
+        <div class="handle">
+            <div class="review">
+                 <a id="J_prevBtn" class="prev" href="/a/20171027/1509112079496.shtml" title="骑士输球之谜破解？NBA版窃听风云震撼上演" target="_self">上一篇</a>                 <a id="J_nextBtn" class="next" href="/a/20171027/1509112077502.shtml" title="前有CBA上海哔哩哔哩队，现有NBA布鲁克林淘宝队！" target="_self">下一篇</a>            </div>
+            <ul id="J_toolbar" class="toolbar">
+                <li class="share-btn clearfix">
+                    <p class="fL">
+                        <i class="air-b">layer</i>
+                        <i class="air-d">分享</i>
+                    </p>
+                    <i class="icon fR">icon</i>
+                </li>
+                <li class="comment-btn clearfix">
+                    <p class="fL">
+                        <i class="air-b">layer</i>
+                        <i class="air-d"><a href="http://news.jstv.com/a/20171027/1509112078730.shtml#SOHUCS" style="color:#FFF;">评论</a></i>
+                    </p>
+                    <i class="icon fR">icon</i>
+                </li>
+                <li class="gotop-btn clearfix">
+                    <p class="fL">
+                        <i class="air-b">layer</i>
+                        <i class="air-d">置顶</i>
+                    </p>
+                    <i class="icon fR">icon</i>
+                </li>
+            </ul>
+        </div>
+    </div>
+    
+<!-- footer start -->
+<div class="footer">
+    <div class="footer-con clearfix wrap">
+        <ul>
+             <li>
+                <h4><a href="http://news.jstv.com/" target="_blank">荔枝新闻</a></h4>
+                <p>
+                    <a href="http://news.jstv.com/js/" target="_blank">江苏</a>
+                    <a href="http://news.jstv.com/zxc/" target="_blank">在现场</a>
+                    <a href="http://news.jstv.com/gn/" target="_blank">国内</a>
+                    <a href="http://news.jstv.com/sh/" target="_blank">社会</a>
+                    <!-- <a href="http://www.jstv.com/topic/" target="_blank">专栏</a> -->
+                    <a href="http://photo.jstv.com/" target="_blank">图集</a>
+                    <a href="http://news.jstv.com/jsh/" target="_blank">军事</a>
+                    <!--<a href="http://auto.jstv.com/" target="_blank">汽车</a>-->
+                    <a href="http://finance.jstv.com/" target="_blank">财经</a>
+                </p>
+            </li>
+           <!--
+             <li>
+                <h4><a href="http://i.jstv.com/" target="_blank">荔枝社区</a></h4>
+                <p>
+                    <a href="http://i.jstv.com/index.php?app=weiba&mod=Index&act=index" target="_blank">热门话题</a>
+                    <a href="http://i.jstv.com/weiba/weibalist" target="_blank">推荐圈子</a>
+                    <a href="http://i.jstv.com/app/event" target="_blank">精选活动</a>
+                    <a href="http://i.jstv.com/weiba/189" target="_blank">台前幕后</a>
+                    <a href="http://i.jstv.com/weiba/90" target="_blank">都市生活</a>
+                </p>
+            </li>
+            -->
+             <li>
+                <h4><a href="http://www.jstv.com/n/gdw/ad/" target="_blank">关于我们</a></h4>
+                <p>
+                    <a rel="nofollow" href="http://weibo.com/p/1002061796087453/home?from=page_100206&mod=TAB#place" target="_blank">新浪微博</a>
+                    <!--<a rel="nofollow" href="http://t.qq.com/jstvjstv?preview" target="_blank">腾讯微博</a>-->
+                    <!--<a href="#">微信公众号</a>-->
+                    <a href="http://www.jsbc.com/" target="_blank">总台官网</a>
+                </p>
+            </li>
+             <li>
+                <h4><a href="#">产品集群</a></h4>
+                <p>
+                    <a href="http://www.jstv.com/s/lzxw5/" target="_blank">荔枝新闻</a>
+                    <a href="http://www.ourjiangsu.com/app/download/pc.html" target="_blank">我苏</a>
+                    <!--<a href="http://www.jstv.com/mobile/platform/index.shtml#a_wxjs" target="_blank">无线江苏</a>-->
+                    <!--<a href="http://www.jstv.com/mobile/cjsjt/">天翼长江</a>-->
+                    <!--<a href="http://www.jstv.com/wojia/download/" target="_blank">沃家视频</a>-->
+                    <!--<a href="http://i.jstv.com/" target="_blank">荔枝社区</a>-->
+                </p>
+            </li>
+        </ul>
+    </div>
+    <div class="footer-bottom">
+<!--
+        <p><a href="http://www.jstv.com/n/gdw/ad/" target="_blank">关于我们</a>|<a href="http://www.jstv.com/n/gdw/ad/" target="_blank">网站介绍</a>|<a href="http://www.jsbc.com/" target="_blank">集团网</a>|<a href="http://www.jstv.com/n/gdw/ad/" target="_blank">产品与服务</a>|<a href="http://www.jstv.com/n/gdw/ad/" target="_blank">广告服务</a>|<a href="http://www.jstv.com/n/gdw/ad/" target="_blank">网站地图</a></p>
+-->
+        <p class="mt20">
+		<a rel="nofollow" href="https://www.jstv.com/licence/licence2023.pdf" target="_blank">互联网新闻信息服务许可证：32120170003</a> 
+		<a rel="nofollow" href="https://beian.miit.gov.cn" target="_blank">苏ICP备07025745号-1</a>  
+		<a rel="nofollow" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=32010202010067" target="_blank"> <img src="http://static.jstv.com/ui/jstv/images/bata.png"> 公安备案号：32010202010067</a>
+		<a rel="nofollow" href="https://www.jstv.com/stxk2024.pdf" target="_blank">信息网络传播视听节目许可证号：1003036</a>
+                <a rel="nofollow" href="https://221.226.219.130:80/login" target="_blank">江苏省网络视听违规节目举报窗口</a>
+		</p>
+        <!--<p> 本网“恋童癖”等涉儿童色情信息举报  邮箱：jubao@vip.jsbc.com  24小时举报电话:（025）83187997</p>-->
+        <p>违法和不良信息举报电话：（025）83187997 <a href="http://www.12377.cn" target="_blank" style="color:#888888;">中国互联网举报中心</a> 举报邮箱：litchi@vip.jsbc.com<a href="http://static.jstv.com/ui/jstv/images/cns.jpg" target="_blank" style="color:#888888;">跟帖评论自律管理承诺书</a><a href="http://www.12377.cn/node_548446.htm" target="_blank" style="color:#888888;">网络举报APP下载</a></p>
+        <p>Copyright©2009-2022　江苏省广播电视总台版权所有</p>
+    </div>
+</div>
+<!-- footer end -->
+
+    <!-- 分享浮层 start -->
+    <div class="mask-body hide">layer</div>
+    <div class="share-layer hide">
+        <div class="J-share share-box"  data-id="" data-url="http://news.jstv.com/a/20171027/1509112078730.shtml" data-title="跟着攀岩大师去开线，999元开线课程荣耀大礼包" data-summary="" data-pic="http://static.jstv.com/img/2017/10/27/201710271509112078312_0_0.jpg">
+            <span class="title">快乐分享</span>
+            <ul class="clearfix">
+                <li class="weibo-share" data-name="sinaminiblog"><a rel="nofollow" href="javascript:void(0);"></a><span>新浪微博</span></li>
+                <li class="friend-share" data-name="weixin"><a rel="nofollow" href="javascript:void(0);"></a><span>微信朋友圈</span></li>
+                <li class="weixin-share" data-name="weixin"><a rel="nofollow" href="javascript:void(0);"></a><span>微信好友</span></li>
+                <li class="qzone-share" data-name="qzone"><a rel="nofollow" href="javascript:void(0);"></a><span>QQ空间</span></li>
+                <!--<li class="like-share" data-name="like"><a rel="nofollow" href="javascript:void(0);"></a><span>253</span></li>-->
+            </ul>
+            <div class="weixin-layer">
+                <img src="" alt="">
+                <i class="ico-arr"></i>
+            </div>
+        </div>
+        <a href="javascript:void(0);" class="close"></a>
+    </div>
+    <!-- 分享浮层 end -->
+
+   
+    <script type="text/javascript" src="http://static.jstv.com/ui/common/js/common.js"></script>
+    <script type="text/javascript" src="http://static.jstv.com/ui/jstv/js/article.js"></script>
+    <!-- pinglun begin -->
+    <script charset="utf-8" type="text/javascript" src="http://changyan.sohu.com/upload/changyan.js" ></script>
+    <script type="text/javascript">
+    var _config = { categoryId : '31380.1444879038'};
+    window.changyan.api.config({
+        appid: 'cyr7A7rey',
+        conf: 'prod_28906041af66e9058de9fde01d54540d'
+    });
+	$(function(){
+		var id=11711773;//文章源id
+		var idVote=0;//视频播放器和图集的id
+		var hasVoted = parseInt($.cookie("hasVoted"+id+idVote));
+		//投票接口
+        var optionsArr=[],votesNum=[],sumCount=0;
+        if(idVote){
+            $(".vote").css("display","block");
+            $.post("http://news.jstv.com/api/RichArticle/Vote/"+id,function(data){
+                if(!data.ResultCode){
+                    sumCount=data.Data.VoteCount;
+                    for(var attr in data.Data){
+                        if(attr=="MyOption1" && data.Data.MyOption1!=""){
+                            optionsArr.push(data.Data.MyOption1);
+                            votesNum.push(data.Data.Option1Count);
+                        }
+                        if(attr=="MyOption2" && data.Data.MyOption2!=""){
+                            optionsArr.push(data.Data.MyOption2);
+                            votesNum.push(data.Data.Option2Count);
+                        }
+                        if(attr=="MyOption3" && data.Data.MyOption3!=""){
+                            optionsArr.push(data.Data.MyOption3);
+                            votesNum.push(data.Data.Option3Count);
+                        }
+                        if(attr=="MyOption4" && data.Data.MyOption4!=""){
+                            optionsArr.push(data.Data.MyOption4);
+                            votesNum.push(data.Data.Option4Count);
+                        }
+                        if(attr=="MyOption5" && data.Data.MyOption5!=""){
+                            optionsArr.push(data.Data.MyOption5);
+                            votesNum.push(data.Data.Option5Count);
+                        }
+                        if(attr=="MyOption6" && data.Data.MyOption6!=""){
+                            optionsArr.push(data.Data.MyOption6);
+                            votesNum.push(data.Data.Option6Count);
+                        }
+                        if(attr=="MyOption7" && data.Data.MyOption7!=""){
+                            optionsArr.push(data.Data.MyOption7);
+                            votesNum.push(data.Data.Option7Count);
+                        }
+                        if(attr=="MyOption8" && data.Data.MyOption8!=""){
+                            optionsArr.push(data.Data.MyOption8);
+                            votesNum.push(data.Data.Option8Count);
+                        }
+                        if(attr=="MyOption9" && data.Data.MyOption9!=""){
+                            optionsArr.push(data.Data.MyOption9);
+                            votesNum.push(data.Data.Option9Count);
+                        }
+                        if(attr=="MyOption10" && data.Data.MyOption10!=""){
+                            optionsArr.push(data.Data.MyOption10);
+                            votesNum.push(data.Data.Option10Count);
+                        }
+                        if(attr=="MyOption11" && data.Data.MyOption11!=""){
+                            optionsArr.push(data.Data.MyOption11);
+                            votesNum.push(data.Data.Option11Count);
+                        }
+                        if(attr=="MyOption12" && data.Data.MyOption12!=""){
+                            optionsArr.push(data.Data.MyOption12);
+                            votesNum.push(data.Data.Option12Count);
+                        }
+                    }
+                    $(".vote>header>span").eq(1).html(sumCount+"人参与");
+                    $(".voteContent>h3").html(data.Data.Title);
+                    if(hasVoted == ""+id+idVote){
+                        //$(".voteContent>h3,.voteContent>ul,#submitBtn").remove();//清空
+                        $(".voteContent>ul,#submitBtn").remove();
+                        var votesSum=0,percentSum=0;//获取总的投票数
+                        for(var n=0;n<votesNum.length;n++){
+                            votesSum+=votesNum[n];
+                        }
+                        for(var i=0;i<optionsArr.length;i++){
+                            //选项optionsArr
+                            //投票数votesNum
+                            //当前的percent
+                            if(i<optionsArr.length-1){
+                                console.log(votesNum[i]);
+                                console.log(votesSum);
+                                var percent = parseInt(votesNum[i]/votesSum*100);
+                                console.log(percent);
+                                $(".voteContent").append('<div class="result-per">\
+						<p>'+(i+1)+'、'+optionsArr[i]+'</p>\
+						<div class="progress">\
+							<div class="rltprogress-inner" style="width:'+percent+'%;"></div>\
+							<span class="percentNum">'+percent+'%</span>\
+						</div>\
+					</div>');
+                                percentSum+=percent;
+                            }
+                            if(i==(optionsArr.length-1)){//最后一项
+                                $(".voteContent").append('<div class="result-per">\
+						<p>'+(i+1)+'、'+optionsArr[i]+'</p>\
+						<div class="progress">\
+							<div class="rltprogress-inner" style="width:'+(100-percentSum)+'%;"></div>\
+							<span class="percentNum">'+(100-percentSum)+'%</span>\
+						</div>\
+					</div>');
+                            }
+                        }
+                    }else{
+                        for(var i=0;i<optionsArr.length;i++){
+                            $(".voteContent>ul").append("<li>"+optionsArr[i]+"</li>");
+                        }
+                    }
+                    if(data.Data.LorM=="单选"){
+                        $(".voteContent li").click(function(){
+                            $(".voteContent li").removeClass("selected");
+                            $(this).addClass("selected");
+                        });
+                    }else if(data.Data.LorM=="多选"){
+                        $(".voteContent li").click(function(){
+                            if($(this).hasClass("selected")){
+                                $(this).removeClass("selected");
+                            }else{
+                                $(this).addClass("selected");
+                            }
+                        });
+                    }
+
+                }else{
+                    //alert(data.Message);
+                    $(".vote").css("display","none");
+                }
+            },"json");
+        }
+        else{
+            $(".vote").css("display","none");
+        }
+		
+		$("#submitBtn").click(function(){
+            var ans= [];//点赞的选项的位置
+            var selectedIndex = $(".voteContent li.selected");
+            for(var i=0;i<selectedIndex.length;i++){
+                ans.push(selectedIndex.eq(i).index()+1);
+                votesNum[selectedIndex.eq(i).index()]++;
+            }
+            console.log(votesNum);//选中后提交后改变的投票数
+            if(ans.length!=0){
+                $.ajax({
+                    url:"http://news.jstv.com/api/vote",
+                    success:function(data){
+                        $.cookie("hasVoted"+id+idVote,""+id+idVote);
+                        if(data.ResultCode==0){
+                            $(".vote>header>span").eq(1).html((sumCount+1)+"人参与");
+                            $(".voteContent>ul,#submitBtn").remove();//清空
+                            var votesSum=0,percentSum=0;//获取总的投票数
+                            for(var n=0;n<votesNum.length;n++){
+                                votesSum+=votesNum[n];
+                            }
+                            for(var i=0;i<optionsArr.length;i++){
+                                //选项optionsArr
+                                //投票数votesNum
+                                //当前的percent
+                                if(i<optionsArr.length-1){
+                                    console.log(votesNum[i]);
+                                    console.log(votesSum);
+                                    var percent = parseInt(votesNum[i]/votesSum*100);
+                                    console.log(percent);
+                                    $(".voteContent").append('<div class="result-per">\
+							<p>'+(i+1)+'、'+optionsArr[i]+'</p>\
+							<div class="progress">\
+								<div class="rltprogress-inner" style="width:'+percent+'%;"></div>\
+								<span class="percentNum">'+percent+'%</span>\
+							</div>\
+						</div>');
+                                    percentSum+=percent;
+                                }
+                                if(i==(optionsArr.length-1)){//最后一项
+                                    $(".voteContent").append('<div class="result-per">\
+							<p>'+(i+1)+'、'+optionsArr[i]+'</p>\
+							<div class="progress">\
+								<div class="rltprogress-inner" style="width:'+(100-percentSum)+'%;"></div>\
+								<span class="percentNum">'+(100-percentSum)+'%</span>\
+							</div>\
+						</div>');
+                                }
+                            }
+                        }else{
+                            alert(data.Message);
+                        }
+                    },
+                    type:"post",
+                    data:JSON.stringify({VoteKey:id,Side:ans.join(","),UID:"0"}),
+                    dataType: "json",
+                    contentType:"application/json"
+
+                });
+            }
+        });
+	
+	})
+    </script>
+    <!-- pinglun end -->
+<!-- Gridsum tracking code begin. -->
+<script type='text/javascript'>
+    (function () {
+        var s = document.createElement('script');
+        s.type = 'text/javascript';
+        s.async = true;
+        s.src = (location.protocol == 'https:' ? 'https://ssl.' : 'http://static.') + 'gridsumdissector.com/js/Clients/GWD-002792-01BE9A/gs.js';
+        var    firstScript = document.getElementsByTagName('script')[0];
+        firstScript.parentNode.insertBefore(s, firstScript);
+    })();
+</script>
+<!--Gridsum tracking code end. -->
+</body>
+<!-- PHPADM Start From PHPAD.CN -->
+<!-- 请置于html代码最底部-->
+<script type='text/javascript'>
+PHPADM_ReloadZoneCode();
+</script>
+<!-- PHPADM End From PHPAD.CN -->
+</html>

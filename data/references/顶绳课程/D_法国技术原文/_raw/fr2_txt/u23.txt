@@ -1,0 +1,57 @@
+﻿Comparaison chutes avec masse rigide/humain
+Performance et information produits
+Les essais présentés ci-dessus avaient pour but de mettre des valeurs sur des chutes impliquant des personnes réelles.
+Pour comparaison, nous avons refait ces mêmes séries de chutes en s'appuyant sur le modèle normatif : masses rigides et GRIGRI 2 fixés à l’ancrage.
+Avertissement
+Avertissement
+Lisez attentivement les notices techniques des produits utilisés dans ce conseil avant de le consulter. Vous devez avoir compris les informations de la notice technique pour pouvoir comprendre ce complément d’informations.
+Maîtriser ces techniques nécessite une formation et un entraînement spécifique. Validez avec un professionnel votre capacité à refaire la manipulation, seul, en toute sécurité, avant de la reproduire en autonomie.
+Nous donnons des exemples de techniques liées à votre activité. Il peut en exister d’autres que nous ne décrivons pas ici.
+Facteur 0,3
+Facteur 0,7
+Effort sur l'ancrage
+Effort au grimpeur
+Ces essais font apparaître des différences très importantes entre les deux protocoles : l’effort au niveau du grimpeur augmente jusqu’à 70 % avec une masse rigide.
+Ces différences s’expliquent par les nombreux éléments, autres que la corde, qui contribuent à dissiper l’énergie de la chute : absorption dans les deux corps, déplacement de l’assureur, glissement de la corde dans l’appareil…
+Conclusion
+L’ensemble de ces essais permet de mettre des valeurs sur des chutes impliquant des personnes réelles.
+De telles mesures comportent nécessairement une incertitude élevée, mais permettent d’apporter plusieurs informations importantes :
+Les efforts en jeu lors d’une chute réelle sont très éloignés des efforts communiqués par les tests de normes.
+Dans la pratique, des éléments autres que la corde contribuent à dissiper l’énergie en jeu lors d’une chute.
+La compréhension de la chute doit prendre en compte l’ensemble de ces éléments et non plus se focaliser uniquement sur la corde.
+Il est difficile de contrôler tous les facteurs dissipant l’énergie de la chute. En revanche, il est facile d’influencer la possibilité de mouvement de l’assureur. La mise en mouvement de l’assureur permet en effet de dissiper une partie importante de l’énergie et donc de limiter les efforts en jeu. Au sol, il est primordial de se laisser entraîner pour dynamiser l’arrêt de la chute. À un relais, il est judicieux de se longer long, lorsque l’environnement le permet, pour permettre la mise en mouvement.
+Conseils techniques - Escalade en salle et en falaise
+Élongation
+Élongation
+Utilisation des poulies avec des cordes ou cordelettes de petit diamètre
+Utilisation des poulies avec des cordes ou cordelettes de petit diamètre
+Auto-assurage non autorisé avec GRIGRI, GRIGRI + et NEOX
+Auto-assurage non autorisé avec GRIGRI, GRIGRI + et NEOX
+Longueur de ma corde neuve et milieu de corde
+Longueur de ma corde neuve et milieu de corde
+Comportement des cordes neuves
+Comportement des cordes neuves
+Force de choc - normes
+Force de choc - normes
+Comment a été déterminée la force de choc max. à 12kN ?
+Comment a été déterminée la force de choc max. à 12kN ?
+Quand remplacer sa corde ?
+Quand remplacer sa corde ?
+Comment retirer les aimants des boucles aimantées de la jugulaire de votre casque ?
+Comment retirer les aimants des boucles aimantées de la jugulaire de votre casque ?
+En cours de consultation
+Comparaison chutes avec masse rigide/humain
+Comparaison chutes avec masse rigide/humain
+À quoi correspond la force de choc d'une corde ?
+À quoi correspond la force de choc d'une corde ?
+STRING, montage et précautions
+STRING, montage et précautions
+Influence de l'appareil d'assurage
+Influence de l'appareil d'assurage
+Efforts en jeu lors d'une chute
+Efforts en jeu lors d'une chute
+Vidéo - Comment nettoyer et entretenir mon NEOX
+Vidéo - Comment nettoyer et entretenir mon NEOX
+Diapositive précédente
+Diapositive suivante
+<div class="carousel-wrapper" data-ga4-list-id="pdp-products-recos" data-ga4-list-name="

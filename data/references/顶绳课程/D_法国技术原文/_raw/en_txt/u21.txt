@@ -1,0 +1,217 @@
+﻿Belay loop and tie-in points: where do I attach my lanyard, my belay device and my rope?
+Basic Techniques
+The front part of a climbing harness usually has a belay loop and two tie-in points. These parts provide a place to attach a lanyard, a belay device and a rope.
+Warning
+Warning
+Carefully read the Instructions for Use referenced in this Tech Tip before reading the Tech Tip itself. You must have read and understood the Instructions for Use to understand this supplementary information.
+Performing these techniques requires specific training. Work with a professional to confirm your ability to perform these techniques safely and independently before attempting them unsupervised.
+We provide examples of techniques related to your activity. Other techniques not described here may also exist.
+1. Where do I attach my lanyard?
+From a safety and strength perspective, the lanyard can be attached to the belay loop or to the two tie-in points. But as a matter of comfort, it is preferable to attach your lanyard to the belay loop.
+Petzl recommends attaching your lanyard to the belay loop.
+The lanyard attached to the belay loop helps maintain good harness geometry without affecting comfort. It allows the tie-in points to move freely and does not hinder the climber’s mobility. It also keeps the tie-in points clear, for attaching a single rope or two half ropes.
+A lanyard attached to the two tie-in points brings the upper and lower parts of the harness closer together. This reduces the climber’s comfort and mobility.
+2. Where do I attach my belay device?
+A common error is to attach the belay device to the two tie-in points instead of to the belay loop. WARNING: when connected to the two tie-in points, the carabiner will not be properly loaded.
+The belay device must always be attached to the belay loop.
+This attachment allows the belay device to move freely and helps prevent cantilever loading of the carabiner.
+WARNING: when the belay device is attached to the two tie-in points of a harness, the carabiner is not free to move and becomes loaded on the minor axis:
+- there is a risk of the carabiner breaking if the climber falls
+- there is a risk of the carabiner gate opening
+3. Where do I attach my rope?
+From a safety and strength perspective, there is no risk in tying in with a figure-eight knot or a bowline knot on the belay loop instead of to the two tie-in points.
+But as a matter of durability and wear, it is preferable to tie in to the two tie-in points.
+Petzl recommends tying in to the two tie-in points.
+The tie-in points were designed to be loaded frequently by the rope (repeated climber falls while working a route). They are reinforced with protective webbing and are thus more wear-resistant. Also, on certain harnesses, a red wear indicator incorporated into the tie-in points helps you know when the harness should be retired. This makes it easier to inspect your equipment.
+Tying in to the belay loop is reserved for mountaineering where falls are rare, as with the ALTITUDE and TOUR harnesses for example.
+Repeated falls on the belay loop when sport climbing will result in premature wear of the harness.
+WARNING: be sure to take care when tying in.
+Once everything is set up, remember to do a partner check before starting to climb:
+Tech Tips - Indoor and Outdoor Climbing
+How to clean the anchor
+How to clean the anchor
+Knots
+Knots
+Spotting and belaying at the start of the route
+Spotting and belaying at the start of the route
+Friction hitches
+Friction hitches
+Universal technique for correct use of a belay device.
+Universal technique for correct use of a belay device.
+PARTNER CHECK
+PARTNER CHECK
+How to coil the rope?
+How to coil the rope?
+VIDEO - Specific left-handed technique
+VIDEO - Specific left-handed technique
+Tying in with a figure 8 knot
+Tying in with a figure 8 knot
+Hands-free position with GRIGRI, GRIGRI + and NEOX
+Hands-free position with GRIGRI, GRIGRI + and NEOX
+Good practices for belaying a lead climber
+Good practices for belaying a lead climber
+Video: Belaying with a GRIGRI
+Video: Belaying with a GRIGRI
+Belay technique: taking up slack
+Belay technique: taking up slack
+Dynamic belaying with the GRIGRI
+Dynamic belaying with the GRIGRI
+Currently viewing
+Belay loop and tie-in points: where do I attach my lanyard, my belay device and my rope?
+Belay loop and tie-in points: where do I attach my lanyard, my belay device and my rope?
+Primary dangers when using a rope
+Primary dangers when using a rope
+Rope too short: warning - danger!
+Rope too short: warning - danger!
+Top-rope belaying with the GRIGRI anchored to the ground.
+Top-rope belaying with the GRIGRI anchored to the ground.
+Positioning the quickdraw and clipping the rope
+Positioning the quickdraw and clipping the rope
+Video – 3 Ways to Clip a Quickdraw
+Video – 3 Ways to Clip a Quickdraw
+Belaying with the REVERSO
+Belaying with the REVERSO
+Belaying with the GRIGRI
+Belaying with the GRIGRI
+Consequences of poor rope drag management in a common fall
+Consequences of poor rope drag management in a common fall
+Communication when climbing
+Communication when climbing
+Change in the length of my rope after use
+Change in the length of my rope after use
+Recovering quickdraws in an overhang while descending
+Recovering quickdraws in an overhang while descending
+Fall factor and impact force - theory
+Fall factor and impact force - theory
+Lowering
+Lowering
+Positioning the quickdraw and clipping the rope
+Positioning the quickdraw and clipping the rope
+Belaying a leader climber: vigilance, anticipation and mobility
+Belaying a leader climber: vigilance, anticipation and mobility
+Video - The Worst Belayer in the World
+Video - The Worst Belayer in the World
+Normal sound of the NEOX when taking up slack
+Normal sound of the NEOX when taking up slack
+How to Belay Using the NEOX
+How to Belay Using the NEOX
+Stopping a climbing fall
+Stopping a climbing fall
+Previous slide
+Next slide
+Products Mentioned In This Tech Tip
+CORAX
+CORAX
+Very comfortable and fully adjustable harness for gym and outdoor climbing
+Sport universe
+SELENA
+SELENA
+Comfortable women's harness for the gym, single pitch, or multi-pitch routes
+Sport universe
+SAMA
+SAMA
+Comfortable harness for the gym, single pitch, or multi-pitch routes
+Sport universe
+LUNA
+LUNA
+Comfortable and adjustable women’s harness for single pitch, multi-pitch, and trad climbing
+Sport universe
+ADJAMA
+ADJAMA
+Comfortable and adjustable harness for single pitch, multi-pitch, and trad climbing
+Sport universe
+SITTA
+SITTA
+Lightweight and comfortable technical harness for performance climbing and mountaineering
+Sport universe
+HIRUNDOS
+HIRUNDOS
+Lightweight and comfortable harness for performance at the gym, crag, or on multi-pitch routes
+Sport universe
+AQUILA
+AQUILA
+Comfortable and adjustable harness for performance single pitch, multi-pitch, and trad climbing
+Sport universe
+CONNECT ADJUST
+CONNECT ADJUST
+Adjustable single lanyard for climbing and mountaineering
+Sport universe
+DUAL CONNECT ADJUST
+DUAL CONNECT ADJUST
+Adjustable double lanyard for multi-pitch climbing
+Sport universe
+Previous slide
+Next slide
+Subscribe now for the latest Petzl news,
+delivered right to your inbox!
+Email
+Example: Lover@petzl.com
+Subscribe
+Subscribe
+We test and qualify our products beyond required standards.
+Learn about our industrial excellence
+We’re working to reduce waste and our carbon footprint.
+Learn about our objectives
+We connect with communities around the world.
+Learn about our community engagement
+We build your equipment to last.
+Learn about our commitments
+Help
+FAQ
+Help and Contact
+Terms and Policies
+Spare Parts
+Information
+The Petzl Brand
+Join Us
+Petzl Solutions
+Safety Alerts
+Commitments
+Corporate Social Responsibility
+Petzl Foundation
+Other Petzl Pages
+Professional
+Gym & Park
+Tactical Solutions
+Dealers & Press
+International (English)
+Accessibility
+Privacy and Cookies Policy
+Legal Notice
+Go to our Tiktok page
+Go to our YouTube page
+Go to our Instagram page
+Go to our Linkedin page
+Go to our Facebook page
+The activities depicted are inherently dangerous. All users must be trained and competent in the use of the equipment for these activities.
+©2026 Petzl Distribution - All Rights Reserved.
+Close search
+Search
+When entering at least 3 characters, the content below will be updated with a list of available categories and products related to your search. To navigate to them, use the TAB key. The “Search” button will take you to the details page for your search.
+Popular Searches
+Work at height products
+Sport climbing products
+Rescue techniques
+Mountaineering tips
+Rope access products
+ABSORBICA tech tips
+Kids' harnesses
+Best Sellers
+VERTEX ® VENT
+VERTEX ® VENT
+Comfortable ventilated helmet
+Pro universe
+SWIFT ® RL
+SWIFT ® RL
+Ultra-powerful and rechargeable multi-beam headlamp with an ultra-thin headband and REACTIVE LIGHTING technology. 1200 lumens
+Sport universe
+New
+//<!--
+/* <![CDATA[ */
+(function(){
+try {
+if(window.CQuotient) {
+var cq_params = {};
+cq_params.cookieId = window.CQuotient.getCQCookieId();
+cq_params.userId = window.CQuotient.getCQUserId();
+cq_

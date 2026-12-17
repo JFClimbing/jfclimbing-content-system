@@ -1,0 +1,460 @@
+SOURCE_URL: https://www.ffme.fr/escalade/formation-escalade/formation-professionnelle/cqp-aesa/
+FINAL_URL: https://www.ffme.fr/escalade/formation-escalade/formation-professionnelle/cqp-aesa/
+HTTP_STATUS: 200
+FETCHED: 2026-10-14
+=====
+CQP AESA - FFME
+Escalade
+Ski-alpinisme
+Montagne/canyon
+Loisir et stages
+FFME
+Emploi / Formation
+Partenaires
+Médias
+Mes Espaces
+Menu
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation compétitions escalade
+Equipe de France d’escalade
+Roc aventure programme
+Sites naturels
+Sites naturels d’escalade
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+Assistance à Maîtrise d’Ouvrage
+P’tits grimpeurs
+Stages
+Fiches techniques
+Ski-alpinisme
+Montagne / Canyon
+Loisir et stages
+FFME
+Fédération
+Présentation
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Santé
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Contact
+Formation
+Organisation
+Présentation de l’organisme de formation de la FFME
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires emploi
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Partenaires
+Médias
+FFME.SHOP
+Le Centre de Formation par Apprentissage (CFA)
+Présentation
+Se développer
+Compétitions et haut niveau
+Escalade
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Ski-Alpinisme
+Accueil
+Présentation
+Compétition
+Calendrier national
+Résultats
+Coupe de France
+Organiser
+Officiels
+Les équipes jeunes
+Textes et règlements
+Equipe de France
+Stages
+Fiches techniques
+Montagne/Canyon
+Accueil
+Alpinisme
+Equipes nationales
+Expéditions
+Stages
+Fiches techniques
+Canyon
+Pratiquer
+Canyon attitude
+CCI
+Stages
+Sites de pratique
+Fiches techniques et normes
+La Commission nationale canyonisme
+Randonnée montagne
+Raquette à neige
+Ski de randonnée
+FFME
+La fédération
+Se licencier – Espace pratiquant
+S’affilier – Espace structure
+Prévention des violences et numéros d’urgence
+Engagement environnemental et social de la FFME
+Les aides financières
+Projets Sportifs Fédéraux (PSF)
+Haut niveau
+Fiches médicales
+Sécurité
+Secours en montagne
+Appels d’offre / Consultations / Prestation de service
+FFME.SHOP
+Mes Espaces
+myFFME
+Espace licencié (formations et avantages licenciés uniquement)
+myCOMPET
+Intranet
+Espace pro
+Formation
+Organisation
+Présentation de l’organisme de formation
+Le Centre de Formation par Apprentissage (CFA)
+Taxe d’apprentissage
+Règlementation de la formation
+Filières de formation
+Financements de la formation
+Emploi
+Ressources documentaires
+Bourse à l’emploi
+Recruter
+Formations professionnelles
+CQP AESA
+TFP MESA
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Formations fédérales
+Escalade
+Ski-alpinisme
+Montagne
+Canyon
+Passeports
+Escalade
+Para-escalade
+Ski-alpinisme
+Montagne
+Canyon
+Offre de services Collectivités / STAPS
+Médias
+Presse
+Chiffres clefs
+Photos
+Loisir et stages
+Présentation
+Promouvoir les activités
+Agenda loisir
+Stages montagne et escalade
+CQP AESA
+Accueil
+Compétition
+Calendrier
+Résultats
+Classement
+Organiser
+Officiels
+Règlementation
+Equipe de France
+Roc aventure programme
+Sites naturels
+Sites naturels
+Nos falaises – Notre patrimoine
+Trouver un site
+Structure artificielle
+Trois disciplines / Trois équipements
+Réglementation
+Conception
+PNSAE
+AMO
+Para-escalade
+Présentation
+Se développer
+Compétitions et haut niveau
+P’tits grimpeurs (3 à 7 ans)
+Stages
+Fiches techniques
+Se licencier
+FFME.SHOP Pratiquer
+CQP Animateur escalade sur SAE
+Par délégation de la branche professionnelle sport, l’Organisme de formation de la Fédération organise les formations au Certificat de Qualification Professionnelle « Animateur d’Escalade sur Structure Artificielle » (CQP AESA). Plusieurs sessions sont proposées chaque année, en collaboration avec des ligues, comités territoriaux, ou salles commerciales proposant d’accueillir la formation sur leurs territoires. Les dates et lieux sont mis à jour sur cette page au fur et à mesure de l’ouverture de nouvelles sessions.
+Info : le Parcours de formation du licencié pour initier et / ou entrainer , ici .
+L’organisme de formation de la FFME est certifié Qualiopi pour les actions de formation, les actions de formation en apprentissage et l’accompagnement VAE. Vous pouvez télécharger ici le certificat .
+INFORMATION :
+L’enregistrement du CQP AESA au RNCP a été renouvelé par France Compétences, pour une durée de 3 ans . La certification est désormais enregistrée sous le numéro RNCP40397 sur un niveau 3 de la classification des certifications.
+Les candidats ayant obtenu le CQP AESA RNCP36154 conservent les prérogatives associées à ce diplôme, sous réserve de mise à jour de la carte professionnelle dans les conditions réglementairement prévues.
+Présentation
+Le Certificat de Qualification Professionnelle « Animateur d’Escalade sur Structure Artificielle » (CQP AESA) est une certification professionnelle enregistrée au Répertoire National des Certifications Professionnelles sous le numéro RNCP40397 jusqu’au 28/03/2028. Elle est délivré par l’Organisme Certification de la branche professionnelle sport (OCSport). Le CQP AESA permet à son titulaire d’encadrer contre rémunération en autonomie des activités d’escalade sur structures artificielles d’escalade, tout public en initiation.
+Cette certification est particulièrement adaptée aux personnes souhaitant débuter dans l’encadrement professionnel de l’escalade, au titre d’une activité primaire ou secondaire, et auprès de public en initiation.
+Le titulaire du CQP AESA est un animateur professionnel de l’escalade, il encadre tous les publics de l’initiation jusqu’à l’autonomie sur SAE.
+Quelques informations concernant la réussite à la formation et le taux d’insertion professionnelle :
+En 2025, le taux de réussite au diplôme du CQP AESA, via la formation, est de
+90 % (diplôme acquis en totalité). Ce taux est de 100% pour les personnes ayant fait une demande d’obtention du CQP AESA par la voie de la VAE.
+Le taux d’interruption en cours de formation est quant à lui de 17% cette même année (56% pour les candidats en parcours VAE).
+En 2024, le taux d’insertion professionnelle dans le métier six mois après l’obtention du diplôme est de 78%.
+En 2023, le taux d’insertion professionnelle dans le métier deux ans après l’obtention du diplôme est de 86%.
+Arrêté du 12 septembre 2025
+Personnes en situation de handicap :
+La formation du CQP AESA est accessible aux personnes en situation de handicap. La formation sera adaptée en accord avec la Branche Sport.
+Consultez la fiche informative relative à l’accueil des PSH
+Contact /référent FFME : Solène LAMBALLE, mail : s.lamballe@ffme.fr
+Objectifs
+La formation CQP AESA vise à conférer à son titulaire la capacité à :
+Bloc de Compétences 1 : Construire des séances d’initiation à l’escalade sur structure artificielle à destination de tous les publics
+Bloc de Compétences 2 : Conduire son parcours professionnel dans le domaine des activités physiques et sportives
+Les exigences préalables à l'entrée en formation
+Les exigences préalables requises pour accéder à la formation sont :
+Justifier d’une expérience d’encadrement en escalade ;
+Justifier d’un niveau technique de pratique personnelle de l’escalade.
+Expérience d’encadrement en escalade
+Vous devez justifier d’une expérience d’encadrement ou co-encadrement en escalade d’une durée de soixante quinze heures dans les trois dernières années, dont au moins cinquante heures dans la discipline difficulté. Cette exigence est vérifiée par la production d’une attestation délivrée par le responsable de la structure dans laquelle l’expérience a été réalisée. Plusieurs attestations peuvent être transmises si l’expérience a été acquise au sein de différentes structures.
+Télécharger le formulaire type d’attestation d’expérience d’encadrement.
+Niveau technique de pratique personnelle
+Vous devez justifier d’un niveau technique vérifié par la réalisation d’un test comprenant 4 étapes :
+enchaîner un bloc de niveau 5c pour les femmes, et 6a pour les hommes, sur trois proposées.
+s’encorder ;
+assurer un autre candidat lors de ses essais dans les voies ;
+enchaîner sans point de repos ni chute deux voies de niveau 6b sur trois proposées ;
+Ce test est organisé par le Directeur Technique National de la FFME, qui délivre une attestation de réussite aux candidats ayant validé l’ensemble du test. Le test technique est valable pour une durée de deux ans date à date.
+Est dispensé de la vérification du niveau technique à l’entrée en formation :
+Le Sportif de Haut Niveau inscrit, ou ayant été inscrit, sur liste de haut niveau par le Ministère en charge des sports ;
+Vous pouvez consulter ici le règlement du test technique d’entrée en formation CQP AESA .
+Le dossier d'inscription
+Le candidat souhaitant intégrer une formation CQP AESA doit transmettre un dossier d’inscription comprenant les éléments suivants :
+La copie d’un document d’identité en cours de validité, permettant de vérifier que le candidat est bien âgé de 17 ans révolus le premier jour de la formation en centre ;
+Une photo d’identité ;
+La copie du diplôme de premiers secours PSC1 (ou équivalent : Information sur les équivalences au PSC1 ) – attention, les attestations de formation ne sont pas recevables ;
+Un certificat médical de non contre-indication à la pratique et à l’encadrement de l’escalade datant de moins de six mois à la date de clôture des inscriptions ;
+L’/les attestation(s) d’expérience d’encadrement en escalade (modèle joint ci-dessous) ;
+Une attestation de réussite au test technique d’entrée en formation CQP AESA de moins de deux ans, ou tout document permettant de prétendre à une dispense ;
+Une lettre de motivation, accompagnée d’une présentation de la (les) structure(s) d’accueil envisagée(s) pour votre formation ;
+La justification du niveau de qualification du tuteur envisagé (niveau 4 et carte professionnelle à jour minimum) ;
+L’attestation de prise en charge financière de la formation.
+La formation
+Satisfaire au processus de sélection de l’organisme de formation
+Cette sélection vise à :
+retenir les candidats pouvant réussir la formation ;
+sélectionner les candidats ayant un projet professionnel cohérent et une connaissance suffisante du milieu de l’escalade ;
+limiter la session à un effectif de candidats raisonnable.
+Le jury se prononcera suite à l’étude du dossier d’inscription du candidat, et tout particulièrement la lettre de motivation accompagnée de la présentation de sa ou ses structures d’accueil potentielles, ainsi que son projet professionnel.
+Participer au positionnement
+Le positionnement est réalisé lors d’un entretien en visioconférence entre le candidat et deux évaluateurs. Il s’agit d’un temps obligatoire visant à :
+Informer les candidats de l’organisation de la formation et répondre à leurs questions : calendrier, lieux de formation, modalités de suivi de l’alternance, épreuves d’évaluation, organisation administrative,
+Se prononcer sur d’éventuels allègements ou renforcements de formation au regard du parcours du candidat et des compétences déjà acquises ;
+Contractualiser un Parcours Individuel de Formation (PIF) qui établira le volume horaire exact à suivre pour chaque candidat.
+Durée de la formation
+La durée de la formation CQP AESA, en parcours complet, s’établit à 270 heures de formation, dont :
+165 heures en centre de formation, dont 4 heures d’épreuves de certification
+105 heures en structure d’alternance
+Une formation en alternance
+Les compétences abordées en centre de formation sont mises à l’épreuve du terrain et développées dans une structure d’accueil comme un club, un comité, une salle d’escalade…
+Il est donc important de trouver une structure d’accueil qui permette au stagiaire d’encadrer, d’organiser une session passeport et de participer à la mise en place d’un événement (challenge, compétition, journée promotionnelle,…).
+Cette formation en alternance doit par ailleurs être réalisée auprès d’un tuteur diplômé (niveau 3 minimum), volontaire, et justifiant d’une expérience d’encadrement de l’escalade, qui accompagne le candidat tout au long de formation, et notamment dans la période précédant la vérification des exigences préalables à la mise en situation professionnelle (VEP MSP).
+En effet, la règlementation impose l’acquisition de compétences minimales avant que le candidat puisse encadrer un public en toute autonomie, pour des raisons évidentes de sécurité. Ces compétences sont vérifiées en centre de formation lors d’une épreuve de VEP MSP qui consiste, pour le candidat, à encadrer une séance de découverte de l’escalade en moulinette d’une heure, puis à participer à un entretien de 30′ avec les évaluateurs.
+Le candidat dispose de deux passages pour cette épreuve de VEP MSP. S’il échoue à ces deux passages, il ne peut pas poursuivre la formation et se voit réorienter vers une autre session de formation.
+Certification
+L’acquisition des compétences du CQP AESA est vérifiée au moyen de plusieurs épreuves de certification. A l’issue de la formation, le candidat certifie les compétences acquises pour chaque « unité de compétences » :
+Epreuve 1 relative au BC1 : rédaction d’un dossier portant sur la construction d’au moins 5 séances d’initiation à l’escalade sur SAE (bloc ou diff – 6 grimpeurs minimum), et conduite de l’une de ces séances en structure d’alternance (2h) suivie d’un entretien (30′) – 2h30
+Epreuve 2 relative au BC1 : réalisation d’un sauvetage en SAE (15′), suivie d’un entretien portant sur la réalisation du sauvetage et la prévention des dérives et des violences dans le sport (15′) et d’un entretien portant sur l’utilisation du matériel et des EPI (15′) – 45 minutes
+Epreuve 3 relative au BC2 : présentation d’un projet professionnel (10′), suivie d’un entretien (20′) – 30 minutes
+Pour plus d’informations, consultez : Synthèse des évaluations du CQP AESA
+Bon à savoir : Le candidat doit valider les 2 BC pour être admis et être diplômé. Cependant, le jury final peut vous accorder la validation d’un seul bloc : vous serez alors admis partiellement. Vous pourrez repasser le bloc manquant lors d’une prochaine session de formation.
+Le financement
+Coût de la formation
+Le coût pédagogique de la formation est de 2805 € pour un parcours complet (soit 17€/heure). Le montant est réévalué après le positionnement pour être ajusté au nombre réel des heures de formation à effectuer.
+Des frais de dossier d’un montant de 60 € sont également demandés. Ces frais de dossier sont dûs dès lors que vous avez déposé un dossier d’inscription complet et que le Service Formation de la FFME vous a adressé une convocation pour le positionnement.Ils vous seront facturés même si vous ne poursuivez pas votre formation à l’issue du positionnement (peu importe la cause de l’arrêt de la formation).
+Financement de la formation
+Le CQP AESA est une formation professionnelle enregistrée au Répertoire National des Certifications Professionnelles (RNCP40397). A ce titre, la formation est éligible à plusieurs dispositifs de financement :
+Pour les personnes salariées, la formation est éligible aux dispositifs de financement de la formation professionnelle de l’OPCO de la branche du sport (AFDAS) : plan de développement des compétences, actions individuelles, pro-A ;
+Financement par contrat de professionnalisation . Pour plus d’infos sur le contrat de professionnalisation, consultez notre fiche d’information spécifique : Financer son CQP AESA par un contrat de professionnalisation ;
+Financement par mobilisation du Compte Personnel de Formation (CPF) ;
+Pour les demandeurs d’emploi, des aides individuelles peuvent être mobilisables auprès de France Travail ;
+D’autres aides peuvent être attribuées par certains Conseils Régionaux .
+Attention, la formation CQP AESA n’est pas éligible à un financement par contrat d’apprentissage.
+Equivalences
+Le candidat déjà titulaire de certains diplômes, avant son entrée en formation CQP AESA, peut obtenir certains blocs de compétences du CQP AESA par dispense.
+Titres ou diplômes
+Pré-requis
+à l’entrée
+EPMSP
+BC1
+BC2
+Sportif de haut niveau inscrit ou ayant été inscrit sur liste ministérielle
+Dispense du test technique d’entrée en formation
+CQP AESA RNCP36154
+Dispense
+Dispense
+Autres CQP de la branche du sport
+Dispense
+Sur présentation des diplômes permettant ces équivalences lors du positionnement, le candidat pourra alors être allégé des heures de formation et dispensé des épreuves d’évaluation correspondant aux unités de compétences concernées par l’équivalence.
+Dans les autres cas, des allègements de formation peuvent être attribués à l’occasion du positionnement, au regard des autres diplômes et expériences du candidat. Ces allègements ne dispensent pas du passage des épreuves de certification.
+Validation des Acquis de l'Expérience (VAE)
+Le principe de la VAE
+La Validation des Acquis de l’Expérience (VAE) est un dispositif de reconnaissance des compétences acquises au fur et à mesure de l’expérience d’une personne, qu’il s’agisse d’une expérience professionnelle ou bénévole.
+Au même titre que la formation, la VAE est une des voies d‘accès au CQP AESA. Cela signifie qu’un candidat, répondant aux exigences préalables, peut solliciter l’obtention du CQP AESA par la voie de la VAE, sans avoir à suivre la formation correspondante.
+L’obtention du CQP AESA par la voie de la VAE
+Les personnes qui peuvent justifier d’expériences professionnelles et/ou bénévole en lien avec les activités du CQP AESA, sans limitation de durée, et justifiant des autres prérequis, peuvent déposer une demande d’obtention du CQP AESA par la voie de la validation des acquis de l’expérience auprès de la FFME.
+Depuis le 01/01/2026, toutes les demandes d’obtention du CQP AESA par la voie de la VAE se font via la plateforme France VAE . Consultez la page du CQP AESA sur la plateforme pour :
+Connaître les modalités de dépôt de votre demande
+Solliciter, si vous le souhaitez, un accompagnement à la démarche VAE via le choix d’un architecte accompagnateur de parcours
+Renseigner et transmettre votre dossier « Partie 1 » de recevabilité en ligne
+Renseigner et transmettre votre dossier « Partie 2 » d’analyse de l’expérience
+Connaître les dates de passage en commissions d’évaluation et en jury plénier
+Consulter l’avancement de votre parcours
+Obtenir vos résultats
+Tarif de la VAE :
+Le montant des frais associés au traitement d’une demande d’obtention du CQP AESA par la voie de la VAE (sans accompagnement) est de 500€.
+A cela peuvent s’ajouter des frais pédagogiques déterminés par l’architecte accompagnateur de parcours que vous pourrez choisir de solliciter via la plateforme.
+L’accompagnement VAE
+L’offre d’accompagnement VAE de la FFME est en cours de restructuration et sera prochainement mise à disposition.
+En attendant, vous pouvez déposer une demande d’obtention du CQP AESA par la voie de la VAE sans accompagnement, ou solliciter un accompagnement par un autre architecte accompagnateur de parcours (à choisir sur France VAE).
+Tests techniques
+Les prochains tests techniques pour le CQP AESA
+Les dates et lieux des tests techniques sont mis en ligne sur le site internet au fur et à mesure que les sessions sont organisées.
+Les prochains tests techniques à l’entrée en formation CQP AESA auront lieu :
+Le 04 novembre 2026 à Aubervilliers (93) : Inscription ici avant le 23/10/2026
+Le 07 novembre 2026 à Clermont Ferrand (63) : Inscription ici avant le 23/10/2026
+Les sessions de formation à venir
+Les dates de formation CQP AESA sont mises en ligne sur le site internet au fur et à mesure que les sessions sont organisées.
+Les prochaines sessions débuteront au 2ème semestre 2026 à Toulouse et Strasbourg. Les sessions de Paris, Laval et Clermont-Ferrand commenceront en janvier 2027. Les dates et documents d’inscription seront mis en ligne dans les meilleurs délais.
+LAVAL du 30/11/2026 au 31/07/2027
+les inscriptions sont ouvertes jusqu’au 19 octobre 2026 via le dossier ci-dessous à renvoyer avec les pièces complémentaires à l’adresse formation-pro@ffme.fr
+Présentation de la formation
+Planning prévisionnel de la formation
+Dossier d’inscription à la formation
+Plus d’infos : formation-pro@ffme.fr
+TOULOUSE du 30/11/2026 au 31/07/2027
+les inscriptions sont ouvertes jusqu’au 26 octobre 2026 via le dossier ci-dessous à renvoyer avec les pièces complémentaires à la Ligue FFME Occitanie formation@occitanie.ffme.fr
+Présentation de la formation
+Planning prévisionnel de la formation
+Dossier d’inscription à la formation
+Plus d’infos Ligue FFME Occitanie : formation@occitanie.ffme.fr
+CLERMONT FERRAND du 04/01/2027 au 30/06/2027
+les inscriptions sont ouvertes jusqu’au 10 novembre 2026 via le site internet du CREPS de Vichy
+Planning prévisionnel de la formation
+Plus d’infos CREPS Vichy : michael.roux@creps-vichy.sports.gouv.fr
+AUBERVILLIERS du 11/01/2027 au 31/07/2027
+les inscriptions sont ouvertes jusqu’au 16 novembre 2026 via le dossier ci-dessous à renvoyer avec les pièces complémentaires à la Ligue FFME Ile de France formation@ffme-crif.com
+Présentation de la formation
+Planning prévisionnel de la formation
+Dossier d’inscription à la formation
+Plus d’infos Ligue FFME IDF : formation@ffme-crif.com
+Et aussi …
+DEJEPS escalade
+DESJEPS Escalade
+Les autres formations professionnelles
+VAE
+Filières de formation
+Financements de la formation – FFME
+Contacter le service formation
+Formation pro
+Nom et prénom
+E-mail
+Sujet
+Message
+Consentement
+En soumettant ce formulaire, j’accepte que mes données soient utilisées dans le but d’être recontacté.
+Voir notre Politique de confidentialité
+If you are human, leave this field blank.
+Envoyer
+Egalement joignable au 01 40 18 76 61
+Fiches
+Page
+sécurité
+Fiches
+techniques
+Fiches
+santé
+Actus
+13/10/2026
+Commissions disciplinaires
+Une journée d’échanges autour des enjeux disciplinaires et déontologiques à la FFME.
+08/10/2026
+Bourse SNE
+Bourse SNE 2026 – Candidature jusqu’au 10 novembre 2026
+08/10/2026
+Prévention contre les violences
+La FFME se mobilise pour la prévention et la lutte contre les violences
+08/10/2026
+Accompagnement Dirigeantes FFME & le Club des 300
+05/10/2026
+Coupe d'Europe de vitesse jeunes et sénior
+Festival français à Leipzig ce week-end !
+Voir + d'actus
+Grande voix
+Réseaux sociaux
+Vidéos
+Voir + de vidéos
+www.ffme.fr est un site de la fédération française de la montagne et de l'escalade
+© 2019 - FFME 2019 - reproduction interdite - Mentions légales - Crédits - Politique de confidentialité - Nous contacter

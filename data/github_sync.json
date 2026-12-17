@@ -1,0 +1,10 @@
+{
+  "owner": "JFClimbing",
+  "repo": "jfclimbing-content-system",
+  "branch": "main",
+  "include": [
+    "data"
+  ],
+  "exclude": [],
+  "_comment": "tools/push_to_github.py 的配置。include 里的目录/文件会被递归同步到 GitHub；exclude 里的相对路径会被剔除。"
+}
