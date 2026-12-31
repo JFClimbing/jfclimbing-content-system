@@ -42,7 +42,7 @@ MAX_FILE_MB = 20
 
 # ---------------------------------------------------------------- 白名单
 ROOT_FILES = [
-    "README.md", ".gitignore", "index.html", "电脑端复现指南.md",
+    "README.md", ".gitignore", "电脑端复现指南.md",
     "DSH技能部署与变更记录.md", "内容生产流程：标题 + 封面先行 v1",
 ]
 INCLUDE_DIRS = [
