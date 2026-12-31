@@ -169,3 +169,27 @@ Call log:
    登录完成后什么都不用做，脚本会自己继续。
   url: https://creator.xiaohongshu.com/login?source=&redirectReason=401&lastUrl=%252Fnew%252Fnote-manager
 ❌ 等待登录超时（40 秒）
+👉 请在打开的 Edge 窗口里登录小红书（扫码或短信）
+   登录完成后什么都不用做，脚本会自己继续。
+  url: https://creator.xiaohongshu.com/login?source=&redirectReason=401&lastUrl=%252Fnew%252Fnote-manager
+❌ 等待登录超时（40 秒）
+👉 请在打开的 Edge 窗口里登录小红书（扫码或短信）
+   登录完成后什么都不用做，脚本会自己继续。
+  url: https://creator.xiaohongshu.com/login?source=&redirectReason=401&lastUrl=%252Fnew%252Fnote-manager
+❌ 等待登录超时（40 秒）
+✅ 登录态可用: https://creator.xiaohongshu.com/new/note-manager
+列表页: https://creator.xiaohongshu.com/new/note-manager
+  scroll 0 -> 10 notes
+  scroll 5 -> 60 notes
+  scroll 10 -> 75 notes
+  scroll 15 -> 75 notes
+  scroll 20 -> 75 notes
+  scroll 25 -> 75 notes
+  scroll 30 -> 75 notes
+  scroll 35 -> 75 notes
+  scroll 40 -> 75 notes
+  scroll 45 -> 75 notes
+  scroll 50 -> 75 notes
+  scroll 55 -> 75 notes
+OK D:\骄峰运营\data\xiaohongshu\xhs_notes_2026-12-31.json  notes=75
+截图: D:\骄峰运营\data\xiaohongshu\xhs_manager_2026-12-31.png
